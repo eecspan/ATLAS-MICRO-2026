@@ -18,7 +18,7 @@ compiled schedule. ``Proxy.lower`` bounds that score from below over every compl
 partial plan, so selectors prune without changing their result.
 """
 from dataclasses import replace
-from functools import lru_cache
+from functools import cached_property, lru_cache
 from itertools import permutations, product
 from math import prod, isqrt, ceil, log2, gcd
 import re
@@ -254,18 +254,20 @@ class Proxy:
     def overlap(self):
         return self.calibration[1]
 
-    @property
+    @cached_property
     def calibration(self):
         if self.timing not in self.CALIBRATION:
             raise ValueError(f'Calibrate the DRAM channel model for {self.timing} (experiments.dram_calibration)')
-        return self.CALIBRATION[self.timing]
+        # ATLAS clocks DRAM in nanoseconds, so the constants scale with the core clock.
+        return tuple(x*self.arch['frequency']/1000 for x in self.CALIBRATION[self.timing])
 
     # ``(ROW, OVERLAP)`` per DRAM timing preset, fitted by
     # ``experiments.dram_calibration`` on single-bank HBDRAM channels (2-32
     # channels, 0.125-2 TB/s per core): each row opened in the busiest channel
     # costs ROW cycles (at 1 GHz) beyond its bursts, and a batch hides OVERLAP
-    # cycles of the first access. Channel count, bandwidth, interleave and row
-    # width come from the configuration and need no recalibration.
+    # cycles of the first access. Channel count, bandwidth, interleave, row
+    # width and core clock come from the configuration and need no
+    # recalibration.
     CALIBRATION={'HBDRAM_500Mbps':(37.1,17.2)}
 
     @lru_cache(None)

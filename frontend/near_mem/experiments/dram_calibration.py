@@ -3,8 +3,10 @@
 Simulates single DRAM batches on core 0 of each given chip -- strided runs of
 several lengths and pitches, and mixed multi-tensor read/write batches --
 and fits ``cycles = bursts*burst/channel_bw + ROW*rows - OVERLAP`` on the
-busiest channel, the burst cost being fixed by the configuration. Run once
-per DRAM timing preset; chips that differ only in channel count share it.
+busiest channel, the burst cost being fixed by the configuration. Cycles are
+normalized to a 1 GHz core clock, the unit of ``Proxy.CALIBRATION``. Run once
+per DRAM timing preset; chips that differ only in channel count or core clock
+share it.
 The proxy only ranks candidates; reported cycles always come from ATLAS.
 """
 import argparse
@@ -60,7 +62,9 @@ def main():
                 tl.access(0, 2 if write else 0, f'x{j}', [0, 0], [lines, run//2], write=write)
             g.add_timeline('batch', tl)
             cycles = g.simulate(a.output/chip.parent.name/str(i))['result']['operators']['batch']['dram_cycles']
-            rows.append((*features(proxy, batch, bases), cycles))
+            scale = proxy.arch['frequency']/1000
+            burst, opened = features(proxy, batch, bases, row=37.0*scale)
+            rows.append((burst/scale, opened, cycles/scale))
     burst, opened, y = (np.array(x, float) for x in zip(*rows))
     (row, overlap), *_ = np.linalg.lstsq(np.stack([opened, -np.ones_like(opened)], 1)/y[:, None], (y-burst)/y,
                                          rcond=None)

@@ -217,3 +217,17 @@ def test_kernel_charges_pipeline_fill_and_drain(tmp_path):
     step=-(-64*64*128//proxy.mac)
     # Compute-bound: one k-step per core, so its operands and output are exposed.
     assert proxy.kernel(problem,plan)>=step+cost['A']+cost['B']+cost['C']
+
+def test_dram_proxy_keeps_nanosecond_timing_across_core_clocks(tmp_path):
+    # DRAM timing is fixed in nanoseconds: a faster core clock sees fewer
+    # bytes per cycle and proportionally more cycles per opened row.
+    import yaml
+    from frontend.near_mem.gemm.space import Proxy
+    from frontend.near_mem.sim import make_hardware
+    base=Proxy(make_hardware(tmp_path/'base',4,64))
+    chip=make_hardware(tmp_path/'fast',4,64);config=yaml.safe_load(chip.read_text())
+    config['architecture']['frequency']=1600;chip.write_text(yaml.safe_dump(config))
+    fast=Proxy(chip)
+    assert fast.dram_bw==pytest.approx(base.dram_bw/1.6)
+    assert fast.calibration==pytest.approx(tuple(x*1.6 for x in base.calibration))
+    assert fast.access(2048,64,65536)==pytest.approx(1.6*base.access(2048,64,65536))
