@@ -15,7 +15,7 @@
 
 Attention 和 GEMM 共用两阶段评估：proxy 排序，ATLAS 模拟器复核。GEMM proxy 的 DRAM 项按编译器实际的 tile 读写次数，经通道模型计费（最忙通道的 burst 数与打开的行数，系数按 DRAM 时序预设用 `experiments.dram_calibration` 标定一次，系数以 1 GHz 周期存储并按核心频率换算，换通道数或频率不必重标）。proxy 不区分 mesh 方向，所以只扫描一个方向，候选再补上转置的孪生方案，交给边界打分和整图模拟区分。Attention proxy 复用实际 lowering 任务，按硬件吞吐与依赖估算；单算子 `--budget`、整图 `--attention-budget` 默认 32，额外保留不同空间/输出族的代表，0 表示穷举。
 
-各方法已有独立的 fused-attention 数据流：TP 按 context 并行；ours 允许 Q/在线状态、KV 及联合 SRAM 轮转；DRAM 按完整逻辑块落盘轮转；T10 在固定 DRAM 放置上做 SRAM 轮转，并计入实际 NUMA 访问；FlashGEMM 用固定 query/context 网格、线性收集后计算，比较 Q/状态常驻与 KV panel 常驻两种循环。后两者是数据流的融合迁移扩展。所有方法共用 proxy 和模拟器；均不将 score 矩阵写入 DRAM。具体规则维护在[统一约定](../../../Distributed_DRAM_SRAM/near_mem_gemm/docs/约定.md)。
+各方法已有独立的 fused-attention 数据流：TP 按 context 并行；ours 允许 Q/在线状态、KV 及联合 SRAM 轮转；DRAM 按完整逻辑块落盘轮转；T10 在固定 DRAM 放置上做 SRAM 轮转，并计入实际 NUMA 访问；FlashGEMM 用固定 query/context 网格、线性收集后计算，比较 Q/状态常驻与 KV panel 常驻两种循环。后两者是数据流的融合迁移扩展。所有方法共用两个调度维度：请求块（每个 lane 核叠放 `requests` 个请求，一块铺满 head 组内互不相交的核组并同步执行，各核组从不同的 KV 属主开始读；上一块的段间合并与下一块重叠），以及 Q 波次与 KV 轮次的循环顺序（`loop='q'` 时单轮 KV 跨波次常驻，`loop='kv'` 时每轮 KV 只读一次、在线状态在轮次间落本地 DRAM；Flash 由 OS/WS 决定）。ours 另有 decode 的请求维 Q 轮转（`batch`），以及 prefill ring 上的段间轮转（`context_rotation`=c：相邻 c 个 context 段为一组，每个 lane 的 Q 切成 c 个子块，段内只轮转 KV，段间按段阶段轮转 Q/状态，只有 `context_parts/c` 份副本需要合并，相当于 GEMM 中 k 维在复制与轮转之间的二维折中）。所有方法共用 proxy 和模拟器；均不将 score 矩阵写入 DRAM。具体规则维护在[统一约定](../../../Distributed_DRAM_SRAM/near_mem_gemm/docs/约定.md)。
 
 刚性网格 baseline 遇到边界维度时，只用零填充补齐到各自规则布局要求，并按补齐后的完整 MAC 与 DRAM 流量排序和模拟；计划同时记录逻辑形状和执行形状。原生 ATLAS 单算子若没有精确 M/N 分区就补齐；TP 单算子在没有合法 M/N 网格时补齐到一个合法网格，整图 TP/原生 TP 只补固定网格要求的 K/N 轴；FlashGEMM 将 M/N/K 补齐到 mesh side。T10 的 `M=1` 用单份一维 DRAM 布局：A 沿 K 切分，B/C 沿 N 切分到所有 bank，不复制 A，远端访问由模拟器计费；其他不对齐维度才补齐到其规则网格。可自然改用其他空间轴的方案不强制 padding。
 

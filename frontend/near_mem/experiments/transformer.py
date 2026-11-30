@@ -374,7 +374,7 @@ def signature(chosen):
     for name in ORDER:
         c = chosen[name]
         if name == 'attention':
-            out.append((c.dataflow, c.query_parts, c.context_parts, c.output))
+            out.append((c.dataflow, c.query_parts, c.context_parts, c.context_rotation, c.output))
         else:
             p = load(c['plan']); out.append((structure(p), getattr(p, 'output', None)))
     return tuple(out)

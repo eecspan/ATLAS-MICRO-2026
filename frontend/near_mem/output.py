@@ -49,7 +49,7 @@ def variants(plan):
     from .gemm.plan import Plan
     from .model.attention import AttentionPlan
     if isinstance(plan, AttentionPlan):
-        size = plan.context_parts
+        size = plan.merges
     elif isinstance(plan, Plan) and plan.layout == 'local':
         size = plan.ps[2]//prod(plan.c)
     else:

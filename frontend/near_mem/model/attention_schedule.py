@@ -4,7 +4,9 @@ Q and its online state are one mobile object; paired K/V are another. Each
 context segment visits the Cartesian product of its Q and KV packets through
 relative cyclic shifts. Context segments own disjoint tokens and merge once.
 Read-only KV forwarding and next-round DRAM staging overlap current updates;
-Q/state movement waits for its update. A shared output contract selects the
+Q/state movement waits for its update. Requests run in blocks that stack
+``plan.requests`` requests on each lane core; a block's segment merges
+overlap the next wave or block. A shared output contract selects the
 reduction owner and optional broadcast after normalization.
 DRAM/WS dataflows may spill online state, but never the score matrix; KV
 owners never change. The same events drive numeric replay and native tasks.
@@ -13,14 +15,14 @@ from dataclasses import dataclass, replace
 from itertools import groupby
 from math import ceil
 
-from .attention import assignments, endpoints
+from .attention import assignments, endpoints, lane_core, root_default, segment_at
 from ..output import root_index, reduce_steps, broadcast_steps
 from ..tasks import transfers
 
 
-def lane_core(layout, plan, head, request, lane, segment):
-    start,_ = layout.head_group(head)
-    return start+((request*plan.query_parts+lane)*plan.context_parts+segment)%layout.group_cores
+def reduction_root(plan, request):
+    """Segment that owns a merged result."""
+    return root_index(plan.output,plan.merges,root_default(plan,request))
 
 
 def packets(layout, plan, head, request, segment, cache=None):
@@ -38,7 +40,17 @@ def packets(layout, plan, head, request, segment, cache=None):
             a,b = max(lo,r.row),min(hi,r.row+r.rows)
             for row in range(a,b,step):
                 pieces.append(r.crop(row,r.col,min(step,b-row),r.cols))
-        result.append(sorted(pieces,key=lambda r:r.row))
+        pieces.sort(key=lambda r:r.row)
+        # Disjoint request groups of a block start their turns on different
+        # owner shards, so each owner serves one group per turn instead of
+        # every group reading the same shard (online softmax is order-free).
+        owners = list(dict.fromkeys(r.core for r in pieces))
+        groups = plan.groups(layout)
+        if groups > 1 and len(owners) > 1:
+            first = owners[request%groups%len(owners)]
+            i = next(i for i,r in enumerate(pieces) if r.core == first)
+            pieces = pieces[i:]+pieces[:i]
+        result.append(pieces)
     return result
 
 
@@ -62,7 +74,11 @@ class Schedule:
         self.layout = layout; self.plan = plan; self.events = []
         self.cache = layout.regions() if cache is None else cache
         self.scratch = {}
-        if plan.dataflow == 'dram' or plan.flash:
+        self.staged = set()  # KV tiles a previous turn, wave or block already prefetched
+        if plan.batch:
+            from .attention_flows import build_batch
+            build_batch(self)
+        elif plan.dataflow == 'dram' or plan.flash:
             from .attention_flows import build_dram, build_flash
             (build_dram if plan.dataflow == 'dram' else build_flash)(self)
         else:
@@ -113,123 +129,238 @@ class Schedule:
                 assert (core,key) not in live
                 live[core,key]=size; used[core]+=size; peak=max(peak,used[core])
         assert not live
-        q=min(self.plan.query_tile,ceil(p.queries/self.plan.query_parts))*p.group
-        k=self.plan.kv_tile or ceil(p.context/(self.plan.query_parts*self.plan.context_parts))
+        q=self.plan.tile_rows(p); k=self.plan.tile_tokens(p)
         return peak+4*q*k+4*q*p.head_dim
 
-    def _build(self):
-        p,plan = self.layout.problem,self.plan
-        pq,pc = plan.query_parts,plan.context_parts
-        blocks = {(h,b,s,c):r for h,b,s,c,r in assignments(self.layout,plan)}
-        for h in range(p.kv_heads):
-            t = 0
-            for b in range(p.batch):
-                pieces = [packets(self.layout,plan,h,b,c,self.cache) for c in range(pc)]
-                for wave in range(ceil(ceil(p.queries/pq)/plan.query_tile)):
-                    qpos = {}; qregions = {}; ends = []
-                    for c in range(pc):
-                        for s in range(pq):
-                            block = blocks.get((h,b,s,c)); first = wave*plan.query_tile
-                            if block is None or first >= block.rows:
-                                continue
-                            key = (h,b,s,wave,c)
-                            r = block.crop(block.row+first,block.col,min(plan.query_tile,block.rows-first),block.cols)
-                            qpos[key] = s; qregions[key] = r
-                            self.events.append(Event(t,'q_load',r.core,key,r))
-                    for c in range(pc):
-                        u = t+2
-                        prefetched = set()
-                        for turn in range(max(map(len,pieces[c]))):
-                            kvpos = {}; kvregions = {}
-                            for lane,tiles in enumerate(pieces[c]):
-                                if turn >= len(tiles):
-                                    continue
-                                r = tiles[turn]; key = (h,b,c,turn,lane)
-                                core = lane_core(self.layout,plan,h,b,lane,c)
-                                # A prefetched tile is already in the independent
-                                # staging bank when this turn starts.  This is
-                                # the same phase convention as GEMM: the next
-                                # DRAM load is issued with the current turn's
-                                # first compute, not after the current turn.
-                                if key not in prefetched:
-                                    self.events.append(Event(u,'kv_load',r.core,key,r))
-                                else:
-                                    prefetched.remove(key)
-                                if core != r.core:
-                                    self.events.append(Event(u+1,'kv_move',r.core,key,r,core))
-                                kvpos[key] = lane; kvregions[key] = r
-                            u += 3
-                            # Prefetch the next KV turn at the first QK update
-                            # of this turn.  Later stages (softmax, PV and
-                            # rotation) occupy the interval before next use.
-                            next_turn = turn+1
-                            if next_turn < max(map(len,pieces[c])):
-                                for lane,tiles in enumerate(pieces[c]):
-                                    if next_turn >= len(tiles):
-                                        continue
-                                    r = tiles[next_turn]
-                                    key = (h,b,c,next_turn,lane)
-                                    self.events.append(Event(u,'kv_load',r.core,key,r))
-                                    prefetched.add(key)
-                            for stage in range(pq):
-                                for q,qlane in qpos.items():
-                                    if q[-1] != c:
-                                        continue
-                                    for k,klane in kvpos.items():
-                                        if qlane == klane:
-                                            core = lane_core(self.layout,plan,h,b,qlane,c)
-                                            self.events.append(Event(u,'update',core,q,qregions[q],other=k))
-                                if stage == pq-1:
-                                    u += 4
-                                    break
-                                for positions,regions,shift,kind in ((qpos,qregions,plan.query_shift,'q_move'),
-                                                                    (kvpos,kvregions,plan.kv_shift,'kv_move')):
-                                    for key,lane in list(positions.items()):
-                                        if kind == 'q_move' and key[-1] != c:
-                                            continue
-                                        dest = (lane+shift)%pq
-                                        src = lane_core(self.layout,plan,h,b,lane,c)
-                                        dst = lane_core(self.layout,plan,h,b,dest,c)
-                                        if src != dst:
-                                            if kind == 'kv_move':
-                                                # Read-only KV can serve compute
-                                                # and send concurrently; retain
-                                                # its source until PV consumes it.
-                                                self.events.append(Event(u,'kv_send',src,key,regions[key],dst))
-                                                self.events.append(Event(u+4,'kv_drop',src,key))
-                                            else:
-                                                self.events.append(Event(u+4,kind,src,key,regions[key],dst))
-                                        positions[key] = dest
-                                u += 6 if plan.query_shift else 4
-                            for key,lane in kvpos.items():
-                                self.events.append(Event(u,'kv_drop',lane_core(self.layout,plan,h,b,lane,c),key))
-                        ends.append(u)
-                    t = max(ends)+2
-                    t = self.finish_wave(t,qpos,qregions)
+    def request_blocks(self):
+        size = self.plan.block(self.layout); batch = self.layout.problem.batch
+        return [range(first,min(batch,first+size)) for first in range(0,batch,size)]
 
-    def finish_wave(self,t,qpos,qregions):
-        plan=self.plan; pq,pc=plan.query_parts,plan.context_parts
-        h,b=next(iter(qpos))[:2]; wave=next(iter(qpos))[3]
-        for s in range(pq):
-            root = root_index(plan.output,pc,pc-1)
-            dst = (h,b,s,wave,root)
-            if dst not in qpos:
-                continue
-            core = lane_core(self.layout,plan,h,b,qpos[dst],root)
-            cores = [lane_core(self.layout,plan,h,b,qpos[h,b,s,wave,c],c) for c in range(pc)]
-            for step,c,d in reduce_steps(list(range(pc)),root):
-                src = (h,b,s,wave,c); target = (h,b,s,wave,d)
-                self.events.append(Event(t+3*step,'merge',cores[c],src,qregions[src],cores[d],target))
-            done = t+3*(pc-1)+1
-            self.events.append(Event(done,'normalize',core,dst,qregions[dst]))
+    def load_turn(self, u, head, work, turn, kvpos, kvregions):
+        """Owner reads (unless prefetched) and moves to lane cores; first use at u+3."""
+        for (b,c),lanes in work.items():
+            for lane,tiles in enumerate(lanes):
+                if turn >= len(tiles):
+                    continue
+                r = tiles[turn]; key = (head,b,c,turn,lane)
+                core = lane_core(self.layout,self.plan,head,b,lane,c)
+                if key in self.staged:
+                    self.staged.remove(key)
+                else:
+                    self.events.append(Event(u,'kv_load',r.core,key,r))
+                if core != r.core:
+                    self.events.append(Event(u+1,'kv_move',r.core,key,r,core))
+                kvpos[key] = lane; kvregions[key] = r
+
+    def prefetch(self, u, head, work, turn):
+        """Issue the next turn's owner reads with the current turn's first update.
+
+        Later stages (softmax, PV and rotation) occupy the interval before
+        next use; this is the same phase convention as GEMM.
+        """
+        for (b,c),lanes in work.items():
+            for lane,tiles in enumerate(lanes):
+                if turn < len(tiles):
+                    key = (head,b,c,turn,lane)
+                    self.events.append(Event(u,'kv_load',tiles[turn].core,key,tiles[turn]))
+                    self.staged.add(key)
+
+    def drop_turn(self, u, head, kvpos):
+        for key,lane in kvpos.items():
+            self.events.append(Event(u,'kv_drop',lane_core(self.layout,self.plan,head,key[1],lane,key[2]),key))
+        kvpos.clear()
+
+    def rotate(self, u, head, qpos, qregions, kvpos, kvregions, active, seg=None):
+        """All Q/KV stages of one resident KV turn; returns the end of the last update.
+
+        ``seg`` maps a Q key to its current segment (default: its own).
+        """
+        layout,plan = self.layout,self.plan; pq = plan.query_parts; emit = self.events.append
+        core = lambda b,lane,c: lane_core(layout,plan,head,b,lane,c)
+        at = (lambda q: q[-1]) if seg is None else seg.__getitem__
+        for stage in range(pq):
+            where = {(k[1],k[2],lane):k for k,lane in kvpos.items()}
+            for q,lane in qpos.items():
+                k = where.get((q[1],at(q),lane))
+                if k is not None and (q[1],at(q)) in active:
+                    emit(Event(u,'update',core(q[1],lane,at(q)),q,qregions[q],other=k))
+            if stage == pq-1:
+                return u+4
+            for key,lane in list(qpos.items()):
+                if (key[1],at(key)) not in active:
+                    continue
+                dest = (lane+plan.query_shift)%pq
+                src,dst = core(key[1],lane,at(key)),core(key[1],dest,at(key))
+                if src != dst:
+                    emit(Event(u+4,'q_move',src,key,qregions[key],dst))
+                qpos[key] = dest
+            for key,lane in list(kvpos.items()):
+                dest = (lane+plan.kv_shift)%pq
+                src,dst = core(key[1],lane,key[2]),core(key[1],dest,key[2])
+                if src != dst:
+                    # Read-only KV can serve compute and send concurrently;
+                    # retain its source until PV consumes it.
+                    emit(Event(u,'kv_send',src,key,kvregions[key],dst))
+                    emit(Event(u+4,'kv_drop',src,key))
+                kvpos[key] = dest
+            u += 6 if plan.query_shift else 4
+
+    def finish(self, t, qpos, qregions, seg=None):
+        end = t
+        for b in dict.fromkeys(key[1] for key in qpos):
+            mine = {key:lane for key,lane in qpos.items() if key[1] == b}
+            end = max(end,self.finish_wave(t,mine,{key:qregions[key] for key in mine},seg))
+        return end
+
+    def _build(self):
+        layout,plan = self.layout,self.plan; p = layout.problem
+        pq,pc = plan.query_parts,plan.context_parts
+        blocks = {(h,b,s,c):r for h,b,s,c,r in assignments(layout,plan)}
+        waves = ceil(plan.sub_rows(p)/plan.query_tile)
+        def wave(h, requests, w):
+            first = w*plan.query_tile; qpos = {}; qregions = {}
+            for b in requests:
+                for c in range(pc):
+                    for s in range(pq):
+                        block = blocks.get((h,b,s,c))
+                        if block is None or first >= block.rows:
+                            continue
+                        key = (h,b,s,w,c)
+                        qregions[key] = block.crop(block.row+first,block.col,min(plan.query_tile,block.rows-first),block.cols)
+                        qpos[key] = s
+            return qpos,qregions
+        groups = self.request_blocks()
+        for h in range(p.kv_heads):
+            work = lambda g: {(b,c):packets(layout,plan,h,b,c,self.cache) for b in groups[g] for c in range(pc)}
+            current = work(0); t = 0; drained = 0
+            for g,requests in enumerate(groups):
+                following = work(g+1) if g+1 < len(groups) else None
+                count = {bc:max(map(len,lanes)) for bc,lanes in current.items()}
+                run = self._kv_outer if plan.loop == 'kv' else self._q_outer
+                t,drained = run(t,drained,h,current,following,count,[wave(h,requests,w) for w in range(waves)])
+                current = following
+
+    def _q_outer(self, t, drained, h, work, following, count, waves):
+        """Q waves outer, then segment stages, then KV turns.
+
+        A single KV turn stays resident across stages and waves. Between
+        segment stages Q sub-pieces move to the next segment of their group.
+        The next wave or block loads Q and starts updating while the previous
+        one merges its replicas; at most one wave is merging at a time.
+        """
+        plan = self.plan; stages = plan.context_rotation
+        turns = max(count.values()); resident = turns == 1; kvpos = {}; kvregions = {}
+        for w,(qpos,qregions) in enumerate(waves):
+            seg = {}
+            for key,r in qregions.items():
+                self.events.append(Event(t,'q_load',r.core,key,r)); seg[key] = key[-1]
+            u = t+2
+            for stage in range(stages):
+                if stage:
+                    for key,lane in qpos.items():
+                        src = lane_core(self.layout,plan,h,key[1],lane,seg[key])
+                        seg[key] = segment_at(plan,key[-1],stage)
+                        self.events.append(Event(u,'q_move',src,key,qregions[key],
+                                                 lane_core(self.layout,plan,h,key[1],lane,seg[key])))
+                    u += 2
+                final = w+1 == len(waves) and stage+1 == stages
+                for turn in range(turns):
+                    active = {bc for bc,n in count.items() if turn < n}
+                    if not resident or (w,stage) == (0,0):
+                        self.load_turn(u,h,work,turn,kvpos,kvregions)
+                    u += 3
+                    if turn+1 < turns:
+                        self.prefetch(u,h,work,turn+1)
+                    elif not final:
+                        if not resident:
+                            self.prefetch(u,h,work,0)
+                    elif following:
+                        self.prefetch(u,h,following,0)
+                    u = self.rotate(u,h,qpos,qregions,kvpos,kvregions,active,seg)
+                    if not resident or final:
+                        self.drop_turn(u,h,kvpos)
+            done = u+2
+            t = max(done,drained); drained = self.finish(done,qpos,qregions,seg)
+        return t,drained
+
+    def _kv_outer(self, t, drained, h, work, following, count, waves):
+        """Segment stages and KV turns outer: each turn is read once per stage
+        and every Q wave visits it.
+
+        Online state spills to DRAM between turns, as in Flash WS; the next
+        wave's restore overlaps the current wave's save. A new segment stage
+        restores each sub-piece from the previous segment's core.
+        """
+        from .attention_flows import slot
+        p,plan = self.layout.problem,self.plan; stages = plan.context_rotation
+        turns = max(count.values()); resident = turns == 1; emit = self.events.append
+        kvpos = {}; kvregions = {}; saved = {}; seg = {}
+        origin = min(b for b,_ in work)*p.queries
+        u = t
+        for stage in range(stages):
+            for turn in range(turns):
+                active = {bc for bc,n in count.items() if turn < n}
+                last = stage+1 == stages and turn+1 == turns
+                if not resident or stage == 0:
+                    self.load_turn(u,h,work,turn,kvpos,kvregions)
+                for w,(qpos,qregions) in enumerate(waves):
+                    visit = {key:r for key,r in qregions.items()
+                             if turn == 0 or last or (key[1],segment_at(plan,key[-1],stage)) in active}
+                    for key,r in visit.items():
+                        seg[key] = segment_at(plan,key[-1],stage)
+                        core = lane_core(self.layout,plan,h,key[1],qpos[key],seg[key])
+                        if stage == turn == 0:
+                            emit(Event(u,'q_load',r.core,key,r))
+                        else:
+                            storage = saved.pop(key)
+                            emit(Event(u,'q_restore',core,key,r,storage=storage))
+                    start = u+3
+                    if w+1 == len(waves):
+                        if turn+1 < turns:
+                            self.prefetch(start,h,work,turn+1)
+                        elif not last and not resident:
+                            self.prefetch(start,h,work,0)
+                        elif last and following:
+                            self.prefetch(start,h,following,0)
+                    end = self.rotate(start,h,qpos,qregions,kvpos,kvregions,active,seg)
+                    if w+1 == len(waves) and (not resident or last):
+                        self.drop_turn(end,h,kvpos)
+                    if last:
+                        done = end+2
+                        u = max(done,drained); drained = self.finish(done,qpos,qregions,seg)
+                    else:
+                        for key,r in visit.items():
+                            core = lane_core(self.layout,plan,h,key[1],qpos[key],seg[key])
+                            target = slot(self,'q',core,0,r,origin)
+                            emit(Event(end,'q_save',core,key,r,storage=target)); saved[key] = target
+                        u = end
+        return u,drained
+
+    def finish_wave(self, t, qpos, qregions, seg=None):
+        """Merge the replicas of each Q block (same lane rows), normalize, store."""
+        plan = self.plan; m = plan.merges; r = plan.context_rotation; emit = self.events.append
+        h,b = next(iter(qpos))[:2]; seg = seg or {}
+        replicas = {}
+        for key in qpos:
+            replicas.setdefault((key[2],key[-1]%r),[]).append(key)
+        root = reduction_root(plan,b)
+        for keys in replicas.values():
+            keys.sort(key=lambda k:k[-1])
+            assert len(keys) == m
+            cores = [lane_core(self.layout,plan,h,b,qpos[k],seg.get(k,k[-1])) for k in keys]
+            dst = keys[root]; core = cores[root]
+            for step,c,d in reduce_steps(list(range(m)),root):
+                emit(Event(t+3*step,'merge',cores[c],keys[c],qregions[keys[c]],cores[d],keys[d]))
+            done = t+3*(m-1)+1
+            emit(Event(done,'normalize',core,dst,qregions[dst]))
             if plan.output == 'replicated':
                 for step,src,target in broadcast_steps(cores,root):
-                    self.events.append(Event(done+1+step,'output_send',src,dst,qregions[dst],target))
+                    emit(Event(done+1+step,'output_send',src,dst,qregions[dst],target))
                 for target in cores:
-                    self.events.append(Event(done+pc+1,'finish',target,dst,qregions[dst]))
+                    emit(Event(done+m+1,'finish',target,dst,qregions[dst]))
             else:
-                self.events.append(Event(done+1,'finish',core,dst,qregions[dst]))
-        return t+3*(pc-1)+pc+4
+                emit(Event(done+1,'finish',core,dst,qregions[dst]))
+        return t+3*(m-1)+m+4
 
     def lower(self, graph, query, name):
         p,plan = self.layout.problem,self.plan
@@ -334,7 +465,9 @@ class Schedule:
                            score_elements_issued=coverage,compute_tiles=tiles,score_dram_bytes=0,
                            historical_kv_write_bytes=0,query_parts=plan.query_parts,context_parts=plan.context_parts,
                            query_shift=plan.query_shift,kv_shift=plan.kv_shift,output=plan.output,
-                           dataflow=plan.dataflow,overlap=True,packet_peak_with_scratch=peak,
+                           dataflow=plan.dataflow,batch=plan.batch,requests=plan.requests,loop=plan.loop,
+                           context_rotation=plan.context_rotation,
+                           overlap=True,packet_peak_with_scratch=peak,
                            query_load_noc_bytes=query_noc,
                            kv_remote_load_bytes=sum(e.region.area*2 for e in self.events if e.kind=='kv_move' or
                                e.kind=='kv_restore' and e.storage.core!=e.core),

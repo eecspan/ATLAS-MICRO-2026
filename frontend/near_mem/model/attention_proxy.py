@@ -53,7 +53,7 @@ class AttentionProxy:
         else:
             scores = {p: self.score(problem, p, placed) for p in candidates}
         ranked,_ = shortlist(lambda _: iter(candidates),scores.__getitem__,budget,
-                             family=lambda p:(p.dataflow,p.query_parts,p.context_parts,p.output))
+                             family=lambda p:(p.dataflow,p.query_parts,p.context_parts,p.context_rotation,p.output))
         return [p for p,_ in ranked]
 
     def tasks(self, raw):
