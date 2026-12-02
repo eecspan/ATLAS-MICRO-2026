@@ -102,7 +102,7 @@ def test_baseline_boundary_keeps_its_contract(tmp_path):
     from frontend.near_mem.experiments.transformer import Experiment, Search, propose_gemm
     from frontend.near_mem.methods import METHODS, target
     from frontend.near_mem.model.transformer import Workload
-    assert {m for m, x in METHODS.items() if x.boundary} == {'ours', 'local', 'dram'}
+    assert {m for m, x in METHODS.items() if x.boundary} == {'ours', 'ours_norep', 'local', 'dram'}
     chip=make_hardware(tmp_path/'hw',4,64); w=Workload(1,8,8,4,1,8,32); hw=dict(target(chip),single_b=True)
     search=Search(Experiment(w,chip,tmp_path/'search'),hw,'t10',1,False)
     proposals,_=propose_gemm(w,chip,'t10',hw,1,1,'output')

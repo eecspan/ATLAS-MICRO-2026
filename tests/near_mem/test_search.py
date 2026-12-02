@@ -231,3 +231,23 @@ def test_dram_proxy_keeps_nanosecond_timing_across_core_clocks(tmp_path):
     assert fast.dram_bw==pytest.approx(base.dram_bw/1.6)
     assert fast.calibration==pytest.approx(tuple(x*1.6 for x in base.calibration))
     assert fast.access(2048,64,65536)==pytest.approx(1.6*base.access(2048,64,65536))
+
+
+@pytest.mark.parametrize('method',['dram','ours_norep'])
+def test_no_replication_spaces_rotate_every_operand_over_its_whole_group(method):
+    from math import prod
+    from frontend.near_mem.gemm.plan import replica_bytes
+    from frontend.near_mem.methods import METHODS
+    problem=Problem(16,16,16)
+    space=lambda m:set(m.space(problem,4,1<<20,1<<30,4))
+    plans=space(METHODS[method])
+    assert plans and any(p.ps[2]>1 for p in plans)
+    for p in plans:
+        assert (prod(p.a),prod(p.b),prod(p.c))==(p.ps[1],p.ps[0],p.ps[2])
+        assert replica_bytes(p,problem)==0
+    full=space(replace(METHODS[method],replicate=True))
+    assert plans<full and any(replica_bytes(p,problem) for p in full)
+    assert replica_bytes(Plan((2,2,1),(2,2,2),a=(1,2),b=(2,1)),problem)==0
+    assert replica_bytes(Plan((2,2,1),(2,2,2),a=(1,2)),problem)==16*16*2
+    assert replica_bytes(Plan((2,2,1),(2,2,2)),problem)==2*(16*16)*2
+    assert replica_bytes(Plan((1,1,4),(4,4,2),c=(2,1)),problem)==1*16*16*2

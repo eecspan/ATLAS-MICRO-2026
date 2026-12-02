@@ -206,6 +206,10 @@ class AttentionPlan:
         """Q rows of one lane sub-piece (a lane block split over rotating segments)."""
         return ceil(ceil(problem.queries/self.query_parts)/self.context_rotation)
 
+    def replica_bytes(self, problem):
+        """Bytes of Q copies beyond one: segments that later merge each hold the same Q rows."""
+        return (self.merges-1)*problem.batch*problem.queries*problem.hidden*2
+
     @property
     def global_query(self):
         return self.dataflow in ('t10', 'flash_os', 'flash_ws')
@@ -270,7 +274,7 @@ class AttentionPlan:
             raise ValueError('Segment rotation moves Q sub-pieces over KV-rotating segment rings')
         if self.loop == 'kv' and ceil(self.sub_rows(q)/self.query_tile) < 2:
             raise ValueError('A KV-outer loop needs several Q waves to visit each turn')
-        if self.batch and (self.dataflow != 'ring' or q.queries != 1 or not 1 < p <= q.batch
+        if self.batch and (self.dataflow not in ('ring', 'dram') or q.queries != 1 or not 1 < p <= q.batch
                            or (self.query_shift, self.kv_shift) != (1, 0) or self.query_tile != 1 or self.loop != 'q'):
             raise ValueError('Batch rotation moves whole decode Q over fixed KV lanes')
         if p*self.context_parts > layout.group_cores or (p > q.queries and self.dataflow != 'dram'
@@ -301,14 +305,15 @@ def turns(layout, plan):
     return max(len(tiles) for c in range(plan.context_parts) for tiles in packets(layout,plan,0,0,c))
 
 
-def plans(layout, sram, rotation=True, joint=True, dataflow='ring'):
+def plans(layout, sram, rotation=True, joint=True, dataflow='ring', replicate=True):
     """Nested spaces: context parallelism, KV rotation, then Q/joint rotation.
 
     Search relative unit shifts in both orientations and their single-side
     limits; this is a finite subset, not every coprime rotation schedule.
     Every point also chooses requests per lane core (stacked only once a
     request's lane Q is a single tile) and, when several Q waves meet several
-    KV turns, the loop order.
+    KV turns, the loop order. ``replicate=False`` keeps only plans whose
+    context segments rotate Q instead of copying it (``merges == 1``).
     """
     p = layout.problem
     flash = dataflow.startswith('flash_')
@@ -325,7 +330,8 @@ def plans(layout, sram, rotation=True, joint=True, dataflow='ring'):
             shifts = list(dict.fromkeys(shifts+[(1,0)]+[(a,(a+d)%pq) for a in range(1,pq) for d in (-1,1)]))
         for pc,rot in ((layout.group_cores//pq,1),) if flash else (
                 (pc,rot) for pc in divisors(layout.group_cores//pq) for rot in divisors(pc)
-                if rot == 1 or dataflow == 'ring' and joint and rotation and 1 < pq and rot <= ceil(p.queries/pq)):
+                if (replicate or rot == pc)
+                and (rot == 1 or dataflow == 'ring' and joint and rotation and 1 < pq and rot <= ceil(p.queries/pq))):
             local = ceil(ceil(p.queries/pq)/rot)
             for n in stacks(p.batch,layout.group_cores//(pq*pc)):
                 for tq in sorted({min(local,x) for x in (1,4,8,16,32,64,128)}):
@@ -345,11 +351,11 @@ def plans(layout, sram, rotation=True, joint=True, dataflow='ring'):
                                     if loop == 'q' or turns(layout,plan) > 1:
                                         yield plan
                                     break
-    if dataflow == 'ring' and p.queries == 1 and p.batch > 1 and rotation and joint:
-        yield from batch_plans(layout, sram)
+    if dataflow in ('ring', 'dram') and p.queries == 1 and p.batch > 1 and rotation and joint:
+        yield from batch_plans(layout, sram, dataflow, replicate)
 
 
-def batch_plans(layout, sram):
+def batch_plans(layout, sram, dataflow='ring', replicate=True):
     """Decode Q rotation over requests: pq>1 lanes x pc segments, stacked requests per lane core.
 
     pq=1 (batched context parallelism, Q replicated over segments) is the
@@ -359,10 +365,10 @@ def batch_plans(layout, sram):
     for pq in divisors(layout.group_cores):
         if not 1 < pq <= p.batch:
             continue
-        for pc in divisors(layout.group_cores//pq):
+        for pc in divisors(layout.group_cores//pq) if replicate else (1,):
             for n in stacks(p.batch,layout.group_cores//pc):
                 for kv in (0, *(1 << i for i in range(p.context.bit_length(), -1, -1))):
-                    plan = AttentionPlan(pq,pc,1,kv,1,0,batch=True,requests=n)
+                    plan = AttentionPlan(pq,pc,1,kv,1,0,dataflow=dataflow,batch=True,requests=n)
                     if plan.sram_bytes(p) <= sram:
                         yield plan
                         break

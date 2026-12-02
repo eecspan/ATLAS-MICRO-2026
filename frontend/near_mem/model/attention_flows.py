@@ -42,6 +42,14 @@ def q_origin(schedule, first, key):
     return first*p.queries+key[2]*ceil(p.queries/schedule.plan.query_parts)
 
 
+def dram_lane(schedule, key, stage):
+    """Lane of a DRAM-ring Q block at ``stage``: shifted, or batch-rotated by request."""
+    plan=schedule.plan
+    if plan.batch:
+        return batch_lane(schedule.layout,plan,key[1],stage)
+    return (key[2]+stage*plan.query_shift)%plan.query_parts
+
+
 def copy_blocks(schedule, time, copies):
     """Issue at most one chunk per endpoint per step into read/send/store banks."""
     available={}; end=time
@@ -54,7 +62,10 @@ def copy_blocks(schedule, time, copies):
 
 
 def build_dram(schedule):
-    """Rotate whole DRAM shards, independently of the SRAM micro-tile size."""
+    """Rotate whole DRAM shards, independently of the SRAM micro-tile size.
+
+    Batch rotation lands each request's Q/state block in the next lane's DRAM.
+    """
     layout,plan=schedule.layout,schedule.plan; p=layout.problem
     pq,pc=plan.query_parts,plan.context_parts
     core=lambda h,b,s,c:lane_core(layout,plan,h,b,s,c)
@@ -87,7 +98,7 @@ def build_dram(schedule):
                     copies=[]
                     for regions in waves:
                         for key,r in regions.items():
-                            dest=(key[2]+(stage+1)*plan.query_shift)%pq
+                            dest=dram_lane(schedule,key,stage+1)
                             dst=slot(schedule,'q',core(h,key[1],dest,key[-1]),(stage+1)%2,r,q_origin(schedule,first,key))
                             copies.append(('q_copy',key,r,qstorage[key],dst)); qstorage[key]=dst
                     time=copy_blocks(schedule,time,copies)+1
@@ -97,7 +108,7 @@ def dram_q_outer(schedule, h, time, drained, stage, waves, held, qstorage, first
     """Q waves outer inside one DRAM stage; a single tile per lane stays resident."""
     layout,plan=schedule.layout,schedule.plan; emit=schedule.events.append; pq=plan.query_parts
     core=lambda b,s,c:lane_core(layout,plan,h,b,s,c)
-    position=lambda key:(key[2]+stage*plan.query_shift)%pq
+    position=lambda key:dram_lane(schedule,key,stage)
     resident=max(map(len,held.values()))==1; live={}; computed=time
     for regions in waves:
         positions={key:position(key) for key in regions}
@@ -138,7 +149,7 @@ def dram_kv_outer(schedule, h, time, drained, stage, waves, held, qstorage, firs
     every Q wave visits it, spilling online state between tiles."""
     layout,plan=schedule.layout,schedule.plan; emit=schedule.events.append; pq=plan.query_parts
     core=lambda b,s,c:lane_core(layout,plan,h,b,s,c)
-    position=lambda key:(key[2]+stage*plan.query_shift)%pq
+    position=lambda key:dram_lane(schedule,key,stage)
     needed={(key[1],key[-1],position(key)) for regions in waves for key in regions}
     count=max(1,*(len(held[x]) for x in needed))
     def restore(at,j):

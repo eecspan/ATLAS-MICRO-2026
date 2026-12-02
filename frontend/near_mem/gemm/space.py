@@ -89,17 +89,19 @@ def schedule_key(plan,counts):
 
 def candidates(problem,cores,capacity,tile_min=8,tile_policy='all',layer_policy='elk',dram_capacity=float('inf'),
                rotation=True,skip=None,single_b=False,receive='sram_consume',layout='local',loops=LOOPS,parts=None,
-               transpose=False,distinct=True):
+               transpose=False,distinct=True,replicate=True):
     """Yields immutable Plans, one ``(ps,a,b,c)`` shell at a time.
 
     ``single_b`` keeps one DRAM copy of B (a graph's weights): an M split
     must then rotate B over its cores instead of replicating it.
     ``receive``/``layout`` select the baseline variants of ``Plan``: DRAM
-    landing rotates only A/B in whole blocks; a global layout stores one
+    landing rotates A/B/C in whole blocks; a global layout stores one
     plan-independent copy, so weights are never replicated. ``loops`` limits
     the micro loop orders; a single fixed loop also fixes the group to 1.
     ``tile_min`` is one minimum or per-axis ``(m, n, k)`` minima; ``parts``
     restricts the spatial partitions, numbered column-major if ``transpose``.
+    ``replicate=False`` keeps only plans rotating every operand over its whole
+    replica group, so no block is ever copied.
 
     ``skip(prefix)`` is asked for every shell (``tile=None``) and every tile
     before loops, groups and layer orders are expanded; ``True`` drops all
@@ -115,6 +117,7 @@ def candidates(problem,cores,capacity,tile_min=8,tile_policy='all',layer_policy=
         periods=product(temporal_parts(ps[1]),temporal_parts(ps[0]),temporal_parts(ps[2])) if rotation else [((1,1),)*3]
         for a,b,c in periods:
             if single_b and layout=='local' and prod(b)!=ps[0]:continue
+            if not replicate and (prod(a),prod(b),prod(c))!=(ps[1],ps[0],ps[2]):continue
             shell=Plan(ps,(1,1,1),a,b,c,receive=receive,layout=layout,transpose=transpose)
             try:
                 shell.validate(problem)

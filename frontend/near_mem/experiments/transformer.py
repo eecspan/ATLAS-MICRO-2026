@@ -28,7 +28,7 @@ from subprocess import TimeoutExpired
 from pathlib import Path
 import time
 
-from ..gemm.plan import load
+from ..gemm.plan import load, replica_bytes
 from ..gemm.space import Proxy, structure
 from ..methods import METHODS, target
 from ..output import variants as output_variants
@@ -128,6 +128,13 @@ class Experiment:
         for row in rows:
             self.record(row)
         return rows
+
+
+def replication(workload, row):
+    """Bytes of operand copies beyond one in a graph configuration (reported, not selected on)."""
+    config = row['configuration']
+    return (sum(replica_bytes(load(v['plan']), workload.problems[k]) for k, v in config['kernels'].items())
+            + AttentionPlan(**config['attention']).replica_bytes(workload.attention))
 
 
 def _graph_job(workload, chip, runs, unique, deadline, key):
@@ -594,7 +601,8 @@ def run(workload, chip, out, method='ours', budget=4, workers=WORKERS, tile_min=
     dump(exp.out/'search.json', dict(gemm=report, **search.report, budget=budget, tiles=tiles, width=width,
                                      candidates=candidates, keep=keep, joint_boundary=joint, clock=clock))
     summary = dict(experiment='transformer', workload=asdict(workload), chip=str(Path(chip).resolve()), method=label,
-                   best=best, cycles=cycles(best), seconds=time.monotonic()-started, deadline=deadline,
+                   best=best, cycles=cycles(best), replication_bytes=replication(workload, best),
+                   seconds=time.monotonic()-started, deadline=deadline,
                    hit_deadline=bool(stop and time.monotonic() > stop), sha256=exp.provenance, clock=clock,
                    **resource_report(best['resources']['total'], cycles(best), chip),
                    breakdown=dict(total=breakdown(best['result']),

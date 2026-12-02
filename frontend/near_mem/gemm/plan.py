@@ -250,6 +250,19 @@ def execution_problem(problem, plan):
     return Problem(*shape, problem.dtype_bytes)
 
 
+def replica_bytes(plan, problem):
+    """Bytes of operand copies beyond one: replicated A/B and split-K C partial sums.
+
+    Local layouts store these copies in DRAM; a global layout (T10) serves
+    them from one DRAM copy to every reader. Gather-based (Flash) plans count 0.
+    """
+    if not isinstance(plan, Plan):
+        return 0
+    sizes = {'A': problem.m*problem.k, 'B': problem.k*problem.n, 'C': problem.m*problem.n}
+    return problem.dtype_bytes*sum((plan.ps[REPLICA_AXIS[v]]//prod(parts)-1)*sizes[v]
+                                   for v,parts in plan.temporal.items())
+
+
 def load(data):
     """A plan from its ``asdict`` form."""
     data={k:tuple(v) if isinstance(v,list) else v for k,v in data.items()}

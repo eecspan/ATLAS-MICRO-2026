@@ -291,3 +291,34 @@ def test_segment_rotation_lowers_and_simulates(tmp_path,output):
     assert meta['dram_write_bytes'] == 16*32*2*(2 if output == 'replicated' else 1)
     measured = graph.simulate(tmp_path/'run')['result']
     assert measured['operators']['attention']['flop_count'] == 2*meta['macs']+meta['vector_ops']
+
+def test_dram_baseline_rotates_q_or_requests_without_replicating(tmp_path):
+    from frontend.near_mem.methods import METHODS
+    p = Attention(6,1,19,8,2,4)
+    layout = KVLayout(p,8); q,k,v = operands(p); expected = dense(p,q,k,v)
+    space = list(METHODS['dram'].attention(layout,1 << 20))
+    assert all(plan.context_parts == 1 and plan.replica_bytes(p) == 0 for plan in space)
+    for shape in ((6,1,19,8,2,4),(1,16,32,4,1,8)):
+        rotating = KVLayout(Attention(*shape),8)
+        norep = METHODS['ours_norep'].attention(rotating,1 << 20)
+        assert norep and all(plan.merges == 1 for plan in norep)
+        assert set(norep) < set(METHODS['ours'].attention(rotating,1 << 20))
+    assert any(plan.context_parts > 1 for plan in METHODS['ours_norep'].attention(KVLayout(Attention(1,16,32,4,1,8),8),1 << 20))
+    batch = [plan for plan in space if plan.batch]
+    assert {plan.query_parts for plan in batch} == {2,4}
+    for plan in batch:
+        s = Schedule(layout,plan)
+        np.testing.assert_allclose(s.replay(q,k,v),expected,atol=1e-12)
+        assert s.buffer_peak() <= plan.sram_bytes(p)
+    assert AttentionPlan(2,4,1,0,1,0,batch=True).replica_bytes(p) == 3*6*32*2
+    chip = make_hardware(tmp_path/'chip',16,64)
+    graph = Graph(chip); layout = KVLayout(p,16); cache = layout.allocate(graph)
+    graph.tensor(0,'q',[6,32]); query = [Region(0,'q',0,0,6,32)]
+    plan = AttentionPlan(4,1,1,0,1,0,dataflow='dram',batch=True)
+    result = compile_attention(graph,layout,plan,query,cache)
+    sig = lambda rs: sorted((r.core,r.row,r.col,r.rows,r.cols) for r in rs)
+    assert sig(result) == sig(endpoints(layout,plan)[1])
+    meta = graph.operations[-1]['metadata']
+    assert meta['rotation_copy_bytes'] > 0
+    measured = graph.simulate(tmp_path/'run')['result']
+    assert measured['operators']['attention']['flop_count'] == 2*meta['macs']+meta['vector_ops']

@@ -75,7 +75,7 @@ class Schedule:
         self.cache = layout.regions() if cache is None else cache
         self.scratch = {}
         self.staged = set()  # KV tiles a previous turn, wave or block already prefetched
-        if plan.batch:
+        if plan.batch and plan.dataflow != 'dram':
             from .attention_flows import build_batch
             build_batch(self)
         elif plan.dataflow == 'dram' or plan.flash:

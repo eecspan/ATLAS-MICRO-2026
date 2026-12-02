@@ -19,7 +19,9 @@ points; ``local`` is the same space restricted to Pt = 1 (an ablation).
 Only our spaces (``boundary``) move DRAM residency per plan, so only they
 choose reduction outputs jointly with their neighbours in a graph; every
 baseline keeps the boundary its dataflow prescribes.
-Baselines keep only their own dataflow: T10 rotates on chip over one
+Baselines keep only their own dataflow: ``dram`` rotates every operand over
+its whole group through DRAM, never replicating (``ours_norep`` is our
+space without replication, an ablation); T10 rotates on chip over one
 plan-independent DRAM layout with its fixed ``mnk`` loop; FlashGEMM
 all-gathers single-copy blocks.
 """
@@ -49,6 +51,8 @@ class Method:
     # Each method owns its fused dataflow; proxy/lowering/output policies are shared.
     attention_mode: str = 'native'
     loops: tuple = LOOPS
+    # False: every GEMM operand and attention Q rotates over its whole group, never copied.
+    replicate: bool = True
 
     def oriented(self, cores):
         """Whether this method's plans come in both mesh orientations."""
@@ -114,7 +118,7 @@ class Method:
         # channel loads (``gemm.noc``) do tell the orientations apart.
         plans = (p for t in ((False, True) if orient and self.oriented(cores) else (False,)) for p in candidates(
             work, cores, sram, tile_min, tile_policy, layer_policy, dram, self.rotation, adapted_skip, single_b,
-            self.receive, self.layout, self.loops, transpose=t))
+            self.receive, self.layout, self.loops, transpose=t, replicate=self.replicate))
         if execution == problem.shape:
             return plans
         return (_padding_metadata(p, problem.shape, execution) for p in plans)
@@ -122,9 +126,9 @@ class Method:
     def attention(self, layout, sram):
         """Method-local fused space; no implicit TP fallback for the DRAM ring."""
         if self.attention_mode == 'ours':
-            return list(attention_plans(layout, sram, True))
+            return list(attention_plans(layout, sram, True, replicate=self.replicate))
         if self.attention_mode in ('t10', 'dram'):
-            return list(attention_plans(layout, sram, dataflow=self.attention_mode))
+            return list(attention_plans(layout, sram, dataflow=self.attention_mode, replicate=self.replicate))
         if self.attention_mode == 'flash':
             return [p for flow in ('flash_os','flash_ws') for p in attention_plans(layout,sram,dataflow=flow)]
         if self.attention_mode == 'native':
@@ -149,8 +153,11 @@ METHODS = {m.name: m for m in (
            boundary=True),
     Method('ours', 'our full space: Ps and temporal rotation Pt of A/B/C (Pt = 1 included) and of fused-attention '
            'Q/KV tiles', True, True, attention_mode='ours'),
-    Method('dram', 'DRAM-level rotation: rotated A/B/C blocks are forwarded DRAM to DRAM and re-read',
-           True, True, receive='dram_land', attention_mode='dram'),
+    Method('dram', 'DRAM-level pure rotation: A/B/C (and attention Q) rotate over their whole groups without '
+           'replication; rotated blocks are forwarded DRAM to DRAM and re-read',
+           True, True, receive='dram_land', attention_mode='dram', replicate=False),
+    Method('ours_norep', 'ablation: our space without replication (every operand and attention Q rotates over '
+           'its whole group)', True, True, attention_mode='ours', replicate=False),
     Method('t10', 'improved T10: on-chip Ps/Pt rotation over one plan-independent global DRAM layout, mnk loop',
            True, layout='global', loops=('mnk',), attention_mode='t10'),
     Method('flash', 'FlashGEMM: single-copy blocks, per-K-tile row/column all-gathers overlapped with compute',
