@@ -1,0 +1,33 @@
+# cal_c1_1g: 4 cores (2x2 mesh), 1024 MAC/core, 2048 KiB SRAM/core,
+# 1x64 GB/s DRAM/core (0.3 TB/s chip), 32 B links, 1 GHz.
+architecture:
+  frequency: 1000
+  core_num: 4
+  core:
+    controller:
+      power: 0.1812
+      area: 0.9163
+    matrix:
+      mac_num: 1024
+      power: 0.4166
+      area: 1.7501
+    vector:
+      vec_num: 64
+      power: 0.0502
+      area: 0.1667
+    buffer:
+      buffer_size: 2048
+      read_bw: 8192.0
+      write_bw: 8192.0
+      power: 2.5434
+      area: 7.8922
+  dram:
+    config_path: experiments/hw_search/configs/cal_c1_1g/dram.yaml
+    power: 0.3413
+    area: 0.3124
+  noc:
+    topology: mesh
+    config_path: experiments/hw_search/configs/cal_c1_1g/mesh
+    flit_size: 32
+    power: 0.0297
+    area: 0.4123

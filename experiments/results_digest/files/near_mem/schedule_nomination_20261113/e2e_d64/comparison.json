@@ -1,0 +1,24 @@
+{
+  "old_cycles": 201348,
+  "new_cycles": 194317,
+  "change_percent": -3.491964161551142,
+  "new_wall_seconds": 579.3956280779094,
+  "workers": 4,
+  "historical_wall_seconds_not_comparable": 345.9689110741019,
+  "old_measured": {
+    "qkv": 32,
+    "attention": 5,
+    "output": 32,
+    "expand": 32,
+    "contract": 32
+  },
+  "new_measured": {
+    "qkv": 28,
+    "attention": 5,
+    "output": 28,
+    "expand": 20,
+    "contract": 20
+  },
+  "whole_graph_measurements": 22,
+  "whole_graph_report_rows": 23
+}

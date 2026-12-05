@@ -1,0 +1,33 @@
+# v64: 64 cores (8x8 mesh), 4096 MAC/core, 8192 KiB SRAM/core,
+# 4x64 GB/s DRAM/core (16.4 TB/s chip), 64 B links, 1 GHz.
+architecture:
+  frequency: 1000
+  core_num: 64
+  core:
+    controller:
+      power: 0.1812
+      area: 0.9163
+    matrix:
+      mac_num: 4096
+      power: 1.6666
+      area: 7.0003
+    vector:
+      vec_num: 256
+      power: 0.2007
+      area: 0.6667
+    buffer:
+      buffer_size: 8192
+      read_bw: 8192.0
+      write_bw: 8192.0
+      power: 10.1736
+      area: 31.5688
+  dram:
+    config_path: experiments/hw_search/configs/v64/dram.yaml
+    power: 1.3652
+    area: 1.2495
+  noc:
+    topology: mesh
+    config_path: experiments/hw_search/configs/v64/mesh
+    flit_size: 64
+    power: 0.0594
+    area: 0.8246

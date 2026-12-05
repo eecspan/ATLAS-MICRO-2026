@@ -1,0 +1,76 @@
+{
+  "experiment": "inference",
+  "method": "ours",
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_qwen32b_1m_prefill_decode32_20261117/code/experiments/e2e_c64/configs/chip.yaml",
+  "workload": {
+    "batch": 32,
+    "input": 4096,
+    "generate": 4096,
+    "chunk": 512,
+    "layers": 64,
+    "phases": [
+      "decode"
+    ],
+    "query_heads": 40,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 27648
+  },
+  "phases": {
+    "decode": {
+      "workload": {
+        "batch": 32,
+        "queries": 1,
+        "context": 6144,
+        "query_heads": 40,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 27648,
+        "rope": true
+      },
+      "layer_cycles": 211279,
+      "steps": 4096,
+      "cycles": 55385522176,
+      "hit_deadline": false,
+      "resources": {
+        "macs": 4617948836659200,
+        "vector_ops": 37356719570944,
+        "sram_read_bytes": 1019272948088832,
+        "sram_write_bytes": 93401814925312,
+        "dram_read_bytes": 477558487384064,
+        "dram_write_bytes": 9443559342080,
+        "noc_bytes": 26818044231680,
+        "noc_byte_hops": 46106742358016
+      },
+      "utilization": {
+        "compute": 0.678534071062434,
+        "dram": 0.5366789884465565,
+        "noc": 0.02903422218285503
+      },
+      "energy_j": {
+        "compute": 3987.499388942418,
+        "sram": 169.12656397814987,
+        "dram": 2571.3708067140406,
+        "noc": 225.00090270711806,
+        "static": 1351.300400891822,
+        "total": 8304.29806323355
+      },
+      "breakdown": {
+        "cycles": 211279,
+        "on_chip": 158067,
+        "exposed_dram": 41433,
+        "exposed_noc": 10939,
+        "exposed_dram_noc": 840,
+        "busy": {
+          "matrix": 143616,
+          "vector": 18891,
+          "dram": 156894,
+          "noc": 34843
+        }
+      }
+    }
+  },
+  "cycles": 55385522176,
+  "energy_j": 8304.29806323355,
+  "tpot_cycles": 13521856
+}

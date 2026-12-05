@@ -1,0 +1,23 @@
+{
+  "reference": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_three_optimizations_20261112/atlas/d64/search_current/decode",
+  "settings": {
+    "budget": 4,
+    "tiles": 2,
+    "passes": 2,
+    "width": 64,
+    "keep": 8,
+    "refine": 3,
+    "attention_budget": 32
+  },
+  "workers": 4,
+  "workload": {
+    "batch": 64,
+    "queries": 1,
+    "context": 2176,
+    "query_heads": 32,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 14336,
+    "rope": true
+  }
+}

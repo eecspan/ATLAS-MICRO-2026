@@ -1,0 +1,65 @@
+{
+  "best": {
+    "plan": {
+      "ps": [
+        1,
+        16,
+        1
+      ],
+      "tile": [
+        16,
+        64,
+        4096
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "c": [
+        1,
+        1
+      ],
+      "loop": "mnk",
+      "group": [
+        1,
+        1,
+        1
+      ],
+      "layer_order": [],
+      "panel": null,
+      "receive": "sram_consume"
+    },
+    "result": {
+      "e2e_cycles": 6335,
+      "matrix_cycles": 3282,
+      "vector_cycles": 18,
+      "buffer_cycles": 126,
+      "dram_cycles": 3706,
+      "noc_cycles": 0,
+      "flop_count": 805404672.0,
+      "memory_access_bytes": 52625408.0,
+      "operators": {
+        "gemm_16_384_4096": {
+          "e2e_cycles": 4243,
+          "matrix_cycles": 3282,
+          "vector_cycles": 18,
+          "buffer_cycles": 126,
+          "dram_cycles": 3706,
+          "noc_cycles": 0,
+          "flop_count": 805404672.0,
+          "memory_access_bytes": 52625408.0,
+          "span": 4243
+        }
+      },
+      "kernel_cycles": 4243,
+      "distribution_cycles": 2092
+    },
+    "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/nocredit/gemm_atlas_16_6144_4096/native/ps_1_16_1",
+    "exact_tuning_replay": true
+  },
+  "partitions": 1
+}

@@ -1,0 +1,450 @@
+[
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 32,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 32,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 32,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 32,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 32,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 32,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 32,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 32,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "llama3b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 32,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 32,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 32,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 32,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "qwen7b",
+"batch": 64,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 32,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 32,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 32,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 32,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 128,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 128,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 2048,
+"method": "ours"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 2048,
+"method": "tp"
+},
+{
+"chip": "h4_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 2048,
+"method": "ours"
+}
+]

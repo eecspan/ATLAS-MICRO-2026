@@ -1,0 +1,2918 @@
+[
+ {
+  "plan": "8_1_16_0_0_1_sharded_ring_placed",
+  "proxy": 165103.0,
+  "proxy_s": 0.258969783782959,
+  "measured": 164495
+ },
+ {
+  "plan": "8_1_32_256_0_1_sharded_ring_placed",
+  "proxy": 172039.0,
+  "proxy_s": 0.18499469757080078,
+  "measured": 170698
+ },
+ {
+  "plan": "8_1_16_0_1_0_sharded_ring_placed",
+  "proxy": 178711.0,
+  "proxy_s": 0.20444536209106445,
+  "measured": 173568
+ },
+ {
+  "plan": "8_1_16_0_7_0_sharded_ring_placed",
+  "proxy": 178711.0,
+  "proxy_s": 0.22301363945007324,
+  "measured": 172993
+ },
+ {
+  "plan": "8_1_8_0_1_0_sharded_ring_placed",
+  "proxy": 181095.0,
+  "proxy_s": 0.4655158519744873,
+  "measured": 175332
+ },
+ {
+  "plan": "8_1_8_0_7_0_sharded_ring_placed",
+  "proxy": 181095.0,
+  "proxy_s": 0.4250309467315674,
+  "measured": 174779
+ },
+ {
+  "plan": "8_1_4_0_1_0_sharded_ring_placed",
+  "proxy": 185871.0,
+  "proxy_s": 0.8405342102050781,
+  "measured": 181257
+ },
+ {
+  "plan": "8_1_4_0_7_0_sharded_ring_placed",
+  "proxy": 185871.0,
+  "proxy_s": 0.8284399509429932,
+  "measured": 180561
+ },
+ {
+  "plan": "8_1_8_0_0_1_sharded_ring_placed",
+  "proxy": 188935.0,
+  "proxy_s": 0.4322783946990967,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_0_1_sharded_ring_placed",
+  "proxy": 189998.0,
+  "proxy_s": 0.18973207473754883,
+  "measured": 189984
+ },
+ {
+  "plan": "4_2_32_256_0_1_first_ring_placed",
+  "proxy": 189998.0,
+  "proxy_s": 0.24106121063232422,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_0_1_last_ring_placed",
+  "proxy": 189998.0,
+  "proxy_s": 0.20752358436584473,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_0_1_replicated_ring_placed",
+  "proxy": 191276.0,
+  "proxy_s": 0.22765898704528809,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_2_1_sharded_ring_placed",
+  "proxy": 192291.0,
+  "proxy_s": 0.3271632194519043,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_6_7_sharded_ring_placed",
+  "proxy": 192291.0,
+  "proxy_s": 0.23187994956970215,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_0_1_sharded_ring_placed",
+  "proxy": 195735.0,
+  "proxy_s": 0.2528378963470459,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_1_0_sharded_ring_placed",
+  "proxy": 199227.0,
+  "proxy_s": 0.1998145580291748,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_1_2_sharded_ring_placed",
+  "proxy": 199227.0,
+  "proxy_s": 0.22081589698791504,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_7_6_sharded_ring_placed",
+  "proxy": 199227.0,
+  "proxy_s": 0.2352743148803711,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_7_0_sharded_ring_placed",
+  "proxy": 199227.0,
+  "proxy_s": 0.18579888343811035,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_1_2_sharded_ring_placed",
+  "proxy": 200215.0,
+  "proxy_s": 0.26397275924682617,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_7_6_sharded_ring_placed",
+  "proxy": 200215.0,
+  "proxy_s": 0.29894042015075684,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_0_1_sharded_ring_placed",
+  "proxy": 208180.0,
+  "proxy_s": 0.2572047710418701,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_0_1_first_ring_placed",
+  "proxy": 208180.0,
+  "proxy_s": 0.2669191360473633,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_0_1_last_ring_placed",
+  "proxy": 208180.0,
+  "proxy_s": 0.25196170806884766,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_0_1_replicated_ring_placed",
+  "proxy": 209460.0,
+  "proxy_s": 0.2116560935974121,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_0_1_sharded_ring_placed",
+  "proxy": 212014.0,
+  "proxy_s": 0.21607637405395508,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_0_1_first_ring_placed",
+  "proxy": 212014.0,
+  "proxy_s": 0.2688634395599365,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_0_1_last_ring_placed",
+  "proxy": 212014.0,
+  "proxy_s": 0.2787284851074219,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_0_1_replicated_ring_placed",
+  "proxy": 213288.0,
+  "proxy_s": 0.2825610637664795,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_1_0_sharded_ring_placed",
+  "proxy": 214399.0,
+  "proxy_s": 3.3691537380218506,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_7_0_sharded_ring_placed",
+  "proxy": 214399.0,
+  "proxy_s": 3.5917160511016846,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_2_1_sharded_ring_placed",
+  "proxy": 216207.0,
+  "proxy_s": 0.43312549591064453,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_6_7_sharded_ring_placed",
+  "proxy": 216207.0,
+  "proxy_s": 0.4583861827850342,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_0_sharded_ring_placed",
+  "proxy": 216886.0,
+  "proxy_s": 0.2851591110229492,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_0_first_ring_placed",
+  "proxy": 216886.0,
+  "proxy_s": 0.311800479888916,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_0_last_ring_placed",
+  "proxy": 216886.0,
+  "proxy_s": 0.33631396293640137,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_0_sharded_ring_placed",
+  "proxy": 216886.0,
+  "proxy_s": 0.2299950122833252,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_0_first_ring_placed",
+  "proxy": 216886.0,
+  "proxy_s": 0.22946500778198242,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_0_last_ring_placed",
+  "proxy": 216886.0,
+  "proxy_s": 0.227034330368042,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_0_replicated_ring_placed",
+  "proxy": 218160.0,
+  "proxy_s": 0.2885589599609375,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_0_replicated_ring_placed",
+  "proxy": 218160.0,
+  "proxy_s": 0.23315691947937012,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_2_1_sharded_ring_placed",
+  "proxy": 226387.0,
+  "proxy_s": 0.2247152328491211,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_6_7_sharded_ring_placed",
+  "proxy": 226387.0,
+  "proxy_s": 0.21170902252197266,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_3_2_sharded_ring_placed",
+  "proxy": 227375.0,
+  "proxy_s": 0.25608325004577637,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_5_6_sharded_ring_placed",
+  "proxy": 227375.0,
+  "proxy_s": 0.23158979415893555,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_2_3_sharded_ring_placed",
+  "proxy": 231749.0,
+  "proxy_s": 0.19443964958190918,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_6_5_sharded_ring_placed",
+  "proxy": 231749.0,
+  "proxy_s": 0.26520442962646484,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_0_sharded_ring_placed",
+  "proxy": 236582.0,
+  "proxy_s": 0.20679140090942383,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_0_first_ring_placed",
+  "proxy": 236582.0,
+  "proxy_s": 0.20308995246887207,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_0_last_ring_placed",
+  "proxy": 236582.0,
+  "proxy_s": 0.19540023803710938,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_0_sharded_ring_placed",
+  "proxy": 236582.0,
+  "proxy_s": 0.1886143684387207,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_0_first_ring_placed",
+  "proxy": 236582.0,
+  "proxy_s": 0.20290327072143555,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_0_last_ring_placed",
+  "proxy": 236582.0,
+  "proxy_s": 0.19298386573791504,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_0_replicated_ring_placed",
+  "proxy": 237860.0,
+  "proxy_s": 0.21853971481323242,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_0_replicated_ring_placed",
+  "proxy": 237860.0,
+  "proxy_s": 0.2741124629974365,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_0_sharded_ring_placed",
+  "proxy": 240078.0,
+  "proxy_s": 0.5184297561645508,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_0_first_ring_placed",
+  "proxy": 240078.0,
+  "proxy_s": 0.598229169845581,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_0_last_ring_placed",
+  "proxy": 240078.0,
+  "proxy_s": 0.5461139678955078,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_0_sharded_ring_placed",
+  "proxy": 240078.0,
+  "proxy_s": 0.5855417251586914,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_0_first_ring_placed",
+  "proxy": 240078.0,
+  "proxy_s": 0.8000624179840088,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_0_last_ring_placed",
+  "proxy": 240078.0,
+  "proxy_s": 0.583528995513916,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_0_replicated_ring_placed",
+  "proxy": 241344.0,
+  "proxy_s": 0.6161351203918457,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_0_replicated_ring_placed",
+  "proxy": 241344.0,
+  "proxy_s": 0.5914323329925537,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_2_3_sharded_ring_placed",
+  "proxy": 246051.0,
+  "proxy_s": 0.2551555633544922,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_6_5_sharded_ring_placed",
+  "proxy": 246051.0,
+  "proxy_s": 0.29764842987060547,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_0_1_sharded_ring_placed",
+  "proxy": 248616.0,
+  "proxy_s": 0.25170445442199707,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_0_1_first_ring_placed",
+  "proxy": 248616.0,
+  "proxy_s": 0.1733853816986084,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_0_1_last_ring_placed",
+  "proxy": 248616.0,
+  "proxy_s": 0.19664931297302246,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_0_1_sharded_ring_placed",
+  "proxy": 249140.0,
+  "proxy_s": 0.218369722366333,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_0_1_first_ring_placed",
+  "proxy": 249140.0,
+  "proxy_s": 0.1852562427520752,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_0_1_last_ring_placed",
+  "proxy": 249140.0,
+  "proxy_s": 0.17568182945251465,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_3_2_sharded_ring_placed",
+  "proxy": 253547.0,
+  "proxy_s": 0.2914247512817383,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_5_6_sharded_ring_placed",
+  "proxy": 253547.0,
+  "proxy_s": 0.22351408004760742,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_2_sharded_ring_placed",
+  "proxy": 255002.0,
+  "proxy_s": 0.24581289291381836,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_2_first_ring_placed",
+  "proxy": 255002.0,
+  "proxy_s": 0.23000836372375488,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_2_last_ring_placed",
+  "proxy": 255002.0,
+  "proxy_s": 0.2943544387817383,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_2_sharded_ring_placed",
+  "proxy": 255002.0,
+  "proxy_s": 0.25278401374816895,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_2_first_ring_placed",
+  "proxy": 255002.0,
+  "proxy_s": 0.23400235176086426,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_2_last_ring_placed",
+  "proxy": 255002.0,
+  "proxy_s": 0.2458648681640625,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_1_2_replicated_ring_placed",
+  "proxy": 256280.0,
+  "proxy_s": 0.24611163139343262,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_3_2_replicated_ring_placed",
+  "proxy": 256280.0,
+  "proxy_s": 0.23481202125549316,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_0_1_replicated_ring_placed",
+  "proxy": 256288.0,
+  "proxy_s": 0.2351086139678955,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_0_1_replicated_ring_placed",
+  "proxy": 256800.0,
+  "proxy_s": 0.24436116218566895,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_0_1_sharded_ring_placed",
+  "proxy": 258111.0,
+  "proxy_s": 0.768157958984375,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_1_sharded_ring_placed",
+  "proxy": 258598.0,
+  "proxy_s": 0.3044137954711914,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_1_first_ring_placed",
+  "proxy": 258598.0,
+  "proxy_s": 0.2969651222229004,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_1_last_ring_placed",
+  "proxy": 258598.0,
+  "proxy_s": 0.30231499671936035,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_3_sharded_ring_placed",
+  "proxy": 258598.0,
+  "proxy_s": 0.2791249752044678,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_3_first_ring_placed",
+  "proxy": 258598.0,
+  "proxy_s": 0.27216362953186035,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_3_last_ring_placed",
+  "proxy": 258598.0,
+  "proxy_s": 0.2763645648956299,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_1_replicated_ring_placed",
+  "proxy": 259872.0,
+  "proxy_s": 0.2989931106567383,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_2_3_replicated_ring_placed",
+  "proxy": 259872.0,
+  "proxy_s": 0.2884852886199951,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_1_0_sharded_ring_placed",
+  "proxy": 263670.0,
+  "proxy_s": 0.2674739360809326,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_1_2_sharded_ring_placed",
+  "proxy": 263670.0,
+  "proxy_s": 0.2706608772277832,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_7_6_sharded_ring_placed",
+  "proxy": 263670.0,
+  "proxy_s": 0.2531392574310303,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_7_0_sharded_ring_placed",
+  "proxy": 263670.0,
+  "proxy_s": 0.21006035804748535,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_1_2_sharded_ring_placed",
+  "proxy": 267111.0,
+  "proxy_s": 0.44818925857543945,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_7_6_sharded_ring_placed",
+  "proxy": 267111.0,
+  "proxy_s": 0.5097589492797852,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_4_3_sharded_ring_placed",
+  "proxy": 273211.0,
+  "proxy_s": 0.2473292350769043,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_4_5_sharded_ring_placed",
+  "proxy": 273211.0,
+  "proxy_s": 0.22697973251342773,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_3_4_sharded_ring_placed",
+  "proxy": 275037.0,
+  "proxy_s": 0.21343469619750977,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_5_4_sharded_ring_placed",
+  "proxy": 275037.0,
+  "proxy_s": 0.20891666412353516,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_1_sharded_ring_placed",
+  "proxy": 283142.0,
+  "proxy_s": 0.2470414638519287,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_1_first_ring_placed",
+  "proxy": 283142.0,
+  "proxy_s": 0.2523536682128906,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_1_last_ring_placed",
+  "proxy": 283142.0,
+  "proxy_s": 0.25519490242004395,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_3_sharded_ring_placed",
+  "proxy": 283142.0,
+  "proxy_s": 0.21808147430419922,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_3_first_ring_placed",
+  "proxy": 283142.0,
+  "proxy_s": 0.2606332302093506,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_3_last_ring_placed",
+  "proxy": 283142.0,
+  "proxy_s": 0.29154205322265625,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_1_0_sharded_ring_placed",
+  "proxy": 283340.0,
+  "proxy_s": 0.33773303031921387,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_1_0_first_ring_placed",
+  "proxy": 283340.0,
+  "proxy_s": 0.310837984085083,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_1_0_last_ring_placed",
+  "proxy": 283340.0,
+  "proxy_s": 0.2372126579284668,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_1_replicated_ring_placed",
+  "proxy": 284420.0,
+  "proxy_s": 0.23726868629455566,
+  "measured": null
+ },
+ {
+  "plan": "4_2_32_256_2_3_replicated_ring_placed",
+  "proxy": 284420.0,
+  "proxy_s": 0.2895686626434326,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_2_1_sharded_ring_placed",
+  "proxy": 285551.0,
+  "proxy_s": 1.083723545074463,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_6_7_sharded_ring_placed",
+  "proxy": 285551.0,
+  "proxy_s": 0.9979515075683594,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_4_3_sharded_ring_placed",
+  "proxy": 286069.0,
+  "proxy_s": 0.21514344215393066,
+  "measured": null
+ },
+ {
+  "plan": "8_1_32_256_4_5_sharded_ring_placed",
+  "proxy": 286069.0,
+  "proxy_s": 0.2070329189300537,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_0_sharded_ring_placed",
+  "proxy": 286494.0,
+  "proxy_s": 1.1063916683197021,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_0_first_ring_placed",
+  "proxy": 286494.0,
+  "proxy_s": 1.3049490451812744,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_0_last_ring_placed",
+  "proxy": 286494.0,
+  "proxy_s": 1.152888536453247,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_0_sharded_ring_placed",
+  "proxy": 286494.0,
+  "proxy_s": 1.059765100479126,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_0_first_ring_placed",
+  "proxy": 286494.0,
+  "proxy_s": 1.2808077335357666,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_0_last_ring_placed",
+  "proxy": 286494.0,
+  "proxy_s": 1.2215065956115723,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_0_replicated_ring_placed",
+  "proxy": 287744.0,
+  "proxy_s": 1.4064462184906006,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_0_replicated_ring_placed",
+  "proxy": 287744.0,
+  "proxy_s": 1.4216907024383545,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_0_1_sharded_ring_placed",
+  "proxy": 290430.0,
+  "proxy_s": 0.5214488506317139,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_0_1_first_ring_placed",
+  "proxy": 290430.0,
+  "proxy_s": 0.5100855827331543,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_0_1_last_ring_placed",
+  "proxy": 290430.0,
+  "proxy_s": 0.5232319831848145,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_2_sharded_ring_placed",
+  "proxy": 290614.0,
+  "proxy_s": 0.35040712356567383,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_2_first_ring_placed",
+  "proxy": 290614.0,
+  "proxy_s": 0.26032257080078125,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_2_last_ring_placed",
+  "proxy": 290614.0,
+  "proxy_s": 0.2712068557739258,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_2_sharded_ring_placed",
+  "proxy": 290614.0,
+  "proxy_s": 0.27895569801330566,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_2_first_ring_placed",
+  "proxy": 290614.0,
+  "proxy_s": 0.2753627300262451,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_2_last_ring_placed",
+  "proxy": 290614.0,
+  "proxy_s": 0.27675724029541016,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_1_0_replicated_ring_placed",
+  "proxy": 290976.0,
+  "proxy_s": 0.36688947677612305,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_0_1_replicated_ring_placed",
+  "proxy": 291696.0,
+  "proxy_s": 0.5500705242156982,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_3_4_sharded_ring_placed",
+  "proxy": 291887.0,
+  "proxy_s": 0.2800734043121338,
+  "measured": null
+ },
+ {
+  "plan": "8_1_16_0_5_4_sharded_ring_placed",
+  "proxy": 291887.0,
+  "proxy_s": 0.32604289054870605,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_1_2_replicated_ring_placed",
+  "proxy": 291888.0,
+  "proxy_s": 0.29936957359313965,
+  "measured": null
+ },
+ {
+  "plan": "4_2_16_0_3_2_replicated_ring_placed",
+  "proxy": 291888.0,
+  "proxy_s": 0.25067901611328125,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_3_2_sharded_ring_placed",
+  "proxy": 294327.0,
+  "proxy_s": 0.48265695571899414,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_5_6_sharded_ring_placed",
+  "proxy": 294327.0,
+  "proxy_s": 0.486663818359375,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_1_0_sharded_ring_placed",
+  "proxy": 298956.0,
+  "proxy_s": 0.2083725929260254,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_1_0_first_ring_placed",
+  "proxy": 298956.0,
+  "proxy_s": 0.21607708930969238,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_1_0_last_ring_placed",
+  "proxy": 298956.0,
+  "proxy_s": 0.2440633773803711,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_0_1_sharded_ring_placed",
+  "proxy": 301436.0,
+  "proxy_s": 0.256206750869751,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_0_1_first_ring_placed",
+  "proxy": 301436.0,
+  "proxy_s": 0.31678295135498047,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_0_1_last_ring_placed",
+  "proxy": 301436.0,
+  "proxy_s": 0.25076961517333984,
+  "measured": null
+ },
+ {
+  "plan": "2_4_32_256_1_0_replicated_ring_placed",
+  "proxy": 306616.0,
+  "proxy_s": 0.24198651313781738,
+  "measured": null
+ },
+ {
+  "plan": "2_4_16_0_0_1_replicated_ring_placed",
+  "proxy": 309072.0,
+  "proxy_s": 0.355053186416626,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_0_sharded_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.2109534740447998,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_0_first_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.21956992149353027,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_0_last_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.2223210334777832,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_2_sharded_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.2703571319580078,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_2_first_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.2686316967010498,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_2_last_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.3043801784515381,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_2_sharded_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.3150594234466553,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_2_first_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.26603174209594727,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_2_last_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.27003955841064453,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_0_sharded_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.21683573722839355,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_0_first_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.22457480430603027,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_0_last_ring_placed",
+  "proxy": 324610.0,
+  "proxy_s": 0.22208142280578613,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_0_replicated_ring_placed",
+  "proxy": 325890.0,
+  "proxy_s": 0.23099255561828613,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_1_2_replicated_ring_placed",
+  "proxy": 325890.0,
+  "proxy_s": 0.2833988666534424,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_2_replicated_ring_placed",
+  "proxy": 325890.0,
+  "proxy_s": 0.26281118392944336,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_3_0_replicated_ring_placed",
+  "proxy": 325890.0,
+  "proxy_s": 0.22201323509216309,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_1_0_sharded_ring_placed",
+  "proxy": 329756.0,
+  "proxy_s": 0.5178225040435791,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_1_0_first_ring_placed",
+  "proxy": 329756.0,
+  "proxy_s": 0.6662867069244385,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_1_0_last_ring_placed",
+  "proxy": 329756.0,
+  "proxy_s": 0.6924200057983398,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_2_1_sharded_ring_placed",
+  "proxy": 331570.0,
+  "proxy_s": 0.2995014190673828,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_2_3_sharded_ring_placed",
+  "proxy": 331570.0,
+  "proxy_s": 0.351168155670166,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_6_5_sharded_ring_placed",
+  "proxy": 331570.0,
+  "proxy_s": 0.2664070129394531,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_6_7_sharded_ring_placed",
+  "proxy": 331570.0,
+  "proxy_s": 0.24864721298217773,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_1_sharded_ring_placed",
+  "proxy": 337134.0,
+  "proxy_s": 0.6588029861450195,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_1_first_ring_placed",
+  "proxy": 337134.0,
+  "proxy_s": 0.6788327693939209,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_1_last_ring_placed",
+  "proxy": 337134.0,
+  "proxy_s": 0.6424260139465332,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_3_sharded_ring_placed",
+  "proxy": 337134.0,
+  "proxy_s": 0.6543598175048828,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_3_first_ring_placed",
+  "proxy": 337134.0,
+  "proxy_s": 0.6006309986114502,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_3_last_ring_placed",
+  "proxy": 337134.0,
+  "proxy_s": 0.6243143081665039,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_1_0_replicated_ring_placed",
+  "proxy": 337344.0,
+  "proxy_s": 0.6086654663085938,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_1_replicated_ring_placed",
+  "proxy": 338400.0,
+  "proxy_s": 0.5885593891143799,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_2_3_replicated_ring_placed",
+  "proxy": 338400.0,
+  "proxy_s": 0.6403355598449707,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_2_3_sharded_ring_placed",
+  "proxy": 345231.0,
+  "proxy_s": 0.5955667495727539,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_6_5_sharded_ring_placed",
+  "proxy": 345231.0,
+  "proxy_s": 0.45343995094299316,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_0_1_sharded_ring_placed",
+  "proxy": 362527.0,
+  "proxy_s": 0.1768481731414795,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_4_3_sharded_ring_placed",
+  "proxy": 372447.0,
+  "proxy_s": 0.5498652458190918,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_4_5_sharded_ring_placed",
+  "proxy": 372447.0,
+  "proxy_s": 0.4221172332763672,
+  "measured": null
+ },
+ {
+  "plan": "1_8_32_256_0_1_sharded_ring_placed",
+  "proxy": 374360.0,
+  "proxy_s": 0.45841360092163086,
+  "measured": null
+ },
+ {
+  "plan": "1_8_32_256_0_1_first_ring_placed",
+  "proxy": 374360.0,
+  "proxy_s": 0.40137743949890137,
+  "measured": null
+ },
+ {
+  "plan": "1_8_32_256_0_1_last_ring_placed",
+  "proxy": 374360.0,
+  "proxy_s": 0.4681832790374756,
+  "measured": null
+ },
+ {
+  "plan": "1_8_16_0_0_1_sharded_ring_placed",
+  "proxy": 376664.0,
+  "proxy_s": 0.7120981216430664,
+  "measured": null
+ },
+ {
+  "plan": "1_8_16_0_0_1_first_ring_placed",
+  "proxy": 376664.0,
+  "proxy_s": 0.6166741847991943,
+  "measured": null
+ },
+ {
+  "plan": "1_8_16_0_0_1_last_ring_placed",
+  "proxy": 376664.0,
+  "proxy_s": 0.7708182334899902,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_0_1_sharded_ring_placed",
+  "proxy": 383127.0,
+  "proxy_s": 0.4266674518585205,
+  "measured": null
+ },
+ {
+  "plan": "1_8_64_64_0_1_sharded_ring_placed",
+  "proxy": 391672.0,
+  "proxy_s": 0.3727998733520508,
+  "measured": null
+ },
+ {
+  "plan": "1_8_64_64_0_1_first_ring_placed",
+  "proxy": 391672.0,
+  "proxy_s": 0.31460118293762207,
+  "measured": null
+ },
+ {
+  "plan": "1_8_64_64_0_1_last_ring_placed",
+  "proxy": 391672.0,
+  "proxy_s": 0.30181264877319336,
+  "measured": null
+ },
+ {
+  "plan": "1_8_8_0_0_1_sharded_ring_placed",
+  "proxy": 395960.0,
+  "proxy_s": 1.3775856494903564,
+  "measured": null
+ },
+ {
+  "plan": "1_8_8_0_0_1_first_ring_placed",
+  "proxy": 395960.0,
+  "proxy_s": 1.7326345443725586,
+  "measured": null
+ },
+ {
+  "plan": "1_8_8_0_0_1_last_ring_placed",
+  "proxy": 395960.0,
+  "proxy_s": 1.7426033020019531,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_0_1_sharded_ring_placed",
+  "proxy": 398462.0,
+  "proxy_s": 0.24817419052124023,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_0_1_first_ring_placed",
+  "proxy": 398462.0,
+  "proxy_s": 0.2756223678588867,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_0_1_last_ring_placed",
+  "proxy": 398462.0,
+  "proxy_s": 0.25269436836242676,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_3_2_sharded_ring_placed",
+  "proxy": 399470.0,
+  "proxy_s": 0.2904059886932373,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_3_4_sharded_ring_placed",
+  "proxy": 399470.0,
+  "proxy_s": 0.290449857711792,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_5_4_sharded_ring_placed",
+  "proxy": 399470.0,
+  "proxy_s": 0.2434995174407959,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_5_6_sharded_ring_placed",
+  "proxy": 399470.0,
+  "proxy_s": 0.30022501945495605,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_0_1_sharded_ring_placed",
+  "proxy": 400701.0,
+  "proxy_s": 0.21808576583862305,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_1_2_sharded_ring_placed",
+  "proxy": 400911.0,
+  "proxy_s": 0.9180049896240234,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_7_6_sharded_ring_placed",
+  "proxy": 400911.0,
+  "proxy_s": 0.9062492847442627,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_0_1_replicated_ring_placed",
+  "proxy": 401016.0,
+  "proxy_s": 0.3095989227294922,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_1_0_sharded_ring_placed",
+  "proxy": 403836.0,
+  "proxy_s": 0.21325254440307617,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_1_0_first_ring_placed",
+  "proxy": 403836.0,
+  "proxy_s": 0.22547221183776855,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_1_0_last_ring_placed",
+  "proxy": 403836.0,
+  "proxy_s": 0.2239370346069336,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_1_0_sharded_ring_placed",
+  "proxy": 409135.0,
+  "proxy_s": 0.21524500846862793,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_1_2_sharded_ring_placed",
+  "proxy": 409135.0,
+  "proxy_s": 0.22783803939819336,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_3_2_sharded_ring_placed",
+  "proxy": 409135.0,
+  "proxy_s": 0.26215505599975586,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_3_0_sharded_ring_placed",
+  "proxy": 409135.0,
+  "proxy_s": 0.20308780670166016,
+  "measured": null
+ },
+ {
+  "plan": "1_8_32_256_0_1_replicated_ring_placed",
+  "proxy": 410096.0,
+  "proxy_s": 0.5493237972259521,
+  "measured": null
+ },
+ {
+  "plan": "2_4_64_64_1_0_replicated_ring_placed",
+  "proxy": 411508.0,
+  "proxy_s": 0.23824334144592285,
+  "measured": null
+ },
+ {
+  "plan": "1_8_16_0_0_1_replicated_ring_placed",
+  "proxy": 412288.0,
+  "proxy_s": 0.8010349273681641,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_0_1_sharded_ring_placed",
+  "proxy": 421500.0,
+  "proxy_s": 0.4877767562866211,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_0_1_first_ring_placed",
+  "proxy": 421500.0,
+  "proxy_s": 0.5274972915649414,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_0_1_last_ring_placed",
+  "proxy": 421500.0,
+  "proxy_s": 0.5630218982696533,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_1_0_sharded_ring_placed",
+  "proxy": 422716.0,
+  "proxy_s": 0.942669153213501,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_1_0_first_ring_placed",
+  "proxy": 422716.0,
+  "proxy_s": 1.6892454624176025,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_1_0_last_ring_placed",
+  "proxy": 422716.0,
+  "proxy_s": 1.3668444156646729,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_3_4_sharded_ring_placed",
+  "proxy": 423351.0,
+  "proxy_s": 0.4675614833831787,
+  "measured": null
+ },
+ {
+  "plan": "8_1_8_0_5_4_sharded_ring_placed",
+  "proxy": 423351.0,
+  "proxy_s": 0.6266994476318359,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_2_sharded_ring_placed",
+  "proxy": 424398.0,
+  "proxy_s": 0.7545008659362793,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_2_first_ring_placed",
+  "proxy": 424398.0,
+  "proxy_s": 0.6500966548919678,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_2_last_ring_placed",
+  "proxy": 424398.0,
+  "proxy_s": 0.627089262008667,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_2_sharded_ring_placed",
+  "proxy": 424398.0,
+  "proxy_s": 0.6478540897369385,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_2_first_ring_placed",
+  "proxy": 424398.0,
+  "proxy_s": 0.7316772937774658,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_2_last_ring_placed",
+  "proxy": 424398.0,
+  "proxy_s": 0.6859579086303711,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_0_1_sharded_ring_placed",
+  "proxy": 425618.0,
+  "proxy_s": 0.3081495761871338,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_0_1_first_ring_placed",
+  "proxy": 425618.0,
+  "proxy_s": 0.3050711154937744,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_0_1_last_ring_placed",
+  "proxy": 425618.0,
+  "proxy_s": 0.312269926071167,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_1_2_replicated_ring_placed",
+  "proxy": 425664.0,
+  "proxy_s": 0.6551351547241211,
+  "measured": null
+ },
+ {
+  "plan": "4_2_8_0_3_2_replicated_ring_placed",
+  "proxy": 425664.0,
+  "proxy_s": 0.6878690719604492,
+  "measured": null
+ },
+ {
+  "plan": "1_8_64_64_0_1_replicated_ring_placed",
+  "proxy": 427464.0,
+  "proxy_s": 0.32697033882141113,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_0_1_replicated_ring_placed",
+  "proxy": 428176.0,
+  "proxy_s": 0.2858271598815918,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_3_2_sharded_ring_placed",
+  "proxy": 428239.0,
+  "proxy_s": 0.9798445701599121,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_5_6_sharded_ring_placed",
+  "proxy": 428239.0,
+  "proxy_s": 0.9254999160766602,
+  "measured": null
+ },
+ {
+  "plan": "2_4_8_0_0_1_replicated_ring_placed",
+  "proxy": 429088.0,
+  "proxy_s": 0.5844666957855225,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_1_0_sharded_ring_placed",
+  "proxy": 429783.0,
+  "proxy_s": 0.5209574699401855,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_3_0_sharded_ring_placed",
+  "proxy": 429783.0,
+  "proxy_s": 0.4339945316314697,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_1_0_replicated_ring_placed",
+  "proxy": 430208.0,
+  "proxy_s": 1.7191121578216553,
+  "measured": null
+ },
+ {
+  "plan": "1_8_8_0_0_1_replicated_ring_placed",
+  "proxy": 431360.0,
+  "proxy_s": 1.7513983249664307,
+  "measured": null
+ },
+ {
+  "plan": "1_8_4_0_0_1_sharded_ring_placed",
+  "proxy": 435064.0,
+  "proxy_s": 3.495340585708618,
+  "measured": null
+ },
+ {
+  "plan": "1_8_4_0_0_1_first_ring_placed",
+  "proxy": 435064.0,
+  "proxy_s": 3.2100589275360107,
+  "measured": null
+ },
+ {
+  "plan": "1_8_4_0_0_1_last_ring_placed",
+  "proxy": 435064.0,
+  "proxy_s": 3.494642734527588,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_1_sharded_ring_placed",
+  "proxy": 441010.0,
+  "proxy_s": 0.2774074077606201,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_1_first_ring_placed",
+  "proxy": 441010.0,
+  "proxy_s": 0.2756028175354004,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_1_last_ring_placed",
+  "proxy": 441010.0,
+  "proxy_s": 0.2655625343322754,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_3_sharded_ring_placed",
+  "proxy": 441010.0,
+  "proxy_s": 0.26213955879211426,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_3_first_ring_placed",
+  "proxy": 441010.0,
+  "proxy_s": 0.2651796340942383,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_3_last_ring_placed",
+  "proxy": 441010.0,
+  "proxy_s": 0.30149292945861816,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_1_replicated_ring_placed",
+  "proxy": 442290.0,
+  "proxy_s": 0.2775740623474121,
+  "measured": null
+ },
+ {
+  "plan": "4_2_64_64_2_3_replicated_ring_placed",
+  "proxy": 442290.0,
+  "proxy_s": 0.27591896057128906,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_0_1_sharded_ring_placed",
+  "proxy": 447294.0,
+  "proxy_s": 0.8612205982208252,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_0_1_first_ring_placed",
+  "proxy": 447294.0,
+  "proxy_s": 0.8196165561676025,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_0_1_last_ring_placed",
+  "proxy": 447294.0,
+  "proxy_s": 1.1165759563446045,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_0_1_replicated_ring_placed",
+  "proxy": 448544.0,
+  "proxy_s": 1.1556134223937988,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_2_1_sharded_ring_placed",
+  "proxy": 455695.0,
+  "proxy_s": 0.24024534225463867,
+  "measured": null
+ },
+ {
+  "plan": "4_1_32_256_2_3_sharded_ring_placed",
+  "proxy": 455695.0,
+  "proxy_s": 0.25264930725097656,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_1_0_sharded_ring_placed",
+  "proxy": 460574.0,
+  "proxy_s": 0.2994253635406494,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_1_0_first_ring_placed",
+  "proxy": 460574.0,
+  "proxy_s": 0.2755451202392578,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_1_0_last_ring_placed",
+  "proxy": 460574.0,
+  "proxy_s": 0.29598188400268555,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_0_1_sharded_ring_placed",
+  "proxy": 461087.0,
+  "proxy_s": 0.9922082424163818,
+  "measured": null
+ },
+ {
+  "plan": "2_2_32_256_1_0_replicated_ring_placed",
+  "proxy": 463128.0,
+  "proxy_s": 0.2942025661468506,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_0_1_sharded_ring_placed",
+  "proxy": 464158.0,
+  "proxy_s": 0.606860876083374,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_0_1_first_ring_placed",
+  "proxy": 464158.0,
+  "proxy_s": 0.6171553134918213,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_0_1_last_ring_placed",
+  "proxy": 464158.0,
+  "proxy_s": 0.7366156578063965,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_1_2_sharded_ring_placed",
+  "proxy": 466599.0,
+  "proxy_s": 0.5521416664123535,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_3_2_sharded_ring_placed",
+  "proxy": 466599.0,
+  "proxy_s": 0.587627649307251,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_0_1_replicated_ring_placed",
+  "proxy": 466704.0,
+  "proxy_s": 0.6128401756286621,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_4_3_sharded_ring_placed",
+  "proxy": 467370.0,
+  "proxy_s": 0.2829411029815674,
+  "measured": null
+ },
+ {
+  "plan": "8_1_64_64_4_5_sharded_ring_placed",
+  "proxy": 467370.0,
+  "proxy_s": 0.3012862205505371,
+  "measured": null
+ },
+ {
+  "plan": "1_8_4_0_0_1_replicated_ring_placed",
+  "proxy": 470016.0,
+  "proxy_s": 3.733649969100952,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_1_0_sharded_ring_placed",
+  "proxy": 471167.0,
+  "proxy_s": 0.9648888111114502,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_3_0_sharded_ring_placed",
+  "proxy": 471167.0,
+  "proxy_s": 1.1237986087799072,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_2_1_sharded_ring_placed",
+  "proxy": 476343.0,
+  "proxy_s": 0.5070598125457764,
+  "measured": null
+ },
+ {
+  "plan": "4_1_16_256_2_3_sharded_ring_placed",
+  "proxy": 476343.0,
+  "proxy_s": 0.5682356357574463,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_1_sharded_ring_placed",
+  "proxy": 494238.0,
+  "proxy_s": 1.1883265972137451,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_1_first_ring_placed",
+  "proxy": 494238.0,
+  "proxy_s": 1.701542854309082,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_1_last_ring_placed",
+  "proxy": 494238.0,
+  "proxy_s": 1.5623536109924316,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_3_sharded_ring_placed",
+  "proxy": 494238.0,
+  "proxy_s": 1.7429983615875244,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_3_first_ring_placed",
+  "proxy": 494238.0,
+  "proxy_s": 1.1583433151245117,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_3_last_ring_placed",
+  "proxy": 494238.0,
+  "proxy_s": 1.8583881855010986,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_1_replicated_ring_placed",
+  "proxy": 495488.0,
+  "proxy_s": 1.4362478256225586,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_2_3_replicated_ring_placed",
+  "proxy": 495488.0,
+  "proxy_s": 1.621793270111084,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_1_0_sharded_ring_placed",
+  "proxy": 501758.0,
+  "proxy_s": 0.6526188850402832,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_1_0_first_ring_placed",
+  "proxy": 501758.0,
+  "proxy_s": 0.6600120067596436,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_1_0_last_ring_placed",
+  "proxy": 501758.0,
+  "proxy_s": 0.5850965976715088,
+  "measured": null
+ },
+ {
+  "plan": "2_2_16_256_1_0_replicated_ring_placed",
+  "proxy": 504304.0,
+  "proxy_s": 0.6102497577667236,
+  "measured": null
+ },
+ {
+  "plan": "1_4_32_256_0_1_sharded_ring_placed",
+  "proxy": 510652.0,
+  "proxy_s": 0.40340375900268555,
+  "measured": null
+ },
+ {
+  "plan": "1_4_32_256_0_1_first_ring_placed",
+  "proxy": 510652.0,
+  "proxy_s": 0.3459658622741699,
+  "measured": null
+ },
+ {
+  "plan": "1_4_32_256_0_1_last_ring_placed",
+  "proxy": 510652.0,
+  "proxy_s": 0.42786502838134766,
+  "measured": null
+ },
+ {
+  "plan": "1_4_64_64_0_1_sharded_ring_placed",
+  "proxy": 515748.0,
+  "proxy_s": 0.40131664276123047,
+  "measured": null
+ },
+ {
+  "plan": "1_4_64_64_0_1_first_ring_placed",
+  "proxy": 515748.0,
+  "proxy_s": 0.4241964817047119,
+  "measured": null
+ },
+ {
+  "plan": "1_4_64_64_0_1_last_ring_placed",
+  "proxy": 515748.0,
+  "proxy_s": 0.4186866283416748,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_1_0_sharded_ring_placed",
+  "proxy": 517161.0,
+  "proxy_s": 0.30155205726623535,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_1_2_sharded_ring_placed",
+  "proxy": 517161.0,
+  "proxy_s": 0.3059849739074707,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_3_2_sharded_ring_placed",
+  "proxy": 517161.0,
+  "proxy_s": 0.30702853202819824,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_3_0_sharded_ring_placed",
+  "proxy": 517161.0,
+  "proxy_s": 0.2927896976470947,
+  "measured": null
+ },
+ {
+  "plan": "1_4_32_256_0_1_replicated_ring_placed",
+  "proxy": 525968.0,
+  "proxy_s": 0.28432202339172363,
+  "measured": null
+ },
+ {
+  "plan": "1_4_64_64_0_1_replicated_ring_placed",
+  "proxy": 531088.0,
+  "proxy_s": 0.47349047660827637,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_2_3_sharded_ring_placed",
+  "proxy": 543599.0,
+  "proxy_s": 0.926245927810669,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_6_5_sharded_ring_placed",
+  "proxy": 543599.0,
+  "proxy_s": 0.9240679740905762,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_1_0_sharded_ring_placed",
+  "proxy": 553951.0,
+  "proxy_s": 2.1006574630737305,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_3_0_sharded_ring_placed",
+  "proxy": 553951.0,
+  "proxy_s": 2.306584119796753,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_2_1_sharded_ring_placed",
+  "proxy": 554591.0,
+  "proxy_s": 1.194214105606079,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_2_3_sharded_ring_placed",
+  "proxy": 554591.0,
+  "proxy_s": 1.1144897937774658,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_0_sharded_ring_placed",
+  "proxy": 564734.0,
+  "proxy_s": 5.112504482269287,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_0_first_ring_placed",
+  "proxy": 564734.0,
+  "proxy_s": 4.194549083709717,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_0_last_ring_placed",
+  "proxy": 564734.0,
+  "proxy_s": 4.142267942428589,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_0_sharded_ring_placed",
+  "proxy": 564734.0,
+  "proxy_s": 5.649583578109741,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_0_first_ring_placed",
+  "proxy": 564734.0,
+  "proxy_s": 6.19241738319397,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_0_last_ring_placed",
+  "proxy": 564734.0,
+  "proxy_s": 5.550642013549805,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_0_replicated_ring_placed",
+  "proxy": 565888.0,
+  "proxy_s": 5.239699363708496,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_0_replicated_ring_placed",
+  "proxy": 565888.0,
+  "proxy_s": 6.190852642059326,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_4_3_sharded_ring_placed",
+  "proxy": 570927.0,
+  "proxy_s": 1.0644049644470215,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_4_5_sharded_ring_placed",
+  "proxy": 570927.0,
+  "proxy_s": 1.238872766494751,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_1_0_sharded_ring_placed",
+  "proxy": 580858.0,
+  "proxy_s": 0.28446197509765625,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_1_0_first_ring_placed",
+  "proxy": 580858.0,
+  "proxy_s": 0.3466787338256836,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_1_0_last_ring_placed",
+  "proxy": 580858.0,
+  "proxy_s": 0.36757540702819824,
+  "measured": null
+ },
+ {
+  "plan": "2_2_64_64_1_0_replicated_ring_placed",
+  "proxy": 583416.0,
+  "proxy_s": 0.31492018699645996,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_1_0_sharded_ring_placed",
+  "proxy": 584254.0,
+  "proxy_s": 1.5624456405639648,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_1_0_first_ring_placed",
+  "proxy": 584254.0,
+  "proxy_s": 1.330629587173462,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_1_0_last_ring_placed",
+  "proxy": 584254.0,
+  "proxy_s": 1.5970065593719482,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_1_0_replicated_ring_placed",
+  "proxy": 586784.0,
+  "proxy_s": 1.308060884475708,
+  "measured": null
+ },
+ {
+  "plan": "1_4_16_256_0_1_sharded_ring_placed",
+  "proxy": 592956.0,
+  "proxy_s": 1.0042080879211426,
+  "measured": null
+ },
+ {
+  "plan": "1_4_16_256_0_1_first_ring_placed",
+  "proxy": 592956.0,
+  "proxy_s": 0.7052361965179443,
+  "measured": null
+ },
+ {
+  "plan": "1_4_16_256_0_1_last_ring_placed",
+  "proxy": 592956.0,
+  "proxy_s": 0.5774991512298584,
+  "measured": null
+ },
+ {
+  "plan": "1_4_16_256_0_1_replicated_ring_placed",
+  "proxy": 608224.0,
+  "proxy_s": 0.7925841808319092,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_1_2_sharded_ring_placed",
+  "proxy": 618527.0,
+  "proxy_s": 1.2174999713897705,
+  "measured": null
+ },
+ {
+  "plan": "4_1_8_256_3_2_sharded_ring_placed",
+  "proxy": 618527.0,
+  "proxy_s": 1.1512444019317627,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_0_1_sharded_ring_placed",
+  "proxy": 620158.0,
+  "proxy_s": 1.36094331741333,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_0_1_first_ring_placed",
+  "proxy": 620158.0,
+  "proxy_s": 1.19642972946167,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_0_1_last_ring_placed",
+  "proxy": 620158.0,
+  "proxy_s": 1.1870346069335938,
+  "measured": null
+ },
+ {
+  "plan": "2_2_8_256_0_1_replicated_ring_placed",
+  "proxy": 622688.0,
+  "proxy_s": 1.1234996318817139,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_2_1_sharded_ring_placed",
+  "proxy": 633561.0,
+  "proxy_s": 0.3136134147644043,
+  "measured": null
+ },
+ {
+  "plan": "4_1_64_64_2_3_sharded_ring_placed",
+  "proxy": 633561.0,
+  "proxy_s": 0.32973384857177734,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_0_1_sharded_ring_placed",
+  "proxy": 653983.0,
+  "proxy_s": 1.7658824920654297,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_0_1_sharded_ring_placed",
+  "proxy": 661756.0,
+  "proxy_s": 1.0107550621032715,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_0_1_first_ring_placed",
+  "proxy": 661756.0,
+  "proxy_s": 0.9743025302886963,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_0_1_last_ring_placed",
+  "proxy": 661756.0,
+  "proxy_s": 1.0961880683898926,
+  "measured": null
+ },
+ {
+  "plan": "1_8_1_0_0_1_sharded_ring_placed",
+  "proxy": 668664.0,
+  "proxy_s": 13.643359422683716,
+  "measured": null
+ },
+ {
+  "plan": "1_8_1_0_0_1_first_ring_placed",
+  "proxy": 668664.0,
+  "proxy_s": 14.01984453201294,
+  "measured": null
+ },
+ {
+  "plan": "1_8_1_0_0_1_last_ring_placed",
+  "proxy": 668664.0,
+  "proxy_s": 15.022789478302002,
+  "measured": null
+ },
+ {
+  "plan": "2_4_4_0_0_1_replicated_ring_placed",
+  "proxy": 669248.0,
+  "proxy_s": 1.0414881706237793,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_0_1_sharded_ring_placed",
+  "proxy": 673151.0,
+  "proxy_s": 3.1482439041137695,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_3_4_sharded_ring_placed",
+  "proxy": 686287.0,
+  "proxy_s": 0.9779129028320312,
+  "measured": null
+ },
+ {
+  "plan": "8_1_4_0_5_4_sharded_ring_placed",
+  "proxy": 686287.0,
+  "proxy_s": 1.0602729320526123,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_2_sharded_ring_placed",
+  "proxy": 691998.0,
+  "proxy_s": 1.261216640472412,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_2_first_ring_placed",
+  "proxy": 691998.0,
+  "proxy_s": 1.79093599319458,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_2_last_ring_placed",
+  "proxy": 691998.0,
+  "proxy_s": 1.2657208442687988,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_2_sharded_ring_placed",
+  "proxy": 691998.0,
+  "proxy_s": 1.5059282779693604,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_2_first_ring_placed",
+  "proxy": 691998.0,
+  "proxy_s": 1.6093027591705322,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_2_last_ring_placed",
+  "proxy": 691998.0,
+  "proxy_s": 1.528289794921875,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_1_2_replicated_ring_placed",
+  "proxy": 693248.0,
+  "proxy_s": 1.7865300178527832,
+  "measured": null
+ },
+ {
+  "plan": "4_2_4_0_3_2_replicated_ring_placed",
+  "proxy": 693248.0,
+  "proxy_s": 1.441216230392456,
+  "measured": null
+ },
+ {
+  "plan": "1_8_1_0_0_1_replicated_ring_placed",
+  "proxy": 700928.0,
+  "proxy_s": 14.206694602966309,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_2_1_sharded_ring_placed",
+  "proxy": 701375.0,
+  "proxy_s": 4.455613613128662,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_6_7_sharded_ring_placed",
+  "proxy": 701375.0,
+  "proxy_s": 4.143174886703491,
+  "measured": null
+ },
+ {
+  "plan": "2_1_32_256_0_1_sharded_ring_placed",
+  "proxy": 743551.0,
+  "proxy_s": 0.264218807220459,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_2_1_sharded_ring_placed",
+  "proxy": 748063.0,
+  "proxy_s": 2.5784268379211426,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_2_3_sharded_ring_placed",
+  "proxy": 748063.0,
+  "proxy_s": 2.1495795249938965,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_1_0_sharded_ring_placed",
+  "proxy": 749310.0,
+  "proxy_s": 2.4839916229248047,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_1_0_first_ring_placed",
+  "proxy": 749310.0,
+  "proxy_s": 1.765681266784668,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_1_0_last_ring_placed",
+  "proxy": 749310.0,
+  "proxy_s": 2.895503520965576,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_1_0_replicated_ring_placed",
+  "proxy": 751808.0,
+  "proxy_s": 2.89275860786438,
+  "measured": null
+ },
+ {
+  "plan": "1_4_8_256_0_1_sharded_ring_placed",
+  "proxy": 764988.0,
+  "proxy_s": 2.4270689487457275,
+  "measured": null
+ },
+ {
+  "plan": "1_4_8_256_0_1_first_ring_placed",
+  "proxy": 764988.0,
+  "proxy_s": 2.2832720279693604,
+  "measured": null
+ },
+ {
+  "plan": "1_4_8_256_0_1_last_ring_placed",
+  "proxy": 764988.0,
+  "proxy_s": 1.8945996761322021,
+  "measured": null
+ },
+ {
+  "plan": "1_4_8_256_0_1_replicated_ring_placed",
+  "proxy": 780160.0,
+  "proxy_s": 1.9765028953552246,
+  "measured": null
+ },
+ {
+  "plan": "2_1_16_256_0_1_sharded_ring_placed",
+  "proxy": 803247.0,
+  "proxy_s": 0.46680188179016113,
+  "measured": null
+ },
+ {
+  "plan": "2_1_32_256_1_0_sharded_ring_placed",
+  "proxy": 805695.0,
+  "proxy_s": 0.2658853530883789,
+  "measured": null
+ },
+ {
+  "plan": "2_1_64_64_0_1_sharded_ring_placed",
+  "proxy": 810699.0,
+  "proxy_s": 0.3415858745574951,
+  "measured": null
+ },
+ {
+  "plan": "1_2_32_256_0_1_sharded_ring_placed",
+  "proxy": 833918.0,
+  "proxy_s": 0.4213244915008545,
+  "measured": null
+ },
+ {
+  "plan": "1_2_32_256_0_1_first_ring_placed",
+  "proxy": 833918.0,
+  "proxy_s": 0.6129374504089355,
+  "measured": null
+ },
+ {
+  "plan": "1_2_32_256_0_1_last_ring_placed",
+  "proxy": 833918.0,
+  "proxy_s": 0.4764523506164551,
+  "measured": null
+ },
+ {
+  "plan": "1_2_32_256_0_1_replicated_ring_placed",
+  "proxy": 839024.0,
+  "proxy_s": 0.5127100944519043,
+  "measured": null
+ },
+ {
+  "plan": "2_1_16_256_1_0_sharded_ring_placed",
+  "proxy": 865455.0,
+  "proxy_s": 1.093275785446167,
+  "measured": null
+ },
+ {
+  "plan": "1_2_64_64_0_1_sharded_ring_placed",
+  "proxy": 869830.0,
+  "proxy_s": 0.6365761756896973,
+  "measured": null
+ },
+ {
+  "plan": "1_2_64_64_0_1_first_ring_placed",
+  "proxy": 869830.0,
+  "proxy_s": 0.7134208679199219,
+  "measured": null
+ },
+ {
+  "plan": "1_2_64_64_0_1_last_ring_placed",
+  "proxy": 869830.0,
+  "proxy_s": 0.4856102466583252,
+  "measured": null
+ },
+ {
+  "plan": "1_2_64_64_0_1_replicated_ring_placed",
+  "proxy": 874944.0,
+  "proxy_s": 0.7025506496429443,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_1_2_sharded_ring_placed",
+  "proxy": 922399.0,
+  "proxy_s": 2.3823719024658203,
+  "measured": null
+ },
+ {
+  "plan": "4_1_4_256_3_2_sharded_ring_placed",
+  "proxy": 922399.0,
+  "proxy_s": 2.1633505821228027,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_0_1_sharded_ring_placed",
+  "proxy": 932222.0,
+  "proxy_s": 1.5076172351837158,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_0_1_first_ring_placed",
+  "proxy": 932222.0,
+  "proxy_s": 1.5311791896820068,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_0_1_last_ring_placed",
+  "proxy": 932222.0,
+  "proxy_s": 1.5655789375305176,
+  "measured": null
+ },
+ {
+  "plan": "2_2_4_256_0_1_replicated_ring_placed",
+  "proxy": 934720.0,
+  "proxy_s": 2.9717350006103516,
+  "measured": null
+ },
+ {
+  "plan": "1_2_16_256_0_1_sharded_ring_placed",
+  "proxy": 953214.0,
+  "proxy_s": 1.3493940830230713,
+  "measured": null
+ },
+ {
+  "plan": "1_2_16_256_0_1_first_ring_placed",
+  "proxy": 953214.0,
+  "proxy_s": 1.2850091457366943,
+  "measured": null
+ },
+ {
+  "plan": "1_2_16_256_0_1_last_ring_placed",
+  "proxy": 953214.0,
+  "proxy_s": 1.2448902130126953,
+  "measured": null
+ },
+ {
+  "plan": "1_2_16_256_0_1_replicated_ring_placed",
+  "proxy": 958304.0,
+  "proxy_s": 1.145019292831421,
+  "measured": null
+ },
+ {
+  "plan": "2_1_64_64_1_0_sharded_ring_placed",
+  "proxy": 965979.0,
+  "proxy_s": 0.5413784980773926,
+  "measured": null
+ },
+ {
+  "plan": "2_1_8_256_0_1_sharded_ring_placed",
+  "proxy": 971647.0,
+  "proxy_s": 1.6969754695892334,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_1_0_sharded_ring_placed",
+  "proxy": 979964.0,
+  "proxy_s": 6.172812461853027,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_1_0_first_ring_placed",
+  "proxy": 979964.0,
+  "proxy_s": 6.403587102890015,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_1_0_last_ring_placed",
+  "proxy": 979964.0,
+  "proxy_s": 6.682735443115234,
+  "measured": null
+ },
+ {
+  "plan": "2_1_8_256_1_0_sharded_ring_placed",
+  "proxy": 985087.0,
+  "proxy_s": 1.9275212287902832,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_1_0_replicated_ring_placed",
+  "proxy": 986880.0,
+  "proxy_s": 6.73270583152771,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_1_0_sharded_ring_placed",
+  "proxy": 1077759.0,
+  "proxy_s": 10.178652048110962,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_3_0_sharded_ring_placed",
+  "proxy": 1077759.0,
+  "proxy_s": 9.691137552261353,
+  "measured": null
+ },
+ {
+  "plan": "1_4_4_256_0_1_sharded_ring_placed",
+  "proxy": 1127292.0,
+  "proxy_s": 4.590099334716797,
+  "measured": null
+ },
+ {
+  "plan": "1_4_4_256_0_1_first_ring_placed",
+  "proxy": 1127292.0,
+  "proxy_s": 4.468774080276489,
+  "measured": null
+ },
+ {
+  "plan": "1_4_4_256_0_1_last_ring_placed",
+  "proxy": 1127292.0,
+  "proxy_s": 4.719708204269409,
+  "measured": null
+ },
+ {
+  "plan": "1_4_4_256_0_1_replicated_ring_placed",
+  "proxy": 1142272.0,
+  "proxy_s": 4.61637544631958,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_1_2_sharded_ring_placed",
+  "proxy": 1203583.0,
+  "proxy_s": 4.754655122756958,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_7_6_sharded_ring_placed",
+  "proxy": 1203583.0,
+  "proxy_s": 4.479950189590454,
+  "measured": null
+ },
+ {
+  "plan": "1_2_8_256_0_1_sharded_ring_placed",
+  "proxy": 1213886.0,
+  "proxy_s": 2.5948891639709473,
+  "measured": null
+ },
+ {
+  "plan": "1_2_8_256_0_1_first_ring_placed",
+  "proxy": 1213886.0,
+  "proxy_s": 2.408313751220703,
+  "measured": null
+ },
+ {
+  "plan": "1_2_8_256_0_1_last_ring_placed",
+  "proxy": 1213886.0,
+  "proxy_s": 2.5151145458221436,
+  "measured": null
+ },
+ {
+  "plan": "1_2_8_256_0_1_replicated_ring_placed",
+  "proxy": 1218944.0,
+  "proxy_s": 2.365105390548706,
+  "measured": null
+ },
+ {
+  "plan": "2_1_4_256_1_0_sharded_ring_placed",
+  "proxy": 1224383.0,
+  "proxy_s": 3.458965539932251,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_3_2_sharded_ring_placed",
+  "proxy": 1231359.0,
+  "proxy_s": 4.286436080932617,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_5_6_sharded_ring_placed",
+  "proxy": 1231359.0,
+  "proxy_s": 4.240502119064331,
+  "measured": null
+ },
+ {
+  "plan": "2_1_4_256_0_1_sharded_ring_placed",
+  "proxy": 1363519.0,
+  "proxy_s": 3.8376736640930176,
+  "measured": null
+ },
+ {
+  "plan": "1_1_32_256_0_1_sharded_ring_placed",
+  "proxy": 1366990.0,
+  "proxy_s": 0.8515100479125977,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_0_1_sharded_ring_placed",
+  "proxy": 1388414.0,
+  "proxy_s": 3.7846529483795166,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_0_1_first_ring_placed",
+  "proxy": 1388414.0,
+  "proxy_s": 3.6799991130828857,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_0_1_last_ring_placed",
+  "proxy": 1388414.0,
+  "proxy_s": 3.878190040588379,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_0_1_replicated_ring_placed",
+  "proxy": 1389568.0,
+  "proxy_s": 5.151052474975586,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_1_sharded_ring_placed",
+  "proxy": 1436414.0,
+  "proxy_s": 5.6335742473602295,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_1_first_ring_placed",
+  "proxy": 1436414.0,
+  "proxy_s": 6.449052810668945,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_1_last_ring_placed",
+  "proxy": 1436414.0,
+  "proxy_s": 6.27633261680603,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_3_sharded_ring_placed",
+  "proxy": 1436414.0,
+  "proxy_s": 7.217639446258545,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_3_first_ring_placed",
+  "proxy": 1436414.0,
+  "proxy_s": 5.547008037567139,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_3_last_ring_placed",
+  "proxy": 1436414.0,
+  "proxy_s": 7.210383653640747,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_1_replicated_ring_placed",
+  "proxy": 1437568.0,
+  "proxy_s": 6.610774040222168,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_2_3_replicated_ring_placed",
+  "proxy": 1437568.0,
+  "proxy_s": 6.217190504074097,
+  "measured": null
+ },
+ {
+  "plan": "1_1_64_64_0_1_sharded_ring_placed",
+  "proxy": 1482275.0,
+  "proxy_s": 1.0126252174377441,
+  "measured": null
+ },
+ {
+  "plan": "1_1_16_256_0_1_sharded_ring_placed",
+  "proxy": 1504339.0,
+  "proxy_s": 2.0344135761260986,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_2_3_sharded_ring_placed",
+  "proxy": 1733567.0,
+  "proxy_s": 4.26120924949646,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_6_5_sharded_ring_placed",
+  "proxy": 1733567.0,
+  "proxy_s": 4.191472291946411,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_4_3_sharded_ring_placed",
+  "proxy": 1761343.0,
+  "proxy_s": 4.69675350189209,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_4_5_sharded_ring_placed",
+  "proxy": 1761343.0,
+  "proxy_s": 4.3038952350616455,
+  "measured": null
+ },
+ {
+  "plan": "1_2_4_256_0_1_sharded_ring_placed",
+  "proxy": 1789310.0,
+  "proxy_s": 5.4952452182769775,
+  "measured": null
+ },
+ {
+  "plan": "1_2_4_256_0_1_first_ring_placed",
+  "proxy": 1789310.0,
+  "proxy_s": 4.73690128326416,
+  "measured": null
+ },
+ {
+  "plan": "1_2_4_256_0_1_last_ring_placed",
+  "proxy": 1789310.0,
+  "proxy_s": 5.5177001953125,
+  "measured": null
+ },
+ {
+  "plan": "1_2_4_256_0_1_replicated_ring_placed",
+  "proxy": 1794304.0,
+  "proxy_s": 5.221199035644531,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_0_1_sharded_ring_placed",
+  "proxy": 1811327.0,
+  "proxy_s": 6.361806154251099,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_1_0_sharded_ring_placed",
+  "proxy": 1828094.0,
+  "proxy_s": 11.392775774002075,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_1_0_first_ring_placed",
+  "proxy": 1828094.0,
+  "proxy_s": 12.556233882904053,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_1_0_last_ring_placed",
+  "proxy": 1828094.0,
+  "proxy_s": 11.15087628364563,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_1_0_replicated_ring_placed",
+  "proxy": 1830400.0,
+  "proxy_s": 11.827486276626587,
+  "measured": null
+ },
+ {
+  "plan": "1_1_8_256_0_1_sharded_ring_placed",
+  "proxy": 1834559.0,
+  "proxy_s": 4.087641954421997,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_2_1_sharded_ring_placed",
+  "proxy": 1908095.0,
+  "proxy_s": 9.99616265296936,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_2_3_sharded_ring_placed",
+  "proxy": 1908095.0,
+  "proxy_s": 10.478080987930298,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_0_1_sharded_ring_placed",
+  "proxy": 2103036.0,
+  "proxy_s": 6.391659736633301,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_0_1_first_ring_placed",
+  "proxy": 2103036.0,
+  "proxy_s": 6.517355918884277,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_0_1_last_ring_placed",
+  "proxy": 2103036.0,
+  "proxy_s": 6.315475702285767,
+  "measured": null
+ },
+ {
+  "plan": "2_4_1_0_0_1_replicated_ring_placed",
+  "proxy": 2109952.0,
+  "proxy_s": 7.02345609664917,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_3_4_sharded_ring_placed",
+  "proxy": 2263551.0,
+  "proxy_s": 4.224081754684448,
+  "measured": null
+ },
+ {
+  "plan": "8_1_1_0_5_4_sharded_ring_placed",
+  "proxy": 2263551.0,
+  "proxy_s": 4.2063775062561035,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_2_sharded_ring_placed",
+  "proxy": 2297342.0,
+  "proxy_s": 5.713202238082886,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_2_first_ring_placed",
+  "proxy": 2297342.0,
+  "proxy_s": 5.430928945541382,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_2_last_ring_placed",
+  "proxy": 2297342.0,
+  "proxy_s": 5.574663400650024,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_2_sharded_ring_placed",
+  "proxy": 2297342.0,
+  "proxy_s": 6.256640434265137,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_2_first_ring_placed",
+  "proxy": 2297342.0,
+  "proxy_s": 6.582896947860718,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_2_last_ring_placed",
+  "proxy": 2297342.0,
+  "proxy_s": 5.934818744659424,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_1_2_replicated_ring_placed",
+  "proxy": 2298496.0,
+  "proxy_s": 6.164313077926636,
+  "measured": null
+ },
+ {
+  "plan": "4_2_1_0_3_2_replicated_ring_placed",
+  "proxy": 2298496.0,
+  "proxy_s": 5.557825565338135,
+  "measured": null
+ },
+ {
+  "plan": "1_1_4_256_0_1_sharded_ring_placed",
+  "proxy": 2616689.0,
+  "proxy_s": 9.388358116149902,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_1_2_sharded_ring_placed",
+  "proxy": 2745215.0,
+  "proxy_s": 10.403553009033203,
+  "measured": null
+ },
+ {
+  "plan": "4_1_1_256_3_2_sharded_ring_placed",
+  "proxy": 2745215.0,
+  "proxy_s": 11.213074207305908,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_0_1_sharded_ring_placed",
+  "proxy": 2846974.0,
+  "proxy_s": 9.87054443359375,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_0_1_first_ring_placed",
+  "proxy": 2846974.0,
+  "proxy_s": 10.42030668258667,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_0_1_last_ring_placed",
+  "proxy": 2846974.0,
+  "proxy_s": 11.042606830596924,
+  "measured": null
+ },
+ {
+  "plan": "2_2_1_256_0_1_replicated_ring_placed",
+  "proxy": 2849280.0,
+  "proxy_s": 11.850104570388794,
+  "measured": null
+ },
+ {
+  "plan": "2_1_1_256_1_0_sharded_ring_placed",
+  "proxy": 2950655.0,
+  "proxy_s": 16.353832006454468,
+  "measured": null
+ },
+ {
+  "plan": "1_4_1_256_0_1_sharded_ring_placed",
+  "proxy": 3300348.0,
+  "proxy_s": 16.768588542938232,
+  "measured": null
+ },
+ {
+  "plan": "1_4_1_256_0_1_first_ring_placed",
+  "proxy": 3300348.0,
+  "proxy_s": 15.76363730430603,
+  "measured": null
+ },
+ {
+  "plan": "1_4_1_256_0_1_last_ring_placed",
+  "proxy": 3300348.0,
+  "proxy_s": 18.574740886688232,
+  "measured": null
+ },
+ {
+  "plan": "1_4_1_256_0_1_replicated_ring_placed",
+  "proxy": 3314176.0,
+  "proxy_s": 17.821004629135132,
+  "measured": null
+ },
+ {
+  "plan": "2_1_1_256_0_1_sharded_ring_placed",
+  "proxy": 3900159.0,
+  "proxy_s": 14.954050540924072,
+  "measured": null
+ },
+ {
+  "plan": "1_2_1_256_0_1_sharded_ring_placed",
+  "proxy": 5240830.0,
+  "proxy_s": 19.968379259109497,
+  "measured": null
+ },
+ {
+  "plan": "1_2_1_256_0_1_first_ring_placed",
+  "proxy": 5240830.0,
+  "proxy_s": 21.51367497444153,
+  "measured": null
+ },
+ {
+  "plan": "1_2_1_256_0_1_last_ring_placed",
+  "proxy": 5240830.0,
+  "proxy_s": 22.88181781768799,
+  "measured": null
+ },
+ {
+  "plan": "1_2_1_256_0_1_replicated_ring_placed",
+  "proxy": 5245440.0,
+  "proxy_s": 23.602665662765503,
+  "measured": null
+ },
+ {
+  "plan": "1_1_1_256_0_1_sharded_ring_placed",
+  "proxy": 7314040.0,
+  "proxy_s": 36.846219301223755,
+  "measured": null
+ }
+]

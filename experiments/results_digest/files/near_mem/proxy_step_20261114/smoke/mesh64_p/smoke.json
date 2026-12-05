@@ -1,0 +1,1728 @@
+{
+  "summary": {
+    "point": "mesh64/p",
+    "workers": 8,
+    "scan": 277.0807285308838,
+    "compile_rank": 1199.438330411911,
+    "joint": 310.19162130355835,
+    "attention_select_and_joint": 310.18392680212855,
+    "edges": 1624,
+    "layouts": {
+      "qkv": 60,
+      "output": 62,
+      "expand": 56,
+      "contract": 100
+    },
+    "kernel": 104,
+    "added": {
+      "qkv": 0,
+      "output": 0,
+      "expand": 0,
+      "contract": 1
+    },
+    "graphs": [
+      1054221.0999999999,
+      1055877.5,
+      1056182.0,
+      1057297.0,
+      1057788.2,
+      1057838.4,
+      1060282.0999999999,
+      1061019.7
+    ]
+  },
+  "report": {
+    "seconds": 310.18392680212855,
+    "layouts": {
+      "qkv": 60,
+      "output": 62,
+      "expand": 56,
+      "contract": 100
+    },
+    "attention": 52,
+    "edges": 1624,
+    "graphs": [
+      {
+        "score": 1054221.0999999999,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  64,
+                  192,
+                  64
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  8,
+                  8
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  64,
+                  256
+                ],
+                "a": [
+                  4,
+                  16
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  7,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1055877.5,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  64,
+                  192,
+                  64
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  8,
+                  8
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  112,
+                  64
+                ],
+                "a": [
+                  1,
+                  64
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1056182.0,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  96,
+                  64
+                ],
+                "a": [
+                  1,
+                  64
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  64,
+                  256
+                ],
+                "a": [
+                  4,
+                  16
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  7,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1057297.0,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  64,
+                  192,
+                  64
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  8,
+                  8
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  256,
+                  64,
+                  64
+                ],
+                "a": [
+                  1,
+                  64
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  64,
+                  256
+                ],
+                "a": [
+                  4,
+                  16
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  7,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1057788.2,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  64,
+                  192,
+                  64
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  8,
+                  8
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  224,
+                  128
+                ],
+                "a": [
+                  2,
+                  32
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "nmk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1057838.4,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  96,
+                  64
+                ],
+                "a": [
+                  1,
+                  64
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  112,
+                  64
+                ],
+                "a": [
+                  1,
+                  64
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1060282.0999999999,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  64,
+                  192,
+                  64
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  8,
+                  8
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  64,
+                  256
+                ],
+                "a": [
+                  4,
+                  16
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  7,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  64,
+                  128,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  2,
+                  32
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      },
+      {
+        "score": 1061019.7,
+        "configuration": {
+          "kernels": {
+            "qkv": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  96,
+                  64
+                ],
+                "a": [
+                  1,
+                  64
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": true,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": false
+            },
+            "output": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  64,
+                  64,
+                  256
+                ],
+                "a": [
+                  8,
+                  8
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  2
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            },
+            "expand": {
+              "plan": {
+                "ps": [
+                  1,
+                  64,
+                  1
+                ],
+                "tile": [
+                  128,
+                  64,
+                  256
+                ],
+                "a": [
+                  4,
+                  16
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  1
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  7,
+                  1
+                ],
+                "layer_order": [
+                  0,
+                  1
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 1,
+              "gated": true
+            },
+            "contract": {
+              "plan": {
+                "ps": [
+                  1,
+                  1,
+                  64
+                ],
+                "tile": [
+                  128,
+                  64,
+                  224
+                ],
+                "a": [
+                  1,
+                  1
+                ],
+                "b": [
+                  1,
+                  1
+                ],
+                "c": [
+                  1,
+                  64
+                ],
+                "loop": "mnk",
+                "group": [
+                  1,
+                  1,
+                  1
+                ],
+                "layer_order": [
+                  0
+                ],
+                "panel": null,
+                "receive": "sram_consume",
+                "layout": "local",
+                "transpose": false,
+                "output": "sharded",
+                "c_accumulate": "auto",
+                "logical_shape": null,
+                "execution_shape": null
+              },
+              "native": false,
+              "direction": 0,
+              "gated": false
+            }
+          },
+          "attention": {
+            "query_parts": 8,
+            "context_parts": 1,
+            "query_tile": 16,
+            "kv_tile": 32,
+            "query_shift": 0,
+            "kv_shift": 1,
+            "output": "sharded",
+            "dataflow": "ring"
+          }
+        }
+      }
+    ]
+  },
+  "added": {
+    "qkv": [],
+    "output": [],
+    "expand": [],
+    "contract": [
+      {
+        "plan": {
+          "ps": [
+            1,
+            1,
+            64
+          ],
+          "tile": [
+            64,
+            128,
+            224
+          ],
+          "a": [
+            1,
+            1
+          ],
+          "b": [
+            1,
+            1
+          ],
+          "c": [
+            2,
+            32
+          ],
+          "loop": "mnk",
+          "group": [
+            1,
+            1,
+            1
+          ],
+          "layer_order": [
+            0,
+            1
+          ],
+          "panel": null,
+          "receive": "sram_consume",
+          "layout": "local",
+          "transpose": false,
+          "output": "sharded",
+          "c_accumulate": "auto",
+          "logical_shape": null,
+          "execution_shape": null
+        },
+        "native": false,
+        "direction": 0,
+        "gated": false
+      }
+    ]
+  }
+}

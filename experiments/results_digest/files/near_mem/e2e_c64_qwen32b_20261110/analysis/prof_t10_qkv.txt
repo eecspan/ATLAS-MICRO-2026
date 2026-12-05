@@ -1,0 +1,45 @@
+Wed Nov 11 12:18:01 2026    results/near_mem/e2e_c64_qwen32b_20261110/analysis/prof_t10_qkv.out
+
+         1555768279 function calls (1555766156 primitive calls) in 590.814 seconds
+
+   Ordered by: cumulative time
+   List reduced from 373 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000  636.128  636.128 {built-in method builtins.exec}
+        1    0.003    0.003  636.128  636.128 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/transformer.py:336(propose_gemm)
+        1    1.105    1.105  636.103  636.103 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/search.py:57(diverse)
+   281986    0.511    0.000  572.484    0.002 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/transformer.py:348(<lambda>)
+   281994    6.359    0.000  571.542    0.002 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:309(kernel)
+   281986   91.754    0.000  527.701    0.002 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:277(hotspot)
+ 36094208   58.708    0.000  289.493    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:73(block)
+ 36094208   25.552    0.000  124.428    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:62(digits)
+109730688   33.257    0.000   98.876    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:63(<genexpr>)
+ 77388672   64.404    0.000   94.442    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/layout.py:38(pieces)
+ 77144848   22.003    0.000   68.147    0.000 {built-in method builtins.sum}
+   281987    0.128    0.000   61.959    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/methods.py:113(<genexpr>)
+   281987    2.615    0.000   61.832    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:64(candidates)
+ 36094208   19.130    0.000   54.772    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:75(<listcomp>)
+ 44514255   24.776    0.000   38.154    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py:74(periods)
+108282624   35.642    0.000   35.642    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:66(axis_index)
+105458069   17.230    0.000   30.898    0.000 {built-in method math.prod}
+   347906    1.458    0.000   29.479    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/search.py:76(skip)
+   347906    0.514    0.000   27.496    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/transformer.py:349(<lambda>)
+   347906    4.749    0.000   26.550    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:369(lower)
+   626897    2.455    0.000   25.701    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:244(costs)
+ 89107328   20.995    0.000   20.995    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:59(digit)
+144376832   17.958    0.000   17.958    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:81(<genexpr>)
+   650738    0.420    0.000   15.435    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:53(resident_bytes)
+   650738    3.582    0.000   15.015    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py:154(sram_bytes)
+  1214718    1.692    0.000   14.408    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py:102(payload_tiles)
+   281994    4.790    0.000   14.062    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:126(transfers)
+133542765   13.378    0.000   13.378    0.000 {built-in method math.lcm}
+ 86524914   12.395    0.000   12.397    0.000 {built-in method builtins.max}
+  4858872    1.972    0.000   12.335    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py:104(<genexpr>)
+   281986    2.655    0.000   12.076    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py:25(__init__)
+   626897    1.793    0.000   11.717    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:252(<dictcomp>)
+108282624   11.123    0.000   11.123    0.000 /data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py:290(<genexpr>)
+  1217721    6.657    0.000   10.818    0.000 /usr/lib/python3.10/dataclasses.py:1405(replace)
+ 86380811   10.776    0.000   10.777    0.000 {built-in method builtins.min}
+
+

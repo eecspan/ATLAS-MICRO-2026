@@ -1,0 +1,146 @@
+[
+ {
+  "plan": "1_8_32_256_0_1_sharded_ring_placed",
+  "proxy": 374360.0,
+  "proxy_s": 0.4466688632965088,
+  "measured": 211547
+ },
+ {
+  "plan": "1_8_16_0_0_1_sharded_ring_placed",
+  "proxy": 376664.0,
+  "proxy_s": 0.7875504493713379,
+  "measured": 210669
+ },
+ {
+  "plan": "1_8_64_64_0_1_sharded_ring_placed",
+  "proxy": 391672.0,
+  "proxy_s": 0.3982729911804199,
+  "measured": 238881
+ },
+ {
+  "plan": "1_8_8_0_0_1_sharded_ring_placed",
+  "proxy": 395960.0,
+  "proxy_s": 1.6799044609069824,
+  "measured": 229756
+ },
+ {
+  "plan": "1_8_4_0_0_1_sharded_ring_placed",
+  "proxy": 435064.0,
+  "proxy_s": 3.1555559635162354,
+  "measured": 275619
+ },
+ {
+  "plan": "1_4_32_256_0_1_sharded_ring_placed",
+  "proxy": 510652.0,
+  "proxy_s": 0.39222288131713867,
+  "measured": 507851
+ },
+ {
+  "plan": "1_4_64_64_0_1_sharded_ring_placed",
+  "proxy": 515748.0,
+  "proxy_s": 0.5334024429321289,
+  "measured": 505112
+ },
+ {
+  "plan": "1_4_16_256_0_1_sharded_ring_placed",
+  "proxy": 592956.0,
+  "proxy_s": 0.8231356143951416,
+  "measured": 619984
+ },
+ {
+  "plan": "1_8_1_0_0_1_sharded_ring_placed",
+  "proxy": 668664.0,
+  "proxy_s": 13.799827098846436,
+  "measured": 542876
+ },
+ {
+  "plan": "1_4_8_256_0_1_sharded_ring_placed",
+  "proxy": 764988.0,
+  "proxy_s": 2.2097179889678955,
+  "measured": 870429
+ },
+ {
+  "plan": "1_2_32_256_0_1_sharded_ring_placed",
+  "proxy": 833918.0,
+  "proxy_s": 0.49939727783203125,
+  "measured": 806251
+ },
+ {
+  "plan": "1_2_64_64_0_1_sharded_ring_placed",
+  "proxy": 869830.0,
+  "proxy_s": 0.5723624229431152,
+  "measured": 844580
+ },
+ {
+  "plan": "1_2_16_256_0_1_sharded_ring_placed",
+  "proxy": 953214.0,
+  "proxy_s": 1.2124240398406982,
+  "measured": 948748
+ },
+ {
+  "plan": "1_4_4_256_0_1_sharded_ring_placed",
+  "proxy": 1127292.0,
+  "proxy_s": 4.476030349731445,
+  "measured": 1403554
+ },
+ {
+  "plan": "1_2_8_256_0_1_sharded_ring_placed",
+  "proxy": 1213886.0,
+  "proxy_s": 2.771624803543091,
+  "measured": 1221759
+ },
+ {
+  "plan": "1_1_32_256_0_1_sharded_ring_placed",
+  "proxy": 1366990.0,
+  "proxy_s": 0.8943240642547607,
+  "measured": 1342577
+ },
+ {
+  "plan": "1_1_64_64_0_1_sharded_ring_placed",
+  "proxy": 1482275.0,
+  "proxy_s": 1.3695945739746094,
+  "measured": 1449514
+ },
+ {
+  "plan": "1_1_16_256_0_1_sharded_ring_placed",
+  "proxy": 1504339.0,
+  "proxy_s": 1.9613430500030518,
+  "measured": 1472792
+ },
+ {
+  "plan": "1_2_4_256_0_1_sharded_ring_placed",
+  "proxy": 1789310.0,
+  "proxy_s": 5.030636787414551,
+  "measured": 1800314
+ },
+ {
+  "plan": "1_1_8_256_0_1_sharded_ring_placed",
+  "proxy": 1834559.0,
+  "proxy_s": 4.50495171546936,
+  "measured": 1718495
+ },
+ {
+  "plan": "1_1_4_256_0_1_sharded_ring_placed",
+  "proxy": 2616689.0,
+  "proxy_s": 8.481388330459595,
+  "measured": 2216116
+ },
+ {
+  "plan": "1_4_1_256_0_1_sharded_ring_placed",
+  "proxy": 3300348.0,
+  "proxy_s": 15.873262882232666,
+  "measured": 5004754
+ },
+ {
+  "plan": "1_2_1_256_0_1_sharded_ring_placed",
+  "proxy": 5240830.0,
+  "proxy_s": 24.529663801193237,
+  "measured": null
+ },
+ {
+  "plan": "1_1_1_256_0_1_sharded_ring_placed",
+  "proxy": 7314040.0,
+  "proxy_s": 33.50545692443848,
+  "measured": null
+ }
+]

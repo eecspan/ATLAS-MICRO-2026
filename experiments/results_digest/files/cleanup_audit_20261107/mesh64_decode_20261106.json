@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/mesh64_decode_20261106",
+  "before": {
+    "files": 602473,
+    "bytes": 38533412346,
+    "allocated_bytes": 38687095296,
+    "deleted_files": 581175,
+    "deleted_bytes": 37508011111,
+    "deleted_allocated_bytes": 37655927808,
+    "remaining_candidates": 0,
+    "protected_files": 21298,
+    "core_0": 9225,
+    "result_json": 2374,
+    "graph_json": 2407,
+    "placement_yaml": 2407,
+    "summary_json": 40,
+    "errors": [],
+    "protected_metadata_sha256": "75e831f399e3d529b123ecc8692a8d763e3069cf3f78279524a056e4722faa54"
+  },
+  "after": {
+    "files": 21298,
+    "bytes": 1025401235,
+    "allocated_bytes": 1031167488,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 21298,
+    "core_0": 9225,
+    "result_json": 2374,
+    "graph_json": 2407,
+    "placement_yaml": 2407,
+    "summary_json": 40,
+    "errors": [],
+    "protected_metadata_sha256": "75e831f399e3d529b123ecc8692a8d763e3069cf3f78279524a056e4722faa54"
+  },
+  "verified": true
+}

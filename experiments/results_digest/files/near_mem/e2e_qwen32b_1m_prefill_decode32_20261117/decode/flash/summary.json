@@ -1,0 +1,76 @@
+{
+  "experiment": "inference",
+  "method": "flash",
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_qwen32b_1m_prefill_decode32_20261117/code/experiments/e2e_c64/configs/chip.yaml",
+  "workload": {
+    "batch": 32,
+    "input": 4096,
+    "generate": 4096,
+    "chunk": 512,
+    "layers": 64,
+    "phases": [
+      "decode"
+    ],
+    "query_heads": 40,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 27648
+  },
+  "phases": {
+    "decode": {
+      "workload": {
+        "batch": 32,
+        "queries": 1,
+        "context": 6144,
+        "query_heads": 40,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 27648,
+        "rope": true
+      },
+      "layer_cycles": 350094,
+      "steps": 4096,
+      "cycles": 91775041536,
+      "hit_deadline": false,
+      "resources": {
+        "macs": 4617948836659200,
+        "vector_ops": 112131630432256,
+        "sram_read_bytes": 769277833510912,
+        "sram_write_bytes": 382273429962752,
+        "dram_read_bytes": 468761320620032,
+        "dram_write_bytes": 1580547964928,
+        "noc_bytes": 16971563270144,
+        "noc_byte_hops": 21574157598720
+      },
+      "utilization": {
+        "compute": 0.4094900226796232,
+        "dram": 0.31280170468502744,
+        "noc": 0.008198818439782296
+      },
+      "energy_j": {
+        "compute": 4019.652600612782,
+        "sram": 175.03579204799692,
+        "dram": 2483.405066128589,
+        "noc": 105.28188908175359,
+        "static": 2239.1348053986508,
+        "total": 9022.510153269772
+      },
+      "breakdown": {
+        "cycles": 350094,
+        "on_chip": 159101,
+        "exposed_dram": 163831,
+        "exposed_noc": 26839,
+        "exposed_dram_noc": 323,
+        "busy": {
+          "matrix": 143696,
+          "vector": 54633,
+          "dram": 196960,
+          "noc": 40357
+        }
+      }
+    }
+  },
+  "cycles": 91775041536,
+  "energy_j": 9022.510153269772,
+  "tpot_cycles": 22406016
+}

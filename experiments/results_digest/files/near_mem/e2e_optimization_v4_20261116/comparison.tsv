@@ -1,0 +1,2 @@
+chip	point	method	cycles	reference	ratio	seconds	previous_seconds	clock	simulated	hit_deadline
+mesh64	p	ours	1129316	1099042	1.0275458080764885	1070	2704	{'attention': 247, 'scan': 0, 'nominate': 236, 'simulate': 483}	8	False

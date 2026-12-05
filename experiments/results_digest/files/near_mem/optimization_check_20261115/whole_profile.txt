@@ -1,0 +1,44 @@
+seconds 18.75496907532215 score 1086345.0999999999 digest 3a30fedfd1188c8277642c8f67e1f069691dcd9f2248c9e809e7b76c6888aa90
+         27863582 function calls (27858554 primitive calls) in 15.386 seconds
+
+   Ordered by: cumulative time
+   List reduced from 735 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.002    0.002   18.482   18.482 transformer.py:358(_whole_job)
+        1    0.084    0.084   10.831   10.831 transformer.py:142(build)
+        1    0.028    0.028    6.018    6.018 schedule_proxy.py:113(graph)
+        1    1.938    1.938    5.990    5.990 schedule_proxy.py:123(run)
+        4    0.106    0.026    4.093    1.023 kernels.py:128(compile)
+        1    0.000    0.000    3.600    3.600 transformer.py:150(<dictcomp>)
+        4    0.000    0.000    3.600    0.900 kernels.py:70(prepare)
+        4    0.000    0.000    3.599    0.900 kernels.py:47(bind)
+        4    0.001    0.000    3.599    0.900 compiler.py:22(compile_kernel)
+        4    0.314    0.078    3.598    0.899 compiler.py:31(compile_plan)
+        4    0.005    0.001    3.254    0.813 program.py:65(lower)
+        4    0.493    0.123    3.245    0.811 lower.py:61(lower_tasks)
+        2    0.010    0.005    1.827    0.914 kernels.py:344(rmsnorm)
+        1    0.010    0.010    1.567    1.567 transformer.py:349(program_digest)
+       16    0.000    0.000    1.478    0.092 tasks.py:394(add)
+       16    0.000    0.000    1.478    0.092 tasks.py:416(<listcomp>)
+       17    0.000    0.000    1.429    0.084 __init__.py:183(dumps)
+       17    0.000    0.000    1.429    0.084 encoder.py:182(encode)
+        1    0.000    0.000    1.405    1.405 schedule_proxy.py:136(<listcomp>)
+       17    1.383    0.081    1.383    0.081 encoder.py:204(iterencode)
+   143040    1.305    0.000    1.366    0.000 lower.py:94(dram)
+       12    0.000    0.000    1.326    0.110 tasks.py:425(add_timeline)
+   167476    0.133    0.000    1.197    0.000 tasks.py:290(add)
+        1    0.012    0.012    1.151    1.151 attention.py:299(compile_attention)
+     9536    0.005    0.000    1.096    0.000 tasks.py:311(memory)
+   153472    0.225    0.000    1.096    0.000 ownership.py:73(block)
+     9536    0.017    0.000    1.091    0.000 tasks.py:298(access)
+   119616    1.034    0.000    1.034    0.000 tasks.py:295(<dictcomp>)
+        1    0.049    0.049    1.025    1.025 attention_schedule.py:234(lower)
+   139840    0.140    0.000    0.976    0.000 compiler.py:125(prepare)
+    78613    0.427    0.000    0.972    0.000 schedule_proxy.py:46(memory)
+   143040    0.507    0.000    0.913    0.000 compiler.py:107(access)
+  1305844    0.355    0.000    0.912    0.000 {built-in method builtins.sum}
+        4    0.068    0.017    0.677    0.169 compiler.py:407(pipeline)
+        4    0.458    0.114    0.661    0.165 lower.py:20(prefetch_windows)
+
+

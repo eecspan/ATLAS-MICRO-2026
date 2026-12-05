@@ -1,0 +1,646 @@
+[
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q1_b64_c512",
+  "method": "dram",
+  "whole": 285418.8999999994,
+  "seconds": 173
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q1_b64_c512",
+  "method": "ours",
+  "whole": 100727.9000000003,
+  "seconds": 204
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q1_b64_c512",
+  "method": "tp",
+  "whole": 150171.50000000073,
+  "seconds": 47
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q1_b64_c8192",
+  "method": "dram",
+  "whole": 2501312.7999999826,
+  "seconds": 213
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q1_b64_c8192",
+  "method": "ours",
+  "whole": 232612.69999999803,
+  "seconds": 214
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q1_b64_c8192",
+  "method": "tp",
+  "whole": 282056.29999999667,
+  "seconds": 65
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q512_b1_c1280",
+  "method": "dram",
+  "whole": 642000.9999999997,
+  "seconds": 489
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q512_b1_c1280",
+  "method": "ours",
+  "whole": 533719.9000000004,
+  "seconds": 419
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q512_b1_c1280",
+  "method": "tp",
+  "whole": 797712.8999999996,
+  "seconds": 77
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q512_b1_c16640",
+  "method": "dram",
+  "whole": 1114379.0000000023,
+  "seconds": 795
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q512_b1_c16640",
+  "method": "ours",
+  "whole": 998816.6999999991,
+  "seconds": 844
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "llama8b_q512_b1_c16640",
+  "method": "tp",
+  "whole": 1238011.2,
+  "seconds": 263
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q1_b64_c512",
+  "method": "dram",
+  "whole": 355969.1999999991,
+  "seconds": 242
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q1_b64_c512",
+  "method": "ours",
+  "whole": 175153.50000000064,
+  "seconds": 371
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q1_b64_c512",
+  "method": "tp",
+  "whole": 238925.10000000062,
+  "seconds": 49
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q1_b64_c8192",
+  "method": "dram",
+  "whole": 2572139.299999967,
+  "seconds": 307
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q1_b64_c8192",
+  "method": "ours",
+  "whole": 313003.099999999,
+  "seconds": 387
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q1_b64_c8192",
+  "method": "tp",
+  "whole": 376774.69999999675,
+  "seconds": 66
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q512_b1_c1280",
+  "method": "dram",
+  "whole": 1248101.6,
+  "seconds": 741
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q512_b1_c1280",
+  "method": "ours",
+  "whole": 1117221.3999999994,
+  "seconds": 835
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q512_b1_c1280",
+  "method": "tp",
+  "whole": 1541771.900000001,
+  "seconds": 119
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q512_b1_c16640",
+  "method": "dram",
+  "whole": 1838085.3000000017,
+  "seconds": 996
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q512_b1_c16640",
+  "method": "ours",
+  "whole": 1710283.1,
+  "seconds": 1197
+ },
+ {
+  "chip": "h3_compute2x",
+  "point": "qwen32b_q512_b1_c16640",
+  "method": "tp",
+  "whole": 2092153.6000000022,
+  "seconds": 307
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c2048",
+  "method": "dram",
+  "whole": 1366911.3999999743,
+  "seconds": 219
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c2048",
+  "method": "ours",
+  "whole": 141839.5999999996,
+  "seconds": 237
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c2048",
+  "method": "tp",
+  "whole": 208092.19999999824,
+  "seconds": 51
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c32768",
+  "method": "dram",
+  "whole": 20244384.39999957,
+  "seconds": 428
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c32768",
+  "method": "ours",
+  "whole": 653375.8000000159,
+  "seconds": 301
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c32768",
+  "method": "tp",
+  "whole": 718716.2000000254,
+  "seconds": 148
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c512",
+  "method": "dram",
+  "whole": 447532.9000000049,
+  "seconds": 197
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c512",
+  "method": "ours",
+  "whole": 111189.20000000058,
+  "seconds": 244
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c512",
+  "method": "tp",
+  "whole": 178332.19999999978,
+  "seconds": 52
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c8192",
+  "method": "dram",
+  "whole": 4757762.4000001,
+  "seconds": 256
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c8192",
+  "method": "ours",
+  "whole": 244876.59999999806,
+  "seconds": 248
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q1_b64_c8192",
+  "method": "tp",
+  "whole": 310216.9999999972,
+  "seconds": 69
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c1280",
+  "method": "dram",
+  "whole": 739816.9000000003,
+  "seconds": 532
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c1280",
+  "method": "ours",
+  "whole": 577065.2,
+  "seconds": 473
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c1280",
+  "method": "tp",
+  "whole": 1053346.9,
+  "seconds": 85
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c16640",
+  "method": "dram",
+  "whole": 1222966.900000003,
+  "seconds": 833
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c16640",
+  "method": "ours",
+  "whole": 1092786.8000000007,
+  "seconds": 917
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c16640",
+  "method": "tp",
+  "whole": 1490438.5000000014,
+  "seconds": 257
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c4352",
+  "method": "dram",
+  "whole": 865244.0000000006,
+  "seconds": 601
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c4352",
+  "method": "ours",
+  "whole": 697133.2000000003,
+  "seconds": 552
+ },
+ {
+  "chip": "h3_l32",
+  "point": "llama8b_q512_b1_c4352",
+  "method": "tp",
+  "whole": 1142630.5,
+  "seconds": 122
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c2048",
+  "method": "dram",
+  "whole": 1451867.9999999758,
+  "seconds": 298
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c2048",
+  "method": "ours",
+  "whole": 219761.99999999997,
+  "seconds": 462
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c2048",
+  "method": "tp",
+  "whole": 317591.29999999865,
+  "seconds": 68
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c32768",
+  "method": "dram",
+  "whole": 20335380.899999697,
+  "seconds": 494
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c32768",
+  "method": "ours",
+  "whole": 748194.0000000094,
+  "seconds": 547
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c32768",
+  "method": "tp",
+  "whole": 846023.3000000173,
+  "seconds": 230
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c512",
+  "method": "dram",
+  "whole": 533370.1000000028,
+  "seconds": 273
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c512",
+  "method": "ours",
+  "whole": 187598.80000000057,
+  "seconds": 454
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c512",
+  "method": "tp",
+  "whole": 285428.0999999994,
+  "seconds": 67
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c8192",
+  "method": "dram",
+  "whole": 4839388.200000098,
+  "seconds": 329
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c8192",
+  "method": "ours",
+  "whole": 325448.39999999956,
+  "seconds": 482
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q1_b64_c8192",
+  "method": "tp",
+  "whole": 423277.69999999786,
+  "seconds": 92
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c1280",
+  "method": "dram",
+  "whole": 1369559.0000000019,
+  "seconds": 822
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c1280",
+  "method": "ours",
+  "whole": 1157111.2999999998,
+  "seconds": 1217
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c1280",
+  "method": "tp",
+  "whole": 1930853.6000000022,
+  "seconds": 120
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c16640",
+  "method": "dram",
+  "whole": 1948265.4000000018,
+  "seconds": 1091
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c16640",
+  "method": "ours",
+  "whole": 1791789.5000000005,
+  "seconds": 1301
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c16640",
+  "method": "tp",
+  "whole": 2493999.4000000027,
+  "seconds": 316
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c4352",
+  "method": "dram",
+  "whole": 1504940.1000000038,
+  "seconds": 900
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c4352",
+  "method": "ours",
+  "whole": 1304315.7999999996,
+  "seconds": 1180
+ },
+ {
+  "chip": "h3_l32",
+  "point": "qwen32b_q512_b1_c4352",
+  "method": "tp",
+  "whole": 2059139.1000000031,
+  "seconds": 175
+ },
+ {
+  "chip": "v256",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "dram",
+  "whole": 565350.5000000057,
+  "seconds": 1429
+ },
+ {
+  "chip": "v256",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 149407.79999999914,
+  "seconds": 2050
+ },
+ {
+  "chip": "v256",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 246097.2999999938,
+  "seconds": 468
+ },
+ {
+  "chip": "v256",
+  "point": "qwen14b_q512_b1_c1280",
+  "method": "dram",
+  "whole": 954228.0000000012,
+  "seconds": 6252
+ },
+ {
+  "chip": "v256",
+  "point": "qwen14b_q512_b1_c1280",
+  "method": "ours",
+  "whole": 655719.6,
+  "seconds": 4042
+ },
+ {
+  "chip": "v256",
+  "point": "qwen14b_q512_b1_c1280",
+  "method": "tp",
+  "whole": 1096959.9999999995,
+  "seconds": 590
+ },
+ {
+  "chip": "v256",
+  "point": "qwen32b_q1_b64_c1024",
+  "method": "dram",
+  "whole": 626098.6000000064,
+  "seconds": 1548
+ },
+ {
+  "chip": "v256",
+  "point": "qwen32b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 202103.09999999928,
+  "seconds": 2470
+ },
+ {
+  "chip": "v256",
+  "point": "qwen32b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 318312.0999999895,
+  "seconds": 462
+ },
+ {
+  "chip": "v256_mac512",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "dram",
+  "whole": 636846.3000000061,
+  "seconds": 1672
+ },
+ {
+  "chip": "v256_mac512",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 229213.89999999874,
+  "seconds": 2415
+ },
+ {
+  "chip": "v256_mac512",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 321928.6999999936,
+  "seconds": 452
+ },
+ {
+  "chip": "v256_sram1m",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "dram",
+  "whole": 565678.4000000056,
+  "seconds": 1377
+ },
+ {
+  "chip": "v256_sram1m",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 149407.79999999914,
+  "seconds": 2066
+ },
+ {
+  "chip": "v256_sram1m",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 246845.09999999378,
+  "seconds": 472
+ },
+ {
+  "chip": "v256_voxel",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 182366.91999999943,
+  "seconds": 1967
+ },
+ {
+  "chip": "v256_voxel",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 334395.7200000116,
+  "seconds": 449
+ },
+ {
+  "chip": "v64",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "dram",
+  "whole": 482674.4000000086,
+  "seconds": 205
+ },
+ {
+  "chip": "v64",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 125767.30000000032,
+  "seconds": 313
+ },
+ {
+  "chip": "v64",
+  "point": "qwen14b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 173800.39999999877,
+  "seconds": 45
+ },
+ {
+  "chip": "v64",
+  "point": "qwen14b_q512_b1_c1280",
+  "method": "dram",
+  "whole": 751693.0000000002,
+  "seconds": 468
+ },
+ {
+  "chip": "v64",
+  "point": "qwen14b_q512_b1_c1280",
+  "method": "ours",
+  "whole": 630273.4000000004,
+  "seconds": 710
+ },
+ {
+  "chip": "v64",
+  "point": "qwen14b_q512_b1_c1280",
+  "method": "tp",
+  "whole": 918553.9999999995,
+  "seconds": 81
+ },
+ {
+  "chip": "v64",
+  "point": "qwen32b_q1_b64_c1024",
+  "method": "dram",
+  "whole": 533771.7000000039,
+  "seconds": 252
+ },
+ {
+  "chip": "v64",
+  "point": "qwen32b_q1_b64_c1024",
+  "method": "ours",
+  "whole": 177409.30000000025,
+  "seconds": 389
+ },
+ {
+  "chip": "v64",
+  "point": "qwen32b_q1_b64_c1024",
+  "method": "tp",
+  "whole": 244323.59999999808,
+  "seconds": 49
+ }
+]

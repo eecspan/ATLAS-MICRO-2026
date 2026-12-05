@@ -1,0 +1,33 @@
+# ATLAS chip totals (MAC, SRAM, DRAM bandwidth/capacity) over 64 cores, 8x8 mesh,
+# 128 B/cycle per link direction (same per-link bandwidth as 16-core ATLAS).
+architecture:
+  frequency: 1000
+  core_num: 64
+  core:
+    controller:
+      power: 0.1812
+      area: 0.9163
+    matrix:
+      mac_num: 1920
+      power: 0.7812
+      area: 3.2814
+    vector:
+      vec_num: 120
+      power: 0.0941
+      area: 0.3125
+    buffer:
+      buffer_size: 1024
+      read_bw: 8192.0
+      write_bw: 8192.0
+      power: 1.2717
+      area: 3.9461
+  dram:
+    config_path: experiments/e2e_c64/configs/dram.yaml
+    power: 1.3652
+    area: 1.2495
+  noc:
+    topology: mesh
+    config_path: experiments/e2e_c64/configs/mesh
+    flit_size: 128
+    power: 0.1188
+    area: 1.6493

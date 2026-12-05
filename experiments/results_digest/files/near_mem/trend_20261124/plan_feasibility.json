@@ -1,0 +1,26 @@
+[
+ {
+  "chip": "v256",
+  "model": "qwen14b",
+  "batch": 64,
+  "context": 1024,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen14b",
+  "batch": 64,
+  "context": 1024,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen14b",
+  "batch": 64,
+  "context": 1024,
+  "queries": 1,
+  "method": "dram"
+ }
+]

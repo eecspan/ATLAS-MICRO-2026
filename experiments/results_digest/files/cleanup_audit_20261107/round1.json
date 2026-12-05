@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/round1",
+  "before": {
+    "files": 194270,
+    "bytes": 49789241762,
+    "allocated_bytes": 49840663040,
+    "deleted_files": 156975,
+    "deleted_bytes": 43706556709,
+    "deleted_allocated_bytes": 43747371520,
+    "remaining_candidates": 180,
+    "protected_files": 37115,
+    "core_0": 10477,
+    "result_json": 5229,
+    "graph_json": 2759,
+    "placement_yaml": 5300,
+    "summary_json": 77,
+    "errors": [],
+    "protected_metadata_sha256": "6fd3e9c0822851cedc4e3de8734505f448d9daab3c0dbd65b353320822272e9f"
+  },
+  "after": {
+    "files": 37295,
+    "bytes": 6082685053,
+    "allocated_bytes": 6093291520,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 180,
+    "protected_files": 37115,
+    "core_0": 10477,
+    "result_json": 5229,
+    "graph_json": 2759,
+    "placement_yaml": 5300,
+    "summary_json": 77,
+    "errors": [],
+    "protected_metadata_sha256": "6fd3e9c0822851cedc4e3de8734505f448d9daab3c0dbd65b353320822272e9f"
+  },
+  "verified": true
+}

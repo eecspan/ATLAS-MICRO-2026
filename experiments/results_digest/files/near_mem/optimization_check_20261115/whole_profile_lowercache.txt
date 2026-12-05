@@ -1,0 +1,44 @@
+seconds 16.109480431303382 score 1086345.0999999999 digest 91fdb1820050907333c97787e44b2ae69db7b7ae72b051f714fbc420c77d1073
+         27949871 function calls (27944843 primitive calls) in 13.719 seconds
+
+   Ordered by: cumulative time
+   List reduced from 732 to 35 due to restriction <35>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.002    0.002   15.951   15.951 transformer.py:362(_whole_job)
+        1    0.036    0.036   10.890   10.890 transformer.py:142(build)
+        4    0.030    0.007    4.385    1.096 kernels.py:128(compile)
+        1    0.021    0.021    4.264    4.264 schedule_proxy.py:113(graph)
+        1    1.730    1.730    4.244    4.244 schedule_proxy.py:123(run)
+        1    0.000    0.000    3.559    3.559 transformer.py:150(<dictcomp>)
+        4    0.000    0.000    3.559    0.890 kernels.py:70(prepare)
+        4    0.000    0.000    3.558    0.890 kernels.py:47(bind)
+        4    0.001    0.000    3.558    0.889 compiler.py:22(compile_kernel)
+        4    0.307    0.077    3.557    0.889 compiler.py:31(compile_plan)
+        4    0.004    0.001    2.683    0.671 program.py:65(lower)
+        4    0.396    0.099    2.676    0.669 lower.py:61(lower_tasks)
+        2    0.010    0.005    1.650    0.825 kernels.py:348(rmsnorm)
+       16    0.000    0.000    1.222    0.076 tasks.py:394(add)
+       16    0.000    0.000    1.221    0.076 tasks.py:410(<listcomp>)
+   167476    0.549    0.000    1.217    0.000 tasks.py:290(add)
+        1    0.015    0.015    1.191    1.191 attention.py:299(compile_attention)
+       12    0.000    0.000    1.174    0.098 tasks.py:427(add_timeline)
+   153472    0.233    0.000    1.111    0.000 ownership.py:73(block)
+        4    0.000    0.000    1.067    0.267 kernels.py:167(<listcomp>)
+        1    0.051    0.051    1.066    1.066 attention_schedule.py:234(lower)
+    78613    0.435    0.000    0.964    0.000 schedule_proxy.py:46(memory)
+   139840    0.136    0.000    0.956    0.000 compiler.py:125(prepare)
+   143040    0.500    0.000    0.891    0.000 compiler.py:107(access)
+  1305844    0.336    0.000    0.799    0.000 {built-in method builtins.sum}
+        1    0.005    0.005    0.765    0.765 transformer.py:350(program_digest)
+    60864    0.109    0.000    0.765    0.000 lower.py:102(send)
+       17    0.740    0.044    0.740    0.044 {built-in method _pickle.dumps}
+     9536    0.005    0.000    0.697    0.000 tasks.py:311(memory)
+     9536    0.016    0.000    0.692    0.000 tasks.py:298(access)
+   174384    0.651    0.000    0.679    0.000 lower.py:92(buffer)
+        4    0.067    0.017    0.659    0.165 compiler.py:407(pipeline)
+     1600    0.002    0.000    0.654    0.000 ownership.py:105(tensor_blocks)
+     1600    0.025    0.000    0.650    0.000 ownership.py:109(<setcomp>)
+   119616    0.638    0.000    0.638    0.000 tasks.py:295(<dictcomp>)
+
+

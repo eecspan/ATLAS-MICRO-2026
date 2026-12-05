@@ -1,0 +1,979 @@
+{
+  "ok": true,
+  "graphs": 8,
+  "checks": [
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "total",
+      "expected": 522593175552,
+      "actual": 522593175552.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "attention",
+      "expected": 22210048000,
+      "actual": 22210048000.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "output",
+      "expected": 27053260800,
+      "actual": 27053260800.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "norm_ffn",
+      "expected": 10490880,
+      "actual": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "expand",
+      "expected": 290434056192,
+      "actual": 290434056192.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "06e002d1cd303404cd2c",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "total",
+      "expected": 522941306880,
+      "actual": 522941306880.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "attention",
+      "expected": 22210048000,
+      "actual": 22210048000.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "output",
+      "expected": 26948403200,
+      "actual": 26948403200.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "norm_ffn",
+      "expected": 10494976,
+      "actual": 10494976.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "expand_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "expand",
+      "expected": 290887041024,
+      "actual": 290887041024.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "3782ceb9a02f7663c9a1",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "total",
+      "expected": 522488322048,
+      "actual": 522488322048.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "attention",
+      "expected": 22210048000,
+      "actual": 22210048000.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "output",
+      "expected": 26948403200,
+      "actual": 26948403200.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "norm_ffn",
+      "expected": 10494976,
+      "actual": 10494976.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "expand_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "expand",
+      "expected": 290434056192,
+      "actual": 290434056192.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "46d660f35a9bd6b31e62",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "total",
+      "expected": 522388641792,
+      "actual": 522388641792.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "attention",
+      "expected": 22194257920,
+      "actual": 22194257920.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "output",
+      "expected": 26864517120,
+      "actual": 26864517120.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "norm_ffn",
+      "expected": 10490880,
+      "actual": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "expand",
+      "expected": 290434056192,
+      "actual": 290434056192.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7493ffe8fbcc2871cffc",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "total",
+      "expected": 522577385472,
+      "actual": 522577385472.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "attention",
+      "expected": 22194257920,
+      "actual": 22194257920.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "output",
+      "expected": 27053260800,
+      "actual": 27053260800.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "norm_ffn",
+      "expected": 10490880,
+      "actual": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "expand",
+      "expected": 290434056192,
+      "actual": 290434056192.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "7c5f1404589f47857978",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "total",
+      "expected": 522409613312,
+      "actual": 522409613312.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "attention",
+      "expected": 22194257920,
+      "actual": 22194257920.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "output",
+      "expected": 26885488640,
+      "actual": 26885488640.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "norm_ffn",
+      "expected": 10490880,
+      "actual": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "expand",
+      "expected": 290434056192,
+      "actual": 290434056192.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "88a87c072a399d11b091",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "total",
+      "expected": 523046160384,
+      "actual": 523046160384.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "attention",
+      "expected": 22210048000,
+      "actual": 22210048000.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "output",
+      "expected": 27053260800,
+      "actual": 27053260800.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "norm_ffn",
+      "expected": 10490880,
+      "actual": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "expand_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "expand",
+      "expected": 290887041024,
+      "actual": 290887041024.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "9155d9b3c05934e12d64",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "total",
+      "expected": 522593175552,
+      "actual": 522593175552.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "norm_attention",
+      "expected": 10519552,
+      "actual": 10519552.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "qkv_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "qkv",
+      "expected": 37743493120,
+      "actual": 37743493120.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "qkv_kv_append",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "rope_k",
+      "expected": 3145728,
+      "actual": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "attention_query_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "attention",
+      "expected": 22210048000,
+      "actual": 22210048000.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "output_A_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "output",
+      "expected": 27053260800,
+      "actual": 27053260800.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "attention_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "attention_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "norm_ffn",
+      "expected": 10490880,
+      "actual": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "expand",
+      "expected": 290434056192,
+      "actual": 290434056192.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "contract",
+      "expected": 145122918400,
+      "actual": 145122918400.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "ffn_residual_layout",
+      "expected": 0,
+      "actual": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "adfbd8f004dcdda88f27",
+      "operator": "ffn_residual",
+      "expected": 2621440,
+      "actual": 2621440.0,
+      "ok": true
+    }
+  ]
+}

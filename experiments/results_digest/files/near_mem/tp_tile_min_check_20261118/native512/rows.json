@@ -1,0 +1,132 @@
+{
+  "kmin": 512,
+  "generated": 75,
+  "rows": [
+    {
+      "tile": [
+        64,
+        40,
+        576
+      ],
+      "ps": [
+        1,
+        8,
+        8
+      ],
+      "cycles": 1125443,
+      "busy": {
+        "matrix": 589824,
+        "vector": 20032,
+        "dram": 1070176,
+        "noc": 103017
+      },
+      "exposed_dram": 431312,
+      "exposed_noc": 53795
+    },
+    {
+      "tile": [
+        32,
+        64,
+        576
+      ],
+      "ps": [
+        1,
+        8,
+        8
+      ],
+      "cycles": 1262065,
+      "busy": {
+        "matrix": 590400,
+        "vector": 20480,
+        "dram": 1199206,
+        "noc": 105293
+      },
+      "exposed_dram": 565224,
+      "exposed_noc": 61524
+    },
+    {
+      "tile": [
+        64,
+        32,
+        576
+      ],
+      "ps": [
+        1,
+        8,
+        8
+      ],
+      "cycles": 1273295,
+      "busy": {
+        "matrix": 590400,
+        "vector": 20480,
+        "dram": 1216038,
+        "noc": 104801
+      },
+      "exposed_dram": 576828,
+      "exposed_noc": 55922
+    },
+    {
+      "tile": [
+        32,
+        40,
+        864
+      ],
+      "ps": [
+        1,
+        8,
+        8
+      ],
+      "cycles": 1490567,
+      "busy": {
+        "matrix": 589824,
+        "vector": 14432,
+        "dram": 1434488,
+        "noc": 104717
+      },
+      "exposed_dram": 794714,
+      "exposed_noc": 54767
+    },
+    {
+      "tile": [
+        32,
+        40,
+        576
+      ],
+      "ps": [
+        1,
+        8,
+        8
+      ],
+      "cycles": 1547222,
+      "busy": {
+        "matrix": 589824,
+        "vector": 20064,
+        "dram": 1490502,
+        "noc": 104318
+      },
+      "exposed_dram": 851656,
+      "exposed_noc": 55600
+    },
+    {
+      "tile": [
+        32,
+        32,
+        864
+      ],
+      "ps": [
+        1,
+        8,
+        8
+      ],
+      "cycles": 1635656,
+      "busy": {
+        "matrix": 590080,
+        "vector": 11880,
+        "dram": 1577024,
+        "noc": 96229
+      },
+      "exposed_dram": 948487,
+      "exposed_noc": 57811
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+[
+  {
+    "phase": "prefill",
+    "batch": 1,
+    "method": "ours",
+    "cycles": 2225399,
+    "seconds": 2191.4100901298225,
+    "clock": {
+      "attention": 404.153112526983,
+      "scan": 281.1139652747661,
+      "nominate": 161.13199640065432,
+      "propose": {
+        "additive": 7.786169815808535,
+        "whole": 91.03575638495386
+      },
+      "simulate": 1244.9489412959665
+    }
+  },
+  {
+    "phase": "prefill",
+    "batch": 1,
+    "method": "tp",
+    "cycles": 2576853,
+    "seconds": 1591.6124160643667,
+    "clock": {
+      "attention": 39.84181644953787,
+      "scan": 0.08314911276102066,
+      "nominate": 9.985410280525684,
+      "propose": {
+        "additive": 2.8776317164301872,
+        "whole": 53.38098339177668
+      },
+      "simulate": 1484.9784206300974
+    }
+  },
+  {
+    "phase": "prefill",
+    "batch": 1,
+    "method": "dram",
+    "cycles": 2349979,
+    "seconds": 2988.703037461266,
+    "clock": {
+      "attention": 167.1345598232001,
+      "scan": 8.162554936483502,
+      "nominate": 332.86640819720924,
+      "propose": {
+        "additive": 8.832292946055532,
+        "whole": 174.98183415085077
+      },
+      "simulate": 2296.150866670534
+    }
+  },
+  {
+    "phase": "prefill",
+    "batch": 1,
+    "method": "t10",
+    "cycles": 2385411,
+    "seconds": 2583.4278988000005,
+    "clock": {
+      "attention": 309.69607111625373,
+      "scan": 253.7189392838627,
+      "nominate": 68.70936416834593,
+      "propose": {
+        "additive": 0.493663065135479,
+        "whole": 60.95977024361491
+      },
+      "simulate": 1888.8058705236763
+    }
+  },
+  {
+    "phase": "prefill",
+    "batch": 1,
+    "method": "flash",
+    "cycles": 3035985,
+    "seconds": 7205.962250048295,
+    "clock": {
+      "attention": 13.599481208249927,
+      "scan": 0.08083748072385788,
+      "nominate": 71.2160267047584,
+      "propose": {
+        "additive": 0.41506710462272167,
+        "whole": 64.65977908112109
+      },
+      "simulate": 7054.610465956852
+    }
+  },
+  {
+    "phase": "decode",
+    "batch": 32,
+    "method": "ours",
+    "cycles": 211279,
+    "seconds": 416.58851567842066,
+    "clock": {
+      "attention": 28.00816940329969,
+      "scan": 39.41739235445857,
+      "nominate": 67.42180913314223,
+      "propose": {
+        "additive": 14.936129523441195,
+        "whole": 45.812787080183625
+      },
+      "simulate": 220.51318574510515
+    }
+  },
+  {
+    "phase": "decode",
+    "batch": 32,
+    "method": "tp",
+    "cycles": 235542,
+    "seconds": 355.59719682857394,
+    "clock": {
+      "attention": 3.7655495572835207,
+      "scan": 0.020461706444621086,
+      "nominate": 2.9949742760509253,
+      "propose": {
+        "additive": 3.016864625737071,
+        "whole": 19.59011658653617
+      },
+      "simulate": 325.8307539988309
+    }
+  },
+  {
+    "phase": "decode",
+    "batch": 32,
+    "method": "dram",
+    "cycles": 741602,
+    "seconds": 791.1017532981932,
+    "clock": {
+      "attention": 19.3629242926836,
+      "scan": 6.25896087475121,
+      "nominate": 70.01933834515512,
+      "propose": {
+        "additive": 31.180838553234935,
+        "whole": 34.186817705631256
+      },
+      "simulate": 629.5625926330686
+    }
+  },
+  {
+    "phase": "decode",
+    "batch": 32,
+    "method": "t10",
+    "cycles": 551013,
+    "seconds": 946.5290627721697,
+    "clock": {
+      "attention": 58.41460564173758,
+      "scan": 90.58780568651855,
+      "nominate": 84.29637763276696,
+      "propose": {
+        "additive": 0.48456528410315514,
+        "whole": 47.5453118365258
+      },
+      "simulate": 664.7585642430931
+    }
+  },
+  {
+    "phase": "decode",
+    "batch": 32,
+    "method": "flash",
+    "cycles": 350094,
+    "seconds": 943.9281278345734,
+    "clock": {
+      "attention": 2.421767819672823,
+      "scan": 0.015039809048175812,
+      "nominate": 10.247749634087086,
+      "propose": {
+        "additive": 0.42301980406045914,
+        "whole": 12.686266845092177
+      },
+      "simulate": 917.2153468951583
+    }
+  }
+]

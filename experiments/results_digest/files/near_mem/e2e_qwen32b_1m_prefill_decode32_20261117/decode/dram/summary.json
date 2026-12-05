@@ -1,0 +1,76 @@
+{
+  "experiment": "inference",
+  "method": "dram",
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_qwen32b_1m_prefill_decode32_20261117/code/experiments/e2e_c64/configs/chip.yaml",
+  "workload": {
+    "batch": 32,
+    "input": 4096,
+    "generate": 4096,
+    "chunk": 512,
+    "layers": 64,
+    "phases": [
+      "decode"
+    ],
+    "query_heads": 40,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 27648
+  },
+  "phases": {
+    "decode": {
+      "workload": {
+        "batch": 32,
+        "queries": 1,
+        "context": 6144,
+        "query_heads": 40,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 27648,
+        "rope": true
+      },
+      "layer_cycles": 741602,
+      "steps": 4096,
+      "cycles": 194406514688,
+      "hit_deadline": false,
+      "resources": {
+        "macs": 4617948836659200,
+        "vector_ops": 34406613909504,
+        "sram_read_bytes": 965000298496000,
+        "sram_write_bytes": 370640511041536,
+        "dram_read_bytes": 718935649419264,
+        "dram_write_bytes": 240374287171584,
+        "noc_bytes": 305334929326080,
+        "noc_byte_hops": 716886748692480
+      },
+      "utilization": {
+        "compute": 0.19331123702471137,
+        "dram": 0.301181428852673,
+        "noc": 0.12861207657784865
+      },
+      "energy_j": {
+        "compute": 3986.2308435079985,
+        "sram": 203.01740304970548,
+        "dram": 5065.156465199678,
+        "noc": 3498.4073336193023,
+        "static": 4743.145697878999,
+        "total": 17495.957743255683
+      },
+      "breakdown": {
+        "cycles": 741602,
+        "on_chip": 185823,
+        "exposed_dram": 129747,
+        "exposed_noc": 408869,
+        "exposed_dram_noc": 17163,
+        "busy": {
+          "matrix": 160024,
+          "vector": 28492,
+          "dram": 281466,
+          "noc": 434848
+        }
+      }
+    }
+  },
+  "cycles": 194406514688,
+  "energy_j": 17495.957743255683,
+  "tpot_cycles": 47462528
+}

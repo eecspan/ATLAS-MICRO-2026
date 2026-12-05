@@ -1,0 +1,985 @@
+{
+ "meta": {
+  "command": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/run.py --shape 256 4096 4096 --dram 1024 --split m --budget 32 --workers 12 --limit-gb 8 --sim-seconds 1800",
+  "date": "2026-11-09T18:50:35",
+  "shape": [
+   256,
+   4096,
+   4096
+  ],
+  "cores": [
+   4,
+   16,
+   64
+  ],
+  "dram_gbps_per_core_at_16": 1024,
+  "split": "m",
+  "budget": 32,
+  "seconds": 2148.214983958751,
+  "raw": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow",
+  "git": {
+   "head": "6b456cfd7e4d99967937a798b2ec4314ec93d0fb",
+   "dirty": true
+  },
+  "failures": [
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 6,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/2808c79d91532a7dbb4fa72e'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 9,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/d193e22dcd94961eda311a5a'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 10,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/5884a4f3f093c86240ad5303'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 15,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/2fc56ae7d735dd3f30257101'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 11,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/a1310820cd241d9152e9a592'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 16,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/97c29e6a04458572a5b660dd'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 12,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/96ee6df18a6b6bb04e4676cc'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 17,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/f43d8c79c27d6608260676a0'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 18,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/a18ea6dbe184a9dc66961991'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 19,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/3b9d1f66272ce8041cdf65cd'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 20,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/78bdfe2b42369a95cc5521c3'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 23,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/68b589dfc74f6293be6ac0c0'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 24,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/f9dff519fc94cbde672a6f87'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 25,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/189c838391e7679eaafe010d'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 26,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/6b28f728b85f1038257be70d'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 27,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/6e0459e35c1468e129e85612'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 28,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/0a91b43f56213f8299c36afe'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 29,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/ed182c59148dfc2b74751693'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 30,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/1f2705e06e27092c635ea0c2'])"
+   },
+   {
+    "cores": 64,
+    "method": "t10",
+    "rank": 31,
+    "error": "CalledProcessError(-9, ['/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/.venv/bin/python', '-m', 'frontend.near_mem.sim', '--worker', '--chip', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/fig3_motivation/configs/dram1024/c64/chip.yaml', '--output', '/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/a014e15400926ff950ea0d0e'])"
+   }
+  ],
+  "ours_weights_once": true,
+  "note": "Janus cells re-selected by collect.py --ours-weights-once"
+ },
+ "cells": [
+  {
+   "method": "tp",
+   "cores": 4,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c4/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 42422,
+   "kernel": 35278,
+   "distribution": 7144,
+   "compute": 34960,
+   "vector": 1104,
+   "dram": 5754,
+   "noc": 6168,
+   "kernel_dram": 4780,
+   "kernel_noc": 0,
+   "distribution_dram": 974,
+   "distribution_noc": 6168,
+   "dram_read_bytes": 50331648,
+   "dram_write_bytes": 2097152,
+   "noc_bytes": 0,
+   "sram_bytes": 2621440,
+   "plan": {
+    "ps": [
+     1,
+     4,
+     1
+    ],
+    "tile": [
+     256,
+     512,
+     512
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 28,
+   "generated": 172,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c4/tp/runs/3c932c036f8ca3d94cd2dcdd"
+  },
+  {
+   "method": "dram",
+   "cores": 4,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c4/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 35664,
+   "kernel": 35664,
+   "distribution": 0,
+   "compute": 34960,
+   "vector": 288,
+   "dram": 12750,
+   "noc": 6190,
+   "kernel_dram": 12750,
+   "kernel_noc": 6190,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 157286400,
+   "dram_write_bytes": 8388608,
+   "noc_bytes": 6291456,
+   "sram_bytes": 5767168,
+   "plan": {
+    "ps": [
+     1,
+     4,
+     1
+    ],
+    "tile": [
+     64,
+     512,
+     2048
+    ],
+    "a": [
+     4,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "dram_land",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 30,
+   "generated": 1056,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c4/dram/runs/87887ad1c0baa8a7233d3722"
+  },
+  {
+   "method": "t10",
+   "cores": 4,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c4/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 100064,
+   "kernel": 100064,
+   "distribution": 0,
+   "compute": 34976,
+   "vector": 1120,
+   "dram": 7390,
+   "noc": 80909,
+   "kernel_dram": 7390,
+   "kernel_noc": 80909,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 50331648,
+   "dram_write_bytes": 16777216,
+   "noc_bytes": 34078720,
+   "sram_bytes": 4980736,
+   "plan": {
+    "ps": [
+     1,
+     4,
+     1
+    ],
+    "tile": [
+     64,
+     1024,
+     512
+    ],
+    "a": [
+     4,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "global",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 2,
+   "generated": 293,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c4/t10/runs/ad03226f375795eaa270b39d"
+  },
+  {
+   "method": "ours",
+   "cores": 4,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c4/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 36467,
+   "kernel": 36467,
+   "distribution": 0,
+   "compute": 34960,
+   "vector": 144,
+   "dram": 2612,
+   "noc": 14441,
+   "kernel_dram": 2612,
+   "kernel_noc": 14441,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 35651584,
+   "dram_write_bytes": 2097152,
+   "noc_bytes": 14680064,
+   "sram_bytes": 9699328,
+   "plan": {
+    "ps": [
+     1,
+     4,
+     1
+    ],
+    "tile": [
+     64,
+     512,
+     4096
+    ],
+    "a": [
+     4,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": null,
+   "generated": null,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c4/ours/runs/031f5527af2ccb6f6413455c"
+  },
+  {
+   "method": "tp",
+   "cores": 16,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c16/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 67952,
+   "kernel": 35504,
+   "distribution": 32448,
+   "compute": 34976,
+   "vector": 1120,
+   "dram": 18718,
+   "noc": 30722,
+   "kernel_dram": 15190,
+   "kernel_noc": 0,
+   "distribution_dram": 3528,
+   "distribution_noc": 30722,
+   "dram_read_bytes": 167772160,
+   "dram_write_bytes": 2097152,
+   "noc_bytes": 0,
+   "sram_bytes": 786432,
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     64,
+     256,
+     512
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 29,
+   "generated": 128,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c16/tp/runs/c2b5009c74f179f503bdb069"
+  },
+  {
+   "method": "dram",
+   "cores": 16,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c16/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 54095,
+   "kernel": 54095,
+   "distribution": 0,
+   "compute": 35008,
+   "vector": 576,
+   "dram": 48168,
+   "noc": 15792,
+   "kernel_dram": 48168,
+   "kernel_noc": 15792,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 601882624,
+   "dram_write_bytes": 33554432,
+   "noc_bytes": 31457280,
+   "sram_bytes": 1245184,
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     16,
+     256,
+     1024
+    ],
+    "a": [
+     16,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "dram_land",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 12,
+   "generated": 672,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c16/dram/runs/ea0cb03263cee99e96750d58"
+  },
+  {
+   "method": "t10",
+   "cores": 16,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c16/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 139419,
+   "kernel": 139419,
+   "distribution": 0,
+   "compute": 35008,
+   "vector": 320,
+   "dram": 5802,
+   "noc": 132608,
+   "kernel_dram": 5802,
+   "kernel_noc": 132608,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 39845888,
+   "dram_write_bytes": 4194304,
+   "noc_bytes": 99483648,
+   "sram_bytes": 2375680,
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     16,
+     128,
+     2048
+    ],
+    "a": [
+     16,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "global",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 0,
+   "generated": 113,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c16/t10/runs/ab532d6855eb4e592ba75456"
+  },
+  {
+   "method": "ours",
+   "cores": 16,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c16/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 37264,
+   "kernel": 37264,
+   "distribution": 0,
+   "compute": 34976,
+   "vector": 160,
+   "dram": 3380,
+   "noc": 32705,
+   "kernel_dram": 3380,
+   "kernel_noc": 32705,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 35651584,
+   "dram_write_bytes": 2097152,
+   "noc_bytes": 65011712,
+   "sram_bytes": 2375680,
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     16,
+     128,
+     4096
+    ],
+    "a": [
+     16,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": null,
+   "generated": null,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c16/ours/runs/0ed5a68549e38d6c1537951b"
+  },
+  {
+   "method": "tp",
+   "cores": 64,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c64/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 100918,
+   "kernel": 35766,
+   "distribution": 65152,
+   "compute": 34976,
+   "vector": 1120,
+   "dram": 39244,
+   "noc": 62627,
+   "kernel_dram": 23244,
+   "kernel_noc": 0,
+   "distribution_dram": 16000,
+   "distribution_noc": 62627,
+   "dram_read_bytes": 268435456,
+   "dram_write_bytes": 2097152,
+   "noc_bytes": 0,
+   "sram_bytes": 294912,
+   "plan": {
+    "ps": [
+     1,
+     64,
+     1
+    ],
+    "tile": [
+     64,
+     64,
+     512
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 11,
+   "generated": 67,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/tp/runs/5f26ea88aa73fe80dc6f97f9"
+  },
+  {
+   "method": "dram",
+   "cores": 64,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c64/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 186751,
+   "kernel": 186751,
+   "distribution": 0,
+   "compute": 35072,
+   "vector": 256,
+   "dram": 186602,
+   "noc": 36313,
+   "kernel_dram": 186602,
+   "kernel_noc": 36313,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 2413821952,
+   "dram_write_bytes": 134217728,
+   "noc_bytes": 132120576,
+   "sram_bytes": 426496,
+   "plan": {
+    "ps": [
+     1,
+     64,
+     1
+    ],
+    "tile": [
+     4,
+     16,
+     4096
+    ],
+    "a": [
+     64,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "dram_land",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 24,
+   "generated": 234,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/dram/runs/7a0080df800a9303270d687d"
+  },
+  {
+   "method": "t10",
+   "cores": 64,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c64/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 189763,
+   "kernel": 189763,
+   "distribution": 0,
+   "compute": 35072,
+   "vector": 768,
+   "dram": 7750,
+   "noc": 181588,
+   "kernel_dram": 7750,
+   "kernel_noc": 181588,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 41943040,
+   "dram_write_bytes": 8388608,
+   "noc_bytes": 169050112,
+   "sram_bytes": 559104,
+   "plan": {
+    "ps": [
+     1,
+     64,
+     1
+    ],
+    "tile": [
+     4,
+     64,
+     1024
+    ],
+    "a": [
+     64,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "global",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": 0,
+   "generated": 37,
+   "measured": 12,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/t10/runs/38bfed11f207f7aa02220acb"
+  },
+  {
+   "method": "ours",
+   "cores": 64,
+   "chip": "experiments/fig3_motivation/configs/dram1024/c64/chip.yaml",
+   "problem": {
+    "m": 256,
+    "n": 4096,
+    "k": 4096,
+    "dtype_bytes": 2
+   },
+   "e2e": 40140,
+   "kernel": 40140,
+   "distribution": 0,
+   "compute": 35072,
+   "vector": 384,
+   "dram": 5030,
+   "noc": 34406,
+   "kernel_dram": 5030,
+   "kernel_noc": 34406,
+   "distribution_dram": 0,
+   "distribution_noc": 0,
+   "dram_read_bytes": 37748736,
+   "dram_write_bytes": 4194304,
+   "noc_bytes": 132120576,
+   "sram_bytes": 559104,
+   "plan": {
+    "ps": [
+     1,
+     64,
+     1
+    ],
+    "tile": [
+     4,
+     64,
+     2048
+    ],
+    "a": [
+     64,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "logical_shape": null,
+    "execution_shape": null
+   },
+   "proxy_rank": null,
+   "generated": null,
+   "measured": 32,
+   "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fig3_m256_n4096_k4096_dram1024_xrow/c64/ours/runs/52b81fc2f27bc42cad9d2dc6"
+  }
+ ]
+}

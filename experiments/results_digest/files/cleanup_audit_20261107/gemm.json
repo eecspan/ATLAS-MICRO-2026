@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/gemm",
+  "before": {
+    "files": 7212,
+    "bytes": 197344376,
+    "allocated_bytes": 199218688,
+    "deleted_files": 4950,
+    "deleted_bytes": 180652170,
+    "deleted_allocated_bytes": 181904384,
+    "remaining_candidates": 0,
+    "protected_files": 2262,
+    "core_0": 330,
+    "result_json": 345,
+    "graph_json": 111,
+    "placement_yaml": 348,
+    "summary_json": 6,
+    "errors": [],
+    "protected_metadata_sha256": "ff6c8e5af9bc46e65b5535661e185efa7d124f5344728c9f3646f7589ab40545"
+  },
+  "after": {
+    "files": 2262,
+    "bytes": 16692206,
+    "allocated_bytes": 17314304,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 2262,
+    "core_0": 330,
+    "result_json": 345,
+    "graph_json": 111,
+    "placement_yaml": 348,
+    "summary_json": 6,
+    "errors": [],
+    "protected_metadata_sha256": "ff6c8e5af9bc46e65b5535661e185efa7d124f5344728c9f3646f7589ab40545"
+  },
+  "verified": true
+}

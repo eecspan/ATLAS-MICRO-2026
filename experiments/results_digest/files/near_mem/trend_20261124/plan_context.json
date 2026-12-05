@@ -1,0 +1,530 @@
+[
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 2048,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 2048,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 2048,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 32768,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 32768,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 32768,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 4352,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 4352,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 4352,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 2048,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 2048,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 2048,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 32768,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 32768,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 32768,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 4352,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 4352,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 4352,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_l32",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "llama8b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 512,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 64,
+  "context": 8192,
+  "queries": 1,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 1280,
+  "queries": 512,
+  "method": "dram"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "tp"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "ours"
+ },
+ {
+  "chip": "h3_compute2x",
+  "model": "qwen32b",
+  "batch": 1,
+  "context": 16640,
+  "queries": 512,
+  "method": "dram"
+ }
+]

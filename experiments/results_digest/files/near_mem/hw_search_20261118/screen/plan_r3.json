@@ -1,0 +1,250 @@
+[
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h5_deepstack64",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h5_deepstack64",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h5_deepstack64",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h5_deepstack64",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h4_voxel64",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h4_voxel64",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h5_deepstack64",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h5_deepstack64",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "qwen14b",
+"batch": 1,
+"queries": 512,
+"context": 1280,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "t10"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 512,
+"method": "flash"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 1024,
+"method": "t10"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 1024,
+"method": "flash"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "t10"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "flash"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "t10"
+},
+{
+"chip": "h4_voxel64",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "flash"
+}
+]

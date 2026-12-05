@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/transformer",
+  "before": {
+    "files": 19024,
+    "bytes": 248817318,
+    "allocated_bytes": 253883904,
+    "deleted_files": 16185,
+    "deleted_bytes": 221088150,
+    "deleted_allocated_bytes": 225417728,
+    "remaining_candidates": 0,
+    "protected_files": 2839,
+    "core_0": 1079,
+    "result_json": 272,
+    "graph_json": 272,
+    "placement_yaml": 272,
+    "summary_json": 2,
+    "errors": [],
+    "protected_metadata_sha256": "82d41ab09f02a7db6e3e882e7e361c745c69a23700ad5f5c8f140110d478f836"
+  },
+  "after": {
+    "files": 2839,
+    "bytes": 27729168,
+    "allocated_bytes": 28466176,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 2839,
+    "core_0": 1079,
+    "result_json": 272,
+    "graph_json": 272,
+    "placement_yaml": 272,
+    "summary_json": 2,
+    "errors": [],
+    "protected_metadata_sha256": "82d41ab09f02a7db6e3e882e7e361c745c69a23700ad5f5c8f140110d478f836"
+  },
+  "verified": true
+}

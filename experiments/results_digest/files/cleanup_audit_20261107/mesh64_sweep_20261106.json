@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/mesh64_sweep_20261106",
+  "before": {
+    "files": 2473098,
+    "bytes": 147793659580,
+    "allocated_bytes": 148422058496,
+    "deleted_files": 2384361,
+    "deleted_bytes": 143855186772,
+    "deleted_allocated_bytes": 144460186112,
+    "remaining_candidates": 0,
+    "protected_files": 88737,
+    "core_0": 37847,
+    "result_json": 10017,
+    "graph_json": 10139,
+    "placement_yaml": 10139,
+    "summary_json": 170,
+    "errors": [],
+    "protected_metadata_sha256": "cfc4677a128b9cd25cfb1183717a593fdade08628c161806e25fec116a178104"
+  },
+  "after": {
+    "files": 88737,
+    "bytes": 3938472808,
+    "allocated_bytes": 3961872384,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 88737,
+    "core_0": 37847,
+    "result_json": 10017,
+    "graph_json": 10139,
+    "placement_yaml": 10139,
+    "summary_json": 170,
+    "errors": [],
+    "protected_metadata_sha256": "cfc4677a128b9cd25cfb1183717a593fdade08628c161806e25fec116a178104"
+  },
+  "verified": true
+}

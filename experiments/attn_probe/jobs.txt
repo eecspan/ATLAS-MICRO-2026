@@ -1,0 +1,12 @@
+v256_voxel qwen14b 64 1 1024 ours token
+v256_voxel qwen14b 64 1 1024 tp token
+v256_voxel qwen14b 64 1 1024 ours request
+v256_voxel qwen14b 64 1 1024 tp request
+v256_voxel qwen14b 1 512 1280 ours token
+v256_voxel qwen14b 1 512 1280 tp token
+v64 qwen14b 64 1 1024 ours token
+v64 qwen14b 64 1 1024 tp token
+v64 qwen14b 64 1 1024 ours request
+v64 qwen14b 64 1 1024 tp request
+h3_l32 llama8b 64 1 512 ours request
+h3_l32 llama8b 64 1 512 tp request

@@ -1,0 +1,170 @@
+[
+ {
+  "chip": "v64",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "tp"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "ours"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen32b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "tp"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen32b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "ours"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen32b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "tp"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen32b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "ours"
+ },
+ {
+  "chip": "v256_mac512",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "tp"
+ },
+ {
+  "chip": "v256_mac512",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "ours"
+ },
+ {
+  "chip": "v256_sram1m",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "tp"
+ },
+ {
+  "chip": "v256_sram1m",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "ours"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen14b",
+  "batch": 1,
+  "queries": 512,
+  "context": 1280,
+  "method": "tp"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen14b",
+  "batch": 1,
+  "queries": 512,
+  "context": 1280,
+  "method": "ours"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen14b",
+  "batch": 1,
+  "queries": 512,
+  "context": 1280,
+  "method": "tp"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen14b",
+  "batch": 1,
+  "queries": 512,
+  "context": 1280,
+  "method": "ours"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "dram"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen32b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "dram"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen32b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "dram"
+ },
+ {
+  "chip": "v256_mac512",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "dram"
+ },
+ {
+  "chip": "v256_sram1m",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "dram"
+ },
+ {
+  "chip": "v256",
+  "model": "qwen14b",
+  "batch": 1,
+  "queries": 512,
+  "context": 1280,
+  "method": "dram"
+ },
+ {
+  "chip": "v64",
+  "model": "qwen14b",
+  "batch": 1,
+  "queries": 512,
+  "context": 1280,
+  "method": "dram"
+ }
+]

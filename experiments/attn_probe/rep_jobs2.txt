@@ -1,0 +1,4 @@
+edit h3_l32 llama8b 1 512 512 dram_rep
+edit h3_l32 llama8b 1 512 2048 dram_rep
+edit v256_voxel qwen14b 64 1 1024 ours_norep
+edit v256_voxel qwen14b 64 1 1024 dram_rep

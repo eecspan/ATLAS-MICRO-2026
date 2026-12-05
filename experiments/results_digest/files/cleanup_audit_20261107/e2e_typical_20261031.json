@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_typical_20261031",
+  "before": {
+    "files": 466356,
+    "bytes": 37957294688,
+    "allocated_bytes": 38076118528,
+    "deleted_files": 405150,
+    "deleted_bytes": 35236918483,
+    "deleted_allocated_bytes": 35339149824,
+    "remaining_candidates": 60,
+    "protected_files": 61146,
+    "core_0": 27014,
+    "result_json": 6755,
+    "graph_json": 6767,
+    "placement_yaml": 6767,
+    "summary_json": 55,
+    "errors": [],
+    "protected_metadata_sha256": "1a5104bedeeeac20c82ffb234ccb64c70496e664632565fe27287fba68a693e3"
+  },
+  "after": {
+    "files": 61206,
+    "bytes": 2720376205,
+    "allocated_bytes": 2736968704,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 60,
+    "protected_files": 61146,
+    "core_0": 27014,
+    "result_json": 6755,
+    "graph_json": 6767,
+    "placement_yaml": 6767,
+    "summary_json": 55,
+    "errors": [],
+    "protected_metadata_sha256": "1a5104bedeeeac20c82ffb234ccb64c70496e664632565fe27287fba68a693e3"
+  },
+  "verified": true
+}

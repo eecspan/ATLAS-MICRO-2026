@@ -1,0 +1,69 @@
+         34809734 function calls (34804977 primitive calls) in 17.036 seconds
+
+   Ordered by: cumulative time
+   List reduced from 469 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.274    0.274   18.967   18.967 transformer.py:69(compiled_operator)
+        1    0.291    0.291    9.641    9.641 kernels.py:128(compile)
+        1    0.000    0.000    9.040    9.040 transformer.py:80(bind_kernel)
+        2    0.000    0.000    9.040    4.520 kernels.py:47(bind)
+        1    0.001    0.001    9.040    9.040 compiler.py:22(compile_kernel)
+        1    1.061    1.061    9.039    9.039 compiler.py:31(compile_plan)
+        1    0.007    0.007    7.901    7.901 program.py:65(lower)
+        1    1.036    1.036    7.891    7.891 lower.py:61(lower_tasks)
+   344832    0.513    0.000    3.024    0.000 ownership.py:73(block)
+   266752    2.039    0.000    2.150    0.000 lower.py:94(dram)
+        1    0.029    0.029    2.002    2.002 compiler.py:407(pipeline)
+        1    1.430    1.430    1.943    1.943 lower.py:20(prefetch_windows)
+   344832    0.235    0.000    1.554    0.000 ownership.py:62(digits)
+        1    0.000    0.000    1.535    1.535 lower.py:82(<listcomp>)
+   264192    0.283    0.000    1.524    0.000 compiler.py:125(prepare)
+   266304    1.492    0.000    1.492    0.000 lower.py:82(<dictcomp>)
+     8240    0.077    0.000    1.330    0.000 compiler.py:425(<listcomp>)
+  1034496    0.792    0.000    1.319    0.000 ownership.py:63(<genexpr>)
+        1    0.000    0.000    1.200    1.200 tasks.py:394(add)
+        1    0.000    0.000    1.200    1.200 tasks.py:416(<listcomp>)
+
+
+build 18.970597045496106 digest c8608c7c639f373219ab21285bcc5486e1e6a9c58f5fbb0e42503de7b8aca206
+score 606183.0999999654
+         19522166 function calls in 7.750 seconds
+
+   Ordered by: cumulative time
+   List reduced from 52 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.077    0.077    9.594    9.594 schedule_proxy.py:113(graph)
+        1    3.698    3.698    9.516    9.516 schedule_proxy.py:123(run)
+        1    0.000    0.000    1.770    1.770 schedule_proxy.py:136(<listcomp>)
+  1067089    0.378    0.000    1.030    0.000 {built-in method builtins.sum}
+   263168    0.288    0.000    0.712    0.000 schedule_proxy.py:46(memory)
+  2182144    0.383    0.000    0.655    0.000 schedule_proxy.py:174(push)
+  2182144    0.499    0.000    0.499    0.000 {built-in method _heapq.heappop}
+   529920    0.364    0.000    0.364    0.000 schedule_proxy.py:52(<genexpr>)
+  2453410    0.287    0.000    0.290    0.000 {built-in method builtins.max}
+  1055616    0.275    0.000    0.275    0.000 schedule_proxy.py:150(<genexpr>)
+  2182144    0.271    0.000    0.271    0.000 {built-in method _heapq.heappush}
+   266240    0.120    0.000    0.235    0.000 schedule_proxy.py:202(<setcomp>)
+  1055616    0.222    0.000    0.222    0.000 schedule_proxy.py:151(<genexpr>)
+   514048    0.214    0.000    0.214    0.000 schedule_proxy.py:177(key)
+   491047    0.101    0.000    0.192    0.000 schedule_proxy.py:179(advance)
+   523776    0.109    0.000    0.109    0.000 {method 'get' of 'dict' objects}
+   528256    0.083    0.000    0.083    0.000 schedule_proxy.py:148(<genexpr>)
+  1398404    0.083    0.000    0.083    0.000 {built-in method builtins.len}
+   536448    0.071    0.000    0.071    0.000 schedule_proxy.py:149(<genexpr>)
+  1064448    0.055    0.000    0.055    0.000 {built-in method math.ceil}
+     1040    0.039    0.000    0.052    0.000 schedule_proxy.py:76(transactions)
+        1    0.000    0.000    0.040    0.040 schedule_proxy.py:138(<listcomp>)
+   349696    0.039    0.000    0.039    0.000 {method 'add' of 'set' objects}
+   268352    0.036    0.000    0.036    0.000 {built-in method builtins.min}
+        1    0.000    0.000    0.035    0.035 schedule_proxy.py:139(<listcomp>)
+   224807    0.022    0.000    0.022    0.000 {method 'remove' of 'set' objects}
+   267036    0.017    0.000    0.017    0.000 {method 'append' of 'list' objects}
+    95808    0.008    0.000    0.008    0.000 {method 'update' of 'set' objects}
+
+
+cold 606183.0999999654 6.174251833930612
+cold 606183.0999999654 5.011359665542841
+cold 606183.0999999654 5.810311147943139

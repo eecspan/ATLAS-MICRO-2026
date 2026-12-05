@@ -1,0 +1,26 @@
+{
+  "operators": [
+    {
+      "name": "qkv",
+      "old": 14512,
+      "new": 13626,
+      "change_percent": -6.1052921719955915,
+      "pool": 256,
+      "nomination_seconds": 36.13346077129245,
+      "old_candidates": 32,
+      "new_candidates": 28
+    },
+    {
+      "name": "output",
+      "old": 9730,
+      "new": 9244,
+      "change_percent": -4.994861253854054,
+      "pool": 256,
+      "nomination_seconds": 21.779490334913135,
+      "old_candidates": 32,
+      "new_candidates": 28
+    }
+  ],
+  "measured_union": 120,
+  "limitation": "Best measured within shortlist union, not entire pool or global optimum"
+}

@@ -1,0 +1,275 @@
+{
+  "time": 1794874324.5817873,
+  "state": {
+    "state": "complete",
+    "methods": [
+      "ours",
+      "tp",
+      "dram",
+      "t10",
+      "flash"
+    ],
+    "finished": 1794874311.1865358
+  },
+  "queue": {
+    "state": "complete",
+    "methods": [
+      "ours",
+      "tp",
+      "dram",
+      "t10",
+      "flash"
+    ],
+    "finished": 1794874311.1930075
+  },
+  "methods": {
+    "ours": {
+      "completed": [
+        {
+          "key": "024e4c2f5a7376797856",
+          "cycles": 2474734,
+          "work_ok": true
+        },
+        {
+          "key": "315a192ba14d82f91d10",
+          "cycles": 2476574,
+          "work_ok": true
+        },
+        {
+          "key": "64d24740c48f0e1547b5",
+          "cycles": 2490290,
+          "work_ok": true
+        },
+        {
+          "key": "764ce713f9f773956f48",
+          "cycles": 2503203,
+          "work_ok": true
+        },
+        {
+          "key": "9e6e7cbd320a3b44a915",
+          "cycles": 2474144,
+          "work_ok": true
+        },
+        {
+          "key": "ace7f033cdc8dbb4dcbd",
+          "cycles": 2510127,
+          "work_ok": true
+        },
+        {
+          "key": "b2488312c3a3399501a8",
+          "cycles": 2477969,
+          "work_ok": true
+        },
+        {
+          "key": "cad8ff2dd3b25873ca71",
+          "cycles": 2497937,
+          "work_ok": true
+        }
+      ],
+      "log_end": [
+        "  \"method\": \"ours\",",
+        "  \"cycles\": 1266761728",
+        "}"
+      ]
+    },
+    "tp": {
+      "completed": [
+        {
+          "key": "218231aefb4568523e3f",
+          "cycles": 4252134,
+          "work_ok": true
+        },
+        {
+          "key": "2fdde1029e97ec078549",
+          "cycles": 4895550,
+          "work_ok": true
+        },
+        {
+          "key": "36a0185452575dd69470",
+          "cycles": 4269829,
+          "work_ok": true
+        },
+        {
+          "key": "6959dd3711c29d0a56eb",
+          "cycles": 4238995,
+          "work_ok": true
+        },
+        {
+          "key": "6bf0d1f7f6b7cdff1167",
+          "cycles": 4244427,
+          "work_ok": true
+        },
+        {
+          "key": "80524e5a0d5b451368aa",
+          "cycles": 4251398,
+          "work_ok": true
+        },
+        {
+          "key": "98ba4cbe16b2042163f5",
+          "cycles": 4222857,
+          "work_ok": true
+        },
+        {
+          "key": "d40191d8b89af8482fce",
+          "cycles": 4269676,
+          "work_ok": true
+        }
+      ],
+      "log_end": [
+        "  \"method\": \"tp\",",
+        "  \"cycles\": 2162102784",
+        "}"
+      ]
+    },
+    "dram": {
+      "completed": [
+        {
+          "key": "22e6dec6a18a133c584d",
+          "cycles": 2888361,
+          "work_ok": true
+        },
+        {
+          "key": "3915b21e4fc9e61769e0",
+          "cycles": 2899785,
+          "work_ok": true
+        },
+        {
+          "key": "6427d960b78e5edbff95",
+          "cycles": 2921274,
+          "work_ok": true
+        },
+        {
+          "key": "6c389ce7f76f201dd8b3",
+          "cycles": 2905695,
+          "work_ok": true
+        },
+        {
+          "key": "77dd308aa89cc269ca54",
+          "cycles": 2920771,
+          "work_ok": true
+        },
+        {
+          "key": "80509b7295de220770b1",
+          "cycles": 2910594,
+          "work_ok": true
+        },
+        {
+          "key": "8674130d99bb4405a769",
+          "cycles": 2914594,
+          "work_ok": true
+        },
+        {
+          "key": "d0bd4b273245096bdc8a",
+          "cycles": 2892558,
+          "work_ok": true
+        }
+      ],
+      "log_end": [
+        "  \"method\": \"dram\",",
+        "  \"cycles\": 1478840832",
+        "}"
+      ]
+    },
+    "t10": {
+      "completed": [
+        {
+          "key": "1a4468c550f7719a3da1",
+          "cycles": 5056707,
+          "work_ok": true
+        },
+        {
+          "key": "3975b746d91b308ce9f6",
+          "cycles": 4681340,
+          "work_ok": true
+        },
+        {
+          "key": "66c002a9e75af3a79f58",
+          "cycles": 5112724,
+          "work_ok": true
+        },
+        {
+          "key": "978ccf01079c4b026f0e",
+          "cycles": 5000775,
+          "work_ok": true
+        },
+        {
+          "key": "a7870e5409a60408a7dd",
+          "cycles": 4968318,
+          "work_ok": true
+        },
+        {
+          "key": "bdf3eb8b5887d3f89e1d",
+          "cycles": 5000953,
+          "work_ok": true
+        },
+        {
+          "key": "c50ebe977dfec03af823",
+          "cycles": 5070361,
+          "work_ok": true
+        },
+        {
+          "key": "d67068845b5abb38259b",
+          "cycles": 5054384,
+          "work_ok": true
+        }
+      ],
+      "log_end": [
+        "  \"method\": \"t10\",",
+        "  \"cycles\": 2396846080",
+        "}"
+      ]
+    },
+    "flash": {
+      "completed": [
+        {
+          "key": "10164585393f25c2e2b5",
+          "cycles": 14228119,
+          "work_ok": true
+        },
+        {
+          "key": "1bf16efbaafcfb4cc9e4",
+          "cycles": 25537076,
+          "work_ok": true
+        },
+        {
+          "key": "1c0e8b8e9c9ea90ebf59",
+          "cycles": 14352333,
+          "work_ok": true
+        },
+        {
+          "key": "336d8289fda08e734b5c",
+          "cycles": 14180954,
+          "work_ok": true
+        },
+        {
+          "key": "4bc7eb9db93ef30e4473",
+          "cycles": 14149530,
+          "work_ok": true
+        },
+        {
+          "key": "573fa3f850f80102d40e",
+          "cycles": 14144329,
+          "work_ok": true
+        },
+        {
+          "key": "8045648b2b9bbceef919",
+          "cycles": 14233660,
+          "work_ok": true
+        },
+        {
+          "key": "f0eb7c7358b3e03f43cb",
+          "cycles": 14768356,
+          "work_ok": true
+        }
+      ],
+      "log_end": [
+        "  \"method\": \"flash\",",
+        "  \"cycles\": 7241896448",
+        "}"
+      ]
+    }
+  },
+  "processes": 0,
+  "cpu_percent": 0,
+  "rss_gib": 0.0
+}

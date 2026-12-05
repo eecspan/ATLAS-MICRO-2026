@@ -1,0 +1,15 @@
+edit h3_l32 llama8b 64 1 512 dram
+edit h3_l32 llama8b 1 512 512 dram
+edit v64 qwen14b 64 1 1024 dram
+edit v256_voxel qwen14b 64 1 1024 dram
+edit h3_l32 llama8b 1 512 2048 dram
+edit v256_voxel qwen14b 64 1 1024 ours
+edit h3_l32 llama8b 1 512 2048 ours
+edit h3_l32 llama8b 1 512 512 ours
+edit h3_l32 llama8b 64 1 512 ours
+edit v64 qwen14b 64 1 1024 ours
+edit h3_l32 llama8b 64 1 512 tp
+edit h3_l32 llama8b 1 512 512 tp
+edit v64 qwen14b 64 1 1024 tp
+edit v256_voxel qwen14b 64 1 1024 tp
+edit h3_l32 llama8b 1 512 2048 tp

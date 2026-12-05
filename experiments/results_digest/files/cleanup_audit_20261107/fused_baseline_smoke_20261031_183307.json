@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fused_baseline_smoke_20261031_183307",
+  "before": {
+    "files": 12909,
+    "bytes": 142206169,
+    "allocated_bytes": 145404416,
+    "deleted_files": 9930,
+    "deleted_bytes": 124531426,
+    "deleted_allocated_bytes": 127003648,
+    "remaining_candidates": 0,
+    "protected_files": 2979,
+    "core_0": 662,
+    "result_json": 449,
+    "graph_json": 449,
+    "placement_yaml": 449,
+    "summary_json": 20,
+    "errors": [],
+    "protected_metadata_sha256": "73542c3c94f910a7864dc43ab904fb67bdac589cce291d3f1cce57bf7c27efd9"
+  },
+  "after": {
+    "files": 2979,
+    "bytes": 17674743,
+    "allocated_bytes": 18400768,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 2979,
+    "core_0": 662,
+    "result_json": 449,
+    "graph_json": 449,
+    "placement_yaml": 449,
+    "summary_json": 20,
+    "errors": [],
+    "protected_metadata_sha256": "73542c3c94f910a7864dc43ab904fb67bdac589cce291d3f1cce57bf7c27efd9"
+  },
+  "verified": true
+}

@@ -1,0 +1,33 @@
+# h5_deepstack64: 64 cores (8x8 mesh), 2880 MAC/core, 1024 KiB SRAM/core,
+# 3x64 GB/s DRAM/core (12.3 TB/s chip), 64 B links, 1 GHz.
+architecture:
+  frequency: 1000
+  core_num: 64
+  core:
+    controller:
+      power: 0.1812
+      area: 0.9163
+    matrix:
+      mac_num: 2880
+      power: 1.1718
+      area: 4.9221
+    vector:
+      vec_num: 180
+      power: 0.1411
+      area: 0.4688
+    buffer:
+      buffer_size: 1024
+      read_bw: 8192.0
+      write_bw: 8192.0
+      power: 1.2717
+      area: 3.9461
+  dram:
+    config_path: experiments/hw_search/configs/h5_deepstack64/dram.yaml
+    power: 1.0239
+    area: 0.9371
+  noc:
+    topology: mesh
+    config_path: experiments/hw_search/configs/h5_deepstack64/mesh
+    flit_size: 64
+    power: 0.0594
+    area: 0.8246

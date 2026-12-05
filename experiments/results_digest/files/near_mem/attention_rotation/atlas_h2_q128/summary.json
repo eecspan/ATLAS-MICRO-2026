@@ -1,0 +1,294 @@
+{
+  "problem": {
+    "batch": 1,
+    "queries": 128,
+    "context": 128,
+    "query_heads": 8,
+    "kv_heads": 2,
+    "head_dim": 64,
+    "causal": true
+  },
+  "chip": "configs/architecture/chip/cloud/stratum/atlas.yaml",
+  "cycles": {
+    "context": 5149,
+    "kv": 1458,
+    "full": 1458,
+    "q_only": 2592,
+    "joint_only": 3050
+  },
+  "best": {
+    "context": {
+      "plan": {
+        "query_parts": 1,
+        "context_parts": 2,
+        "query_tile": 128,
+        "kv_tile": 0,
+        "query_shift": 0,
+        "kv_shift": 1
+      },
+      "result": {
+        "e2e_cycles": 5149,
+        "matrix_cycles": 552,
+        "vector_cycles": 1918,
+        "buffer_cycles": 134,
+        "dram_cycles": 1080,
+        "noc_cycles": 1710,
+        "flop_count": 36768768.0,
+        "memory_access_bytes": 983040.0,
+        "operators": {
+          "attention_query_layout": {
+            "e2e_cycles": 1349,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "buffer_cycles": 16,
+            "dram_cycles": 872,
+            "noc_cycles": 634,
+            "flop_count": 0.0,
+            "memory_access_bytes": 524288.0,
+            "span": 1349
+          },
+          "attention": {
+            "e2e_cycles": 3871,
+            "matrix_cycles": 552,
+            "vector_cycles": 1918,
+            "buffer_cycles": 118,
+            "dram_cycles": 208,
+            "noc_cycles": 1172,
+            "flop_count": 36768768.0,
+            "memory_access_bytes": 458752.0,
+            "span": 3800
+          }
+        }
+      }
+    },
+    "kv": {
+      "plan": {
+        "query_parts": 8,
+        "context_parts": 1,
+        "query_tile": 16,
+        "kv_tile": 0,
+        "query_shift": 0,
+        "kv_shift": 1
+      },
+      "result": {
+        "e2e_cycles": 1458,
+        "matrix_cycles": 144,
+        "vector_cycles": 377,
+        "buffer_cycles": 50,
+        "dram_cycles": 488,
+        "noc_cycles": 900,
+        "flop_count": 20488192.0,
+        "memory_access_bytes": 589824.0,
+        "operators": {
+          "attention_query_layout": {
+            "e2e_cycles": 398,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "buffer_cycles": 4,
+            "dram_cycles": 248,
+            "noc_cycles": 254,
+            "flop_count": 0.0,
+            "memory_access_bytes": 262144.0,
+            "span": 398
+          },
+          "attention": {
+            "e2e_cycles": 1208,
+            "matrix_cycles": 144,
+            "vector_cycles": 377,
+            "buffer_cycles": 48,
+            "dram_cycles": 240,
+            "noc_cycles": 817,
+            "flop_count": 20488192.0,
+            "memory_access_bytes": 327680.0,
+            "span": 1060
+          }
+        }
+      }
+    },
+    "full": {
+      "plan": {
+        "query_parts": 8,
+        "context_parts": 1,
+        "query_tile": 16,
+        "kv_tile": 0,
+        "query_shift": 0,
+        "kv_shift": 1
+      },
+      "result": {
+        "e2e_cycles": 1458,
+        "matrix_cycles": 144,
+        "vector_cycles": 377,
+        "buffer_cycles": 50,
+        "dram_cycles": 488,
+        "noc_cycles": 900,
+        "flop_count": 20488192.0,
+        "memory_access_bytes": 589824.0,
+        "operators": {
+          "attention_query_layout": {
+            "e2e_cycles": 398,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "buffer_cycles": 4,
+            "dram_cycles": 248,
+            "noc_cycles": 254,
+            "flop_count": 0.0,
+            "memory_access_bytes": 262144.0,
+            "span": 398
+          },
+          "attention": {
+            "e2e_cycles": 1208,
+            "matrix_cycles": 144,
+            "vector_cycles": 377,
+            "buffer_cycles": 48,
+            "dram_cycles": 240,
+            "noc_cycles": 817,
+            "flop_count": 20488192.0,
+            "memory_access_bytes": 327680.0,
+            "span": 1060
+          }
+        }
+      }
+    },
+    "q_only": {
+      "plan": {
+        "query_parts": 8,
+        "context_parts": 1,
+        "query_tile": 16,
+        "kv_tile": 0,
+        "query_shift": 1,
+        "kv_shift": 0
+      },
+      "result": {
+        "e2e_cycles": 2592,
+        "matrix_cycles": 144,
+        "vector_cycles": 377,
+        "buffer_cycles": 50,
+        "dram_cycles": 488,
+        "noc_cycles": 1913,
+        "flop_count": 20488192.0,
+        "memory_access_bytes": 589824.0,
+        "operators": {
+          "attention_query_layout": {
+            "e2e_cycles": 398,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "buffer_cycles": 4,
+            "dram_cycles": 248,
+            "noc_cycles": 254,
+            "flop_count": 0.0,
+            "memory_access_bytes": 262144.0,
+            "span": 398
+          },
+          "attention": {
+            "e2e_cycles": 2272,
+            "matrix_cycles": 144,
+            "vector_cycles": 377,
+            "buffer_cycles": 48,
+            "dram_cycles": 240,
+            "noc_cycles": 1802,
+            "flop_count": 20488192.0,
+            "memory_access_bytes": 327680.0,
+            "span": 2194
+          }
+        }
+      }
+    },
+    "joint_only": {
+      "plan": {
+        "query_parts": 8,
+        "context_parts": 1,
+        "query_tile": 16,
+        "kv_tile": 0,
+        "query_shift": 4,
+        "kv_shift": 3
+      },
+      "result": {
+        "e2e_cycles": 3050,
+        "matrix_cycles": 108,
+        "vector_cycles": 285,
+        "buffer_cycles": 41,
+        "dram_cycles": 488,
+        "noc_cycles": 2362,
+        "flop_count": 20488192.0,
+        "memory_access_bytes": 589824.0,
+        "operators": {
+          "attention_query_layout": {
+            "e2e_cycles": 398,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "buffer_cycles": 4,
+            "dram_cycles": 248,
+            "noc_cycles": 254,
+            "flop_count": 0.0,
+            "memory_access_bytes": 262144.0,
+            "span": 398
+          },
+          "attention": {
+            "e2e_cycles": 2800,
+            "matrix_cycles": 108,
+            "vector_cycles": 285,
+            "buffer_cycles": 38,
+            "dram_cycles": 240,
+            "noc_cycles": 2311,
+            "flop_count": 20488192.0,
+            "memory_access_bytes": 327680.0,
+            "span": 2652
+          }
+        }
+      }
+    }
+  },
+  "candidates": {
+    "context": 28,
+    "kv": 60,
+    "full": 194,
+    "q_only": 46,
+    "joint_only": 88
+  },
+  "seconds": 41.018300637602806,
+  "gain_over_kv": 1.0,
+  "gain_over_context": 3.5315500685871055,
+  "sha256": {
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/chip/cloud/stratum/atlas.yaml": "afbb69f542fc04fcf3b5fb6ca02d3ae73342b92a0d5b35e56afded70cedf459d",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/dram/cloud/cloud_1TBps.yaml": "9ae3a88606a1847f417123b9e438f9fad0980d593603f50c41f102006638682c",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/noc/4x4_mesh": "ddc052ece85360bfda967af5ecd8e3ee043593f420f582709da9a5691f8aa917",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/__init__.py": "5664aec23c2a1cda7bce3887fccf6b04d9d5034e3464179e65f438643565cd24",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/attention.py": "50dd34fc468f5eec36d14068ce6f76d720ecc3cc8970b838b7065628c0309519",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/attention_space.py": "d0226f6fd33cda6a16b00901b9c44d082fc11eae11a4240a29ff4a4fbe6a3f23",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/compare.py": "589ea50d4095672a92e3384d66c54ed5ab4e8e9f522182b33d0491db0aef9ab5",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/gemm.py": "fca88f9845052b7f8932d7b5254bf71ee9cf1015381ce311bc07a75c0fcd0f6e",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/motivation.py": "e20dab87a31d4998cd9d7b588713ba463c1f8e350a44c001f3f1a43e4149ce8c",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/transformer.py": "67c879f607a6cf46d51077dcff5cf35197203559471f7280f64d995a65ff08a4",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/compiler.py": "548ece70b08910a657c9d19276cc0b3fa99d80986cb9a5ff1374c3e60d2e3500",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/distribution.py": "81d95e8acfec4d9eb52357b314840e99f81f81c10ec3c8271b6fcd5d5d7825ce",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/flash.py": "4a4cd2d9e078b121a39cad51c1d8ff1fc6876819dc47f0bf6edc820b898ce62f",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/layout.py": "d8f265aa59e13d5838aa0e1c81630aa746c93d534c79d76184d2d9b61b4be63e",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/lower.py": "16da507b0d63dce6b64082f45c53796d163aae0489c3f40111c8ecb1646a8bba",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/native.py": "6ad9365ea38bf7aa663f182c4bceffcfdce5a592ec40e2f1abb62eac50412c55",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py": "7e3ebe7b2d526f29698c462e03a95e86e9df5a147252a581c6af21a887d8ecb9",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py": "8ee29213950e844af52cc516f5564d42d8a9eadf9a7045476d7839ab4b16fc52",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/program.py": "7d4d9f1d84d56d73b8722f6883793d703d4c870a8f1ad96a192781a6f647fe1f",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py": "a7a6c40d5bcb65c9ada8aa8d3b52fabfde4b58de7181ba5f20a2646977cd4fd1",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/methods.py": "0bb0a4186fa54d76602dc8f57b9e99ba81ad196a35590f64531a49a63d2fa3b8",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention.py": "f90567c4055ca0dd9cfc48ca653004a4877bda7b21c743da703df2dad2b56a14",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention_schedule.py": "d70a7667b3f380eed923542cd6cfc70ee95a06a1f95bcadbaf2f28e3dc3e8d39",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/kernels.py": "81162aa404f82093a65ad6b347e0217c3f6cb88ec30cc80e287564733249a857",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/transformer.py": "64d8af3cd83f23a9cdfca66619b2bc602d362c0f157eaeb1a842f8bc47f92f46",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/search.py": "6348f5b1bef211c37927c18cea164bc6f7d22a087e494d8f91b3f9dde1f5de7d",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/sim.py": "4c830c32a2aaafb5aa903c26231506b799c75fb7e6b49cc97aecf5fde49fc2be",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/tasks.py": "ef1c3d369f5ea7d48a0725a060378df84d6a5bfe93781e4621d3094e1cd27666",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/tiling_explorer_cloud.py": "fe632e1e2ea2e33477db88dc829544f8e774671c0f68adb33d943e459b9b170b",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/generalize.py": "32b322fd847dd437fefa4ce724a68c543546490ca9e26d57e908da95c9597883",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/gemm_schedule.py": "39146df7b1bb91d0b90455caf66b0c94f0cdb1dd2746b8001c06f27a921b7002",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/collectives.py": "48083b4621e3bedaef6380d4981286085bf8d1817be73fa2c470ee3f9bf6bf65",
+    "atlas": "cd957847d2c4737ab587b6b12558c9db49e3fef1",
+    "dram/ramulator2": "b38da114e78decd38f7626d7c1165d5f03798822",
+    "noc/booksim2": "756d00231ef23e45573dd344b1a19bd2dcca9d55",
+    "binary:atlasim.cpython-310-x86_64-linux-gnu.so": "a1adbca3581d609f631b485cedc7dccdb4708895376ccbb51100ad6255f32ca3",
+    "binary:libatlasim-lib.so": "ed7a157e42acf3f2e3e8148ed28a4fe4d0557901be392c42046fe7d0defc839b",
+    "binary:libramulator.so": "18ca108e01c15418d50a4d57459630258bad2c206e89d4020509ba7aaaf88f3d"
+  }
+}

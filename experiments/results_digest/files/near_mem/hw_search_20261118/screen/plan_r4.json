@@ -1,0 +1,254 @@
+[
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 64,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama8b",
+"batch": 128,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 128,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "llama3b",
+"batch": 128,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 64,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 64,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 128,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_l32",
+"model": "qwen7b",
+"batch": 128,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 64,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 128,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama8b",
+"batch": 128,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 64,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 128,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "llama3b",
+"batch": 128,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 128,
+"context": 512,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 64,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 64,
+"context": 1024,
+"method": "ours"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 128,
+"context": 1024,
+"method": "tp"
+},
+{
+"chip": "h3_compute2x",
+"model": "qwen7b",
+"batch": 128,
+"context": 1024,
+"method": "ours"
+}
+]

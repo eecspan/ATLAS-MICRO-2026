@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/attention_rotation",
+  "before": {
+    "files": 28502,
+    "bytes": 1081058277,
+    "allocated_bytes": 1088598016,
+    "deleted_files": 23100,
+    "deleted_bytes": 989315835,
+    "deleted_allocated_bytes": 995234816,
+    "remaining_candidates": 0,
+    "protected_files": 5402,
+    "core_0": 1540,
+    "result_json": 770,
+    "graph_json": 770,
+    "placement_yaml": 770,
+    "summary_json": 6,
+    "errors": [],
+    "protected_metadata_sha256": "bf3000baf070a6d8d935b91fa5591e6b8756cad45c57442d8da0cf75f8760491"
+  },
+  "after": {
+    "files": 5402,
+    "bytes": 91742442,
+    "allocated_bytes": 93363200,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 5402,
+    "core_0": 1540,
+    "result_json": 770,
+    "graph_json": 770,
+    "placement_yaml": 770,
+    "summary_json": 6,
+    "errors": [],
+    "protected_metadata_sha256": "bf3000baf070a6d8d935b91fa5591e6b8756cad45c57442d8da0cf75f8760491"
+  },
+  "verified": true
+}

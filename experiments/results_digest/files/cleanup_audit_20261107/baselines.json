@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/baselines",
+  "before": {
+    "files": 75975,
+    "bytes": 17897000972,
+    "allocated_bytes": 17917141504,
+    "deleted_files": 55200,
+    "deleted_bytes": 16709985520,
+    "deleted_allocated_bytes": 16724590080,
+    "remaining_candidates": 0,
+    "protected_files": 20775,
+    "core_0": 3680,
+    "result_json": 1866,
+    "graph_json": 792,
+    "placement_yaml": 1898,
+    "summary_json": 44,
+    "errors": [],
+    "protected_metadata_sha256": "3ff5dc1ffc47a21ed2824b1b6127b065cb52aed18ea157b2c384fec567c72c2e"
+  },
+  "after": {
+    "files": 20775,
+    "bytes": 1187015452,
+    "allocated_bytes": 1192551424,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 20775,
+    "core_0": 3680,
+    "result_json": 1866,
+    "graph_json": 792,
+    "placement_yaml": 1898,
+    "summary_json": 44,
+    "errors": [],
+    "protected_metadata_sha256": "3ff5dc1ffc47a21ed2824b1b6127b065cb52aed18ea157b2c384fec567c72c2e"
+  },
+  "verified": true
+}

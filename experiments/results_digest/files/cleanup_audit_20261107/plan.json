@@ -1,0 +1,19 @@
+{
+  "roots": [
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/attention_rotation",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/baselines",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/chunked_prefill_20261105",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_prefetch_20261031",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_typical_20261031",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/fused_baseline_smoke_20261031_183307",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/gemm",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/mesh64_decode_20261106",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/mesh64_sweep_20261106",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/overlap_check_20261030",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/padding_validation_20261101",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/round1",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/transformer"
+  ],
+  "cutoff_epoch": 1794061696.5496802,
+  "rule": "Only regular core_[1-9][0-9]*.yaml under old nonempty result.json or summary.json ancestor; no symlink traversal"
+}

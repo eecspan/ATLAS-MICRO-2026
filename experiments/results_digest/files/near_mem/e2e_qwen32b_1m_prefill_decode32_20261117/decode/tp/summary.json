@@ -1,0 +1,76 @@
+{
+  "experiment": "inference",
+  "method": "tp",
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_qwen32b_1m_prefill_decode32_20261117/code/experiments/e2e_c64/configs/chip.yaml",
+  "workload": {
+    "batch": 32,
+    "input": 4096,
+    "generate": 4096,
+    "chunk": 512,
+    "layers": 64,
+    "phases": [
+      "decode"
+    ],
+    "query_heads": 40,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 27648
+  },
+  "phases": {
+    "decode": {
+      "workload": {
+        "batch": 32,
+        "queries": 1,
+        "context": 6144,
+        "query_heads": 40,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 27648,
+        "rope": true
+      },
+      "layer_cycles": 235542,
+      "steps": 4096,
+      "cycles": 61745922048,
+      "hit_deadline": false,
+      "resources": {
+        "macs": 4617948836659200,
+        "vector_ops": 36266267639808,
+        "sram_read_bytes": 688046311735296,
+        "sram_write_bytes": 78006940860416,
+        "dram_read_bytes": 511558522241024,
+        "dram_write_bytes": 17626545782784,
+        "noc_bytes": 16612665065472,
+        "noc_byte_hops": 18977447215104
+      },
+      "utilization": {
+        "compute": 0.6086387990252269,
+        "dram": 0.5230935459493423,
+        "noc": 0.01071942583488295
+      },
+      "energy_j": {
+        "compute": 3987.0304946120295,
+        "sram": 116.44009439454821,
+        "dram": 2794.0971591657067,
+        "noc": 92.60994240970751,
+        "static": 1506.4819458008678,
+        "total": 8496.659636382861
+      },
+      "breakdown": {
+        "cycles": 235542,
+        "on_chip": 158622,
+        "exposed_dram": 51265,
+        "exposed_noc": 21865,
+        "exposed_dram_noc": 3790,
+        "busy": {
+          "matrix": 143498,
+          "vector": 15330,
+          "dram": 163612,
+          "noc": 25718
+        }
+      }
+    }
+  },
+  "cycles": 61745922048,
+  "energy_j": 8496.659636382861,
+  "tpot_cycles": 15074688
+}

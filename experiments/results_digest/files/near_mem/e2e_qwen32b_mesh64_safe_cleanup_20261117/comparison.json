@@ -1,0 +1,42 @@
+[
+  {
+    "method": "ours",
+    "layer_cycles": 2474144,
+    "total_cycles": 1266761728,
+    "wall_seconds": 2349,
+    "steps": 8,
+    "layers": 64
+  },
+  {
+    "method": "tp",
+    "layer_cycles": 4222857,
+    "total_cycles": 2162102784,
+    "wall_seconds": 1925,
+    "steps": 8,
+    "layers": 64
+  },
+  {
+    "method": "dram",
+    "layer_cycles": 2888361,
+    "total_cycles": 1478840832,
+    "wall_seconds": 3011,
+    "steps": 8,
+    "layers": 64
+  },
+  {
+    "method": "t10",
+    "layer_cycles": 4681340,
+    "total_cycles": 2396846080,
+    "wall_seconds": 4699,
+    "steps": 8,
+    "layers": 64
+  },
+  {
+    "method": "flash",
+    "layer_cycles": 14144329,
+    "total_cycles": 7241896448,
+    "wall_seconds": 12013,
+    "steps": 8,
+    "layers": 64
+  }
+]

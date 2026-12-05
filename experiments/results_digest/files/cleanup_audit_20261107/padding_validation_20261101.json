@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/padding_validation_20261101",
+  "before": {
+    "files": 41824,
+    "bytes": 1000851953,
+    "allocated_bytes": 1012693504,
+    "deleted_files": 36030,
+    "deleted_bytes": 919758139,
+    "deleted_allocated_bytes": 929980928,
+    "remaining_candidates": 0,
+    "protected_files": 5794,
+    "core_0": 2402,
+    "result_json": 614,
+    "graph_json": 461,
+    "placement_yaml": 650,
+    "summary_json": 22,
+    "errors": [],
+    "protected_metadata_sha256": "5a9c2d0bbbed3a6763e6de544229b6202e03d41d9b6aec5cc38f02b008359519"
+  },
+  "after": {
+    "files": 5794,
+    "bytes": 81093814,
+    "allocated_bytes": 82712576,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 5794,
+    "core_0": 2402,
+    "result_json": 614,
+    "graph_json": 461,
+    "placement_yaml": 650,
+    "summary_json": 22,
+    "errors": [],
+    "protected_metadata_sha256": "5a9c2d0bbbed3a6763e6de544229b6202e03d41d9b6aec5cc38f02b008359519"
+  },
+  "verified": true
+}

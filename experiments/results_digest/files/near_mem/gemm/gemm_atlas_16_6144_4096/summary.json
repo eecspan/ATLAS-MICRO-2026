@@ -1,0 +1,241 @@
+{
+  "problem": {
+    "m": 16,
+    "n": 6144,
+    "k": 4096,
+    "dtype_bytes": 2
+  },
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/chip/cloud/stratum/atlas.yaml",
+  "atlas": {
+    "plan": {
+      "ps": [
+        1,
+        16,
+        1
+      ],
+      "tile": [
+        16,
+        64,
+        4096
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "c": [
+        1,
+        1
+      ],
+      "loop": "mnk",
+      "group": [
+        1,
+        1,
+        1
+      ],
+      "layer_order": [],
+      "panel": null,
+      "receive": "sram_consume"
+    },
+    "result": {
+      "e2e_cycles": 6335,
+      "matrix_cycles": 3282,
+      "vector_cycles": 18,
+      "buffer_cycles": 126,
+      "dram_cycles": 3706,
+      "noc_cycles": 0,
+      "flop_count": 805404672.0,
+      "memory_access_bytes": 52625408.0,
+      "operators": {
+        "gemm_16_384_4096": {
+          "e2e_cycles": 4243,
+          "matrix_cycles": 3282,
+          "vector_cycles": 18,
+          "buffer_cycles": 126,
+          "dram_cycles": 3706,
+          "noc_cycles": 0,
+          "flop_count": 805404672.0,
+          "memory_access_bytes": 52625408.0,
+          "span": 4243
+        }
+      },
+      "kernel_cycles": 4243,
+      "distribution_cycles": 2092
+    },
+    "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/nocredit/gemm_atlas_16_6144_4096/native/ps_1_16_1",
+    "exact_tuning_replay": true
+  },
+  "local": {
+    "key": "93b6187ae7ffc3bf2d9c6663",
+    "plan": {
+      "ps": [
+        1,
+        8,
+        2
+      ],
+      "tile": [
+        16,
+        256,
+        1024
+      ],
+      "a": [
+        1,
+        1
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "c": [
+        1,
+        1
+      ],
+      "loop": "mkn",
+      "group": [
+        1,
+        1,
+        1
+      ],
+      "layer_order": [],
+      "panel": null,
+      "receive": "sram_consume"
+    },
+    "result": {
+      "e2e_cycles": 5775,
+      "matrix_cycles": 3282,
+      "vector_cycles": 81,
+      "buffer_cycles": 114,
+      "dram_cycles": 4048,
+      "noc_cycles": 77,
+      "flop_count": 805797888.0,
+      "memory_access_bytes": 53149696.0,
+      "operators": {
+        "joint_gemm": {
+          "e2e_cycles": 4762,
+          "matrix_cycles": 3282,
+          "vector_cycles": 81,
+          "buffer_cycles": 114,
+          "dram_cycles": 4048,
+          "noc_cycles": 77,
+          "flop_count": 805797888.0,
+          "memory_access_bytes": 53149696.0,
+          "span": 4762
+        }
+      },
+      "kernel_cycles": 4762,
+      "distribution_cycles": 1013
+    },
+    "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/nocredit/gemm_atlas_16_6144_4096/runs/93b6187ae7ffc3bf2d9c6663"
+  },
+  "ours": {
+    "key": "ebb2b54aeb066e631be7fe30",
+    "plan": {
+      "ps": [
+        1,
+        16,
+        1
+      ],
+      "tile": [
+        16,
+        384,
+        512
+      ],
+      "a": [
+        1,
+        8
+      ],
+      "b": [
+        1,
+        1
+      ],
+      "c": [
+        1,
+        1
+      ],
+      "loop": "mkn",
+      "group": [
+        1,
+        1,
+        1
+      ],
+      "layer_order": [
+        0
+      ],
+      "panel": null,
+      "receive": "sram_consume"
+    },
+    "result": {
+      "e2e_cycles": 4974,
+      "matrix_cycles": 3280,
+      "vector_cycles": 104,
+      "buffer_cycles": 111,
+      "dram_cycles": 4340,
+      "noc_cycles": 1141,
+      "flop_count": 806092800.0,
+      "memory_access_bytes": 50790400.0,
+      "operators": {
+        "joint_gemm": {
+          "e2e_cycles": 4750,
+          "matrix_cycles": 3280,
+          "vector_cycles": 104,
+          "buffer_cycles": 111,
+          "dram_cycles": 4340,
+          "noc_cycles": 1141,
+          "flop_count": 806092800.0,
+          "memory_access_bytes": 50790400.0,
+          "span": 4750
+        }
+      },
+      "kernel_cycles": 4750,
+      "distribution_cycles": 224
+    },
+    "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/nocredit/gemm_atlas_16_6144_4096/runs/ebb2b54aeb066e631be7fe30"
+  },
+  "speedup": {
+    "local": 1.096969696969697,
+    "ours": 1.27362283876156
+  },
+  "rotation_gain": 1.161037394451146,
+  "seconds": 265.4194205030799,
+  "sha256": {
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/chip/cloud/stratum/atlas.yaml": "afbb69f542fc04fcf3b5fb6ca02d3ae73342b92a0d5b35e56afded70cedf459d",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/dram/cloud/cloud_1TBps.yaml": "9ae3a88606a1847f417123b9e438f9fad0980d593603f50c41f102006638682c",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/noc/4x4_mesh": "ddc052ece85360bfda967af5ecd8e3ee043593f420f582709da9a5691f8aa917",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/__init__.py": "5664aec23c2a1cda7bce3887fccf6b04d9d5034e3464179e65f438643565cd24",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/attention.py": "a4d24bdfd12579697f68ba3ab43318fb43592ac11c6b3843fb5e92af4367b951",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/gemm.py": "9b573884818442956f62ce7fac4d7760bdff2ecdf017ff04fd050eef40e43012",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/motivation.py": "5baaed9f18ebef528961c0847934fb193d5bcdc338ffa405e70f2af31ae61d78",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/transformer.py": "4402db751980cd4c46cf30159ddb9b45df09854293c6f9eb652a3716b7446c19",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/compiler.py": "89160e060ec606e8ca4982ed886bb800a12c62c883bd4893add9bb2247e2b275",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/distribution.py": "71323cb5ccbe7a2866ad13fd910059bb02e3b882d8aa0dec908542e0f626f619",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/lower.py": "242bd5094593c57641f939df75f7164ba6bb914027399aa771a6d26eaa6103ae",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/native.py": "b0bbc99b6e2ca81e2826f5a94d5b4d81de944e7b9179a5ca204f9d292fdbfc22",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py": "97720b8927c9da1bf1fb0f67ef6879f4dab54e649715171b44c5e3507190d37a",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py": "d7e8c0574efe0b3aee1399517b0f5978949e2346789e9f26460cec52fc77d2a4",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/program.py": "2b3fedc208786b4685c9456caa307e5ce47facfe8b113d9c2f0170a394b8016b",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py": "27d5bd935c0d810bbe9343ae9b8bb9ce3c03072cab8d3c38637e5a874bdc1f12",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/methods.py": "beb30f9d3b9126475e080d09896e0bc649ac20b1e4d13690e73eab3cd51f260e",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention.py": "18975f93dc062940f691f153fd3a9bd2a5f46a80eb011291c4e21c06913a73b8",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/kernels.py": "b4061bd6deb4c14bb068677109591ebbad149fd159e6f9fa050707e83aebd76c",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/transformer.py": "ece11b0dfd063dd1c8cde572dd5ff35cd8cc102af6e4affe657baae11c09d8df",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/search.py": "316501f05bfe850c6fe31d7ba8182e3c0dd2267c7b589a008c2c95e8b92be400",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/sim.py": "1fca1f35596a24bf9d9c01b8388ac2db5bcf36044a267b8e8f1bd6374eb7ad4a",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/tasks.py": "a26b043158d254f5baf4df72aeaa37b82a52a49a38ba7b5d6fb1b9dda9ff7d20",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/tiling_explorer_cloud.py": "fe632e1e2ea2e33477db88dc829544f8e774671c0f68adb33d943e459b9b170b",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/generalize.py": "32b322fd847dd437fefa4ce724a68c543546490ca9e26d57e908da95c9597883",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/gemm_schedule.py": "39146df7b1bb91d0b90455caf66b0c94f0cdb1dd2746b8001c06f27a921b7002",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/collectives.py": "48083b4621e3bedaef6380d4981286085bf8d1817be73fa2c470ee3f9bf6bf65",
+    "atlas": "35c298d7f188a821e82828143019fa087efed909",
+    "dram/ramulator2": "b38da114e78decd38f7626d7c1165d5f03798822",
+    "noc/booksim2": "756d00231ef23e45573dd344b1a19bd2dcca9d55",
+    "binary:atlasim.cpython-310-x86_64-linux-gnu.so": "a1adbca3581d609f631b485cedc7dccdb4708895376ccbb51100ad6255f32ca3",
+    "binary:libatlasim-lib.so": "ed7a157e42acf3f2e3e8148ed28a4fe4d0557901be392c42046fe7d0defc839b",
+    "binary:libramulator.so": "18ca108e01c15418d50a4d57459630258bad2c206e89d4020509ba7aaaf88f3d"
+  }
+}

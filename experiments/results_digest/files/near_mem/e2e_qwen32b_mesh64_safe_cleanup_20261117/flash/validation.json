@@ -1,0 +1,901 @@
+{
+  "ok": true,
+  "checks": [
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "total",
+      "expected_flops": 540783507456,
+      "actual_flops": 540783507456.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "attention",
+      "expected_flops": 22998241280,
+      "actual_flops": 22998241280.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "output",
+      "expected_flops": 27532984320,
+      "actual_flops": 27532984320.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "contract",
+      "expected_flops": 147657850880,
+      "actual_flops": 147657850880.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "10164585393f25c2e2b5",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "total",
+      "expected_flops": 527808739328,
+      "actual_flops": 527808739328.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "attention",
+      "expected_flops": 22452244480,
+      "actual_flops": 22452244480.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "output",
+      "expected_flops": 27532984320,
+      "actual_flops": 27532984320.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "expand",
+      "expected_flops": 292245995520,
+      "actual_flops": 292245995520.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "contract",
+      "expected_flops": 147657850880,
+      "actual_flops": 147657850880.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1bf16efbaafcfb4cc9e4",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "total",
+      "expected_flops": 540573054976,
+      "actual_flops": 540573054976.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "attention",
+      "expected_flops": 22452244480,
+      "actual_flops": 22452244480.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "output",
+      "expected_flops": 27532984320,
+      "actual_flops": 27532984320.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "contract",
+      "expected_flops": 147993395200,
+      "actual_flops": 147993395200.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "1c0e8b8e9c9ea90ebf59",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "total",
+      "expected_flops": 540237510656,
+      "actual_flops": 540237510656.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "attention",
+      "expected_flops": 22452244480,
+      "actual_flops": 22452244480.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "output",
+      "expected_flops": 27532984320,
+      "actual_flops": 27532984320.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "contract",
+      "expected_flops": 147657850880,
+      "actual_flops": 147657850880.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "336d8289fda08e734b5c",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "total",
+      "expected_flops": 540216170496,
+      "actual_flops": 540216170496.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "attention",
+      "expected_flops": 22430904320,
+      "actual_flops": 22430904320.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "output",
+      "expected_flops": 27532984320,
+      "actual_flops": 27532984320.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "contract",
+      "expected_flops": 147657850880,
+      "actual_flops": 147657850880.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "4bc7eb9db93ef30e4473",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "total",
+      "expected_flops": 540405282816,
+      "actual_flops": 540405282816.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "attention",
+      "expected_flops": 22452244480,
+      "actual_flops": 22452244480.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "output",
+      "expected_flops": 27700756480,
+      "actual_flops": 27700756480.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "contract",
+      "expected_flops": 147657850880,
+      "actual_flops": 147657850880.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "573fa3f850f80102d40e",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "total",
+      "expected_flops": 539757787136,
+      "actual_flops": 539757787136.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "attention",
+      "expected_flops": 22452244480,
+      "actual_flops": 22452244480.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "output",
+      "expected_flops": 27053260800,
+      "actual_flops": 27053260800.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "contract",
+      "expected_flops": 147657850880,
+      "actual_flops": 147657850880.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "8045648b2b9bbceef919",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "total",
+      "expected_flops": 538667268096,
+      "actual_flops": 538667268096.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "norm_attention",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "qkv",
+      "expected_flops": 37890293760,
+      "actual_flops": 37890293760.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "qkv_kv_append",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "rope_k",
+      "expected_flops": 3145728,
+      "actual_flops": 3145728.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "attention_query_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "attention",
+      "expected_flops": 22452244480,
+      "actual_flops": 22452244480.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "output_A_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "output",
+      "expected_flops": 27532984320,
+      "actual_flops": 27532984320.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "attention_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "attention_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "norm_ffn",
+      "expected_flops": 10490880,
+      "actual_flops": 10490880.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "expand",
+      "expected_flops": 304674766848,
+      "actual_flops": 304674766848.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "contract",
+      "expected_flops": 146087608320,
+      "actual_flops": 146087608320.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "ffn_residual_layout",
+      "expected_flops": 0,
+      "actual_flops": 0.0,
+      "ok": true
+    },
+    {
+      "graph": "f0eb7c7358b3e03f43cb",
+      "operator": "ffn_residual",
+      "expected_flops": 2621440,
+      "actual_flops": 2621440.0,
+      "ok": true
+    }
+  ]
+}

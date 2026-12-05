@@ -1,0 +1,76 @@
+{
+  "experiment": "inference",
+  "method": "t10",
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/e2e_qwen32b_1m_prefill_decode32_20261117/code/experiments/e2e_c64/configs/chip.yaml",
+  "workload": {
+    "batch": 32,
+    "input": 4096,
+    "generate": 4096,
+    "chunk": 512,
+    "layers": 64,
+    "phases": [
+      "decode"
+    ],
+    "query_heads": 40,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 27648
+  },
+  "phases": {
+    "decode": {
+      "workload": {
+        "batch": 32,
+        "queries": 1,
+        "context": 6144,
+        "query_heads": 40,
+        "kv_heads": 8,
+        "head_dim": 128,
+        "ffn": 27648,
+        "rope": true
+      },
+      "layer_cycles": 551013,
+      "steps": 4096,
+      "cycles": 144444751872,
+      "hit_deadline": false,
+      "resources": {
+        "macs": 4617948836659200,
+        "vector_ops": 102854501072896,
+        "sram_read_bytes": 1141629486366720,
+        "sram_write_bytes": 573617981095936,
+        "dram_read_bytes": 479034882392064,
+        "dram_write_bytes": 11338713661440,
+        "noc_bytes": 313731791716352,
+        "noc_byte_hops": 826882673082368
+      },
+      "utilization": {
+        "compute": 0.2601753497648876,
+        "dram": 0.20720745245574967,
+        "noc": 0.19965681390457213
+      },
+      "energy_j": {
+        "compute": 4015.663434988257,
+        "sram": 260.7176150543237,
+        "dram": 2589.172587162501,
+        "noc": 4035.187444641956,
+        "static": 3524.1746117532057,
+        "total": 14424.915693600244
+      },
+      "breakdown": {
+        "cycles": 551013,
+        "on_chip": 161338,
+        "exposed_dram": 62961,
+        "exposed_noc": 325000,
+        "exposed_dram_noc": 1714,
+        "busy": {
+          "matrix": 143536,
+          "vector": 49635,
+          "dram": 164108,
+          "noc": 444499
+        }
+      }
+    }
+  },
+  "cycles": 144444751872,
+  "energy_j": 14424.915693600244,
+  "tpot_cycles": 35264832
+}

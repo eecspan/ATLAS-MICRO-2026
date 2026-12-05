@@ -1,0 +1,69 @@
+         34809734 function calls (34804977 primitive calls) in 16.463 seconds
+
+   Ordered by: cumulative time
+   List reduced from 469 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.272    0.272   18.343   18.343 transformer.py:70(compiled_operator)
+        1    0.341    0.341    9.300    9.300 kernels.py:128(compile)
+        1    0.000    0.000    8.759    8.759 transformer.py:81(bind_kernel)
+        2    0.000    0.000    8.759    4.379 kernels.py:47(bind)
+        1    0.001    0.001    8.759    8.759 compiler.py:22(compile_kernel)
+        1    1.049    1.049    8.758    8.758 compiler.py:31(compile_plan)
+        1    0.007    0.007    7.565    7.565 program.py:65(lower)
+        1    0.993    0.993    7.555    7.555 lower.py:61(lower_tasks)
+   344832    0.499    0.000    3.030    0.000 ownership.py:73(block)
+   266752    2.016    0.000    2.121    0.000 lower.py:94(dram)
+        1    0.028    0.028    1.948    1.948 compiler.py:407(pipeline)
+        1    1.333    1.333    1.820    1.820 lower.py:20(prefetch_windows)
+   344832    0.227    0.000    1.599    0.000 ownership.py:62(digits)
+        1    0.000    0.000    1.456    1.456 lower.py:82(<listcomp>)
+   264192    0.277    0.000    1.446    0.000 compiler.py:125(prepare)
+   266304    1.416    0.000    1.416    0.000 lower.py:82(<dictcomp>)
+  1034496    0.851    0.000    1.372    0.000 ownership.py:63(<genexpr>)
+     8240    0.078    0.000    1.298    0.000 compiler.py:425(<listcomp>)
+        1    0.000    0.000    1.166    1.166 tasks.py:394(add)
+        1    0.000    0.000    1.166    1.166 tasks.py:416(<listcomp>)
+
+
+build 18.346350291743875 digest b5c0c80c576e4c0ed6b686e5cb82f7685ae4d0304bb2e8d5d29e95f84fcf1d96
+score 606183.0999999654
+         20052086 function calls in 9.477 seconds
+
+   Ordered by: cumulative time
+   List reduced from 52 to 28 due to restriction <28>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.118    0.118    9.477    9.477 schedule_proxy.py:113(graph)
+        1    5.263    5.263    9.359    9.359 schedule_proxy.py:123(run)
+  1067089    0.383    0.000    1.014    0.000 {built-in method builtins.sum}
+   263168    0.295    0.000    0.719    0.000 schedule_proxy.py:46(memory)
+  2182144    0.389    0.000    0.664    0.000 schedule_proxy.py:179(push)
+  2182144    0.518    0.000    0.518    0.000 {built-in method _heapq.heappop}
+   529920    0.364    0.000    0.364    0.000 schedule_proxy.py:52(<genexpr>)
+  2453410    0.301    0.000    0.303    0.000 {built-in method builtins.max}
+  2182144    0.275    0.000    0.275    0.000 {built-in method _heapq.heappush}
+  1055616    0.256    0.000    0.256    0.000 schedule_proxy.py:152(<genexpr>)
+   266240    0.122    0.000    0.238    0.000 schedule_proxy.py:207(<setcomp>)
+  1055616    0.224    0.000    0.224    0.000 schedule_proxy.py:153(<genexpr>)
+   514048    0.214    0.000    0.214    0.000 schedule_proxy.py:182(key)
+   491047    0.116    0.000    0.209    0.000 schedule_proxy.py:184(advance)
+  1053696    0.181    0.000    0.181    0.000 {method 'get' of 'dict' objects}
+  1398404    0.082    0.000    0.082    0.000 {built-in method builtins.len}
+   528256    0.081    0.000    0.081    0.000 schedule_proxy.py:150(<genexpr>)
+   536448    0.070    0.000    0.070    0.000 schedule_proxy.py:151(<genexpr>)
+  1064448    0.058    0.000    0.058    0.000 {built-in method math.ceil}
+     1040    0.039    0.000    0.052    0.000 schedule_proxy.py:76(transactions)
+   349696    0.040    0.000    0.040    0.000 {method 'add' of 'set' objects}
+   268352    0.033    0.000    0.033    0.000 {built-in method builtins.min}
+   224807    0.023    0.000    0.023    0.000 {method 'remove' of 'set' objects}
+   267036    0.018    0.000    0.018    0.000 {method 'append' of 'list' objects}
+    95808    0.008    0.000    0.008    0.000 {method 'update' of 'set' objects}
+     3120    0.001    0.000    0.003    0.000 schedule_proxy.py:68(<genexpr>)
+     2640    0.002    0.000    0.002    0.000 schedule_proxy.py:78(<genexpr>)
+       16    0.001    0.000    0.001    0.000 {method 'clear' of 'dict' objects}
+
+
+cold 606183.0999999654 4.34498518705368
+cold 606183.0999999654 4.0716557148844
+cold 606183.0999999654 3.8369922041893005

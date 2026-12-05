@@ -1,0 +1,21 @@
+[
+  {
+    "chip": "mesh64",
+    "point": "p",
+    "method": "ours",
+    "cycles": 1129316,
+    "reference": 1099042,
+    "ratio": 1.0275458080764885,
+    "seconds": 1070,
+    "previous_seconds": 2704,
+    "clock": {
+      "attention": 247,
+      "scan": 0,
+      "nominate": 236,
+      "simulate": 483
+    },
+    "proposed": 96,
+    "simulated": 8,
+    "hit_deadline": false
+  }
+]

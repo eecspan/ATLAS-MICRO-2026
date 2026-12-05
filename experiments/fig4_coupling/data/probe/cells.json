@@ -1,0 +1,132 @@
+{
+ "n": 6144,
+ "k": 4096,
+ "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/chip/near_mem/main/chip.yaml",
+ "budget": 16,
+ "cells": [
+  {
+   "method": "ours",
+   "m": 16,
+   "n": 6144,
+   "k": 4096,
+   "cycles": 7117,
+   "roofline": 6184.0,
+   "seconds": 50.42260258458555,
+   "breakdown": {
+    "cycles": 7117,
+    "on_chip": 3295,
+    "exposed_dram": 3715,
+    "exposed_noc": 107,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 3280,
+     "vector": 403,
+     "dram": 6792,
+     "noc": 2140
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     384,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 16,
+   "n": 6144,
+   "k": 4096,
+   "cycles": 10114,
+   "roofline": 6184.0,
+   "seconds": 9.108418488875031,
+   "breakdown": {
+    "cycles": 10114,
+    "on_chip": 3300,
+    "exposed_dram": 4950,
+    "exposed_noc": 1588,
+    "exposed_dram_noc": 276,
+    "busy": {
+     "matrix": 3288,
+     "vector": 24,
+     "dram": 8260,
+     "noc": 1864
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     16,
+     32,
+     4096
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+v256_voxel qwen14b 64 1 1024 ours request
+v256_voxel qwen14b 64 1 1024 tp request

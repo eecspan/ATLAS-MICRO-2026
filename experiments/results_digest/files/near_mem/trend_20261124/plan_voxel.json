@@ -1,0 +1,18 @@
+[
+ {
+  "chip": "v256_voxel",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "tp"
+ },
+ {
+  "chip": "v256_voxel",
+  "model": "qwen14b",
+  "batch": 64,
+  "queries": 1,
+  "context": 1024,
+  "method": "ours"
+ }
+]

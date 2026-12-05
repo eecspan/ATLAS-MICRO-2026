@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/chunked_prefill_20261105",
+  "before": {
+    "files": 75790,
+    "bytes": 6559260528,
+    "allocated_bytes": 6579319808,
+    "deleted_files": 65490,
+    "deleted_bytes": 6126493412,
+    "deleted_allocated_bytes": 6143652864,
+    "remaining_candidates": 0,
+    "protected_files": 10300,
+    "core_0": 4366,
+    "result_json": 1176,
+    "graph_json": 1176,
+    "placement_yaml": 1176,
+    "summary_json": 20,
+    "errors": [],
+    "protected_metadata_sha256": "bb17bb179af4ade9e33b078d6ac480fd2ff4bde7146ccc210b9ae96dbb7c0b7d"
+  },
+  "after": {
+    "files": 10300,
+    "bytes": 432767116,
+    "allocated_bytes": 435666944,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 10300,
+    "core_0": 4366,
+    "result_json": 1176,
+    "graph_json": 1176,
+    "placement_yaml": 1176,
+    "summary_json": 20,
+    "errors": [],
+    "protected_metadata_sha256": "bb17bb179af4ade9e33b078d6ac480fd2ff4bde7146ccc210b9ae96dbb7c0b7d"
+  },
+  "verified": true
+}

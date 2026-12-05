@@ -1,0 +1,4 @@
+h3_l32 llama8b 64 1 512 tp token
+h3_l32 llama8b 64 1 512 ours token
+v256_voxel qwen14b 64 1 1024 tp token
+v256_voxel qwen14b 64 1 1024 ours token

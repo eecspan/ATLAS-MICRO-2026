@@ -1,0 +1,243 @@
+{
+ "chip": "h3_l32",
+ "model": "llama8b",
+ "batch": 4,
+ "queries": 512,
+ "context": 512,
+ "plans": 348,
+ "rotated": 30,
+ "best": {
+  "c1": 77273,
+  "rot": 143926
+ },
+ "rows": [
+  {
+   "plan": {
+    "query_parts": 8,
+    "context_parts": 1,
+    "query_tile": 64,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 1
+   },
+   "proxy": 77206.1,
+   "rank": 0,
+   "cycles": 77273
+  },
+  {
+   "plan": {
+    "query_parts": 4,
+    "context_parts": 1,
+    "query_tile": 64,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "kv",
+    "context_rotation": 1
+   },
+   "proxy": 82923.2,
+   "rank": 1,
+   "cycles": 84299
+  },
+  {
+   "plan": {
+    "query_parts": 4,
+    "context_parts": 1,
+    "query_tile": 64,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 1
+   },
+   "proxy": 84480.4,
+   "rank": 2,
+   "cycles": 90067
+  },
+  {
+   "plan": {
+    "query_parts": 2,
+    "context_parts": 1,
+    "query_tile": 64,
+    "kv_tile": 128,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 1
+   },
+   "proxy": 87124.29999999999,
+   "rank": 3,
+   "cycles": 92873
+  },
+  {
+   "plan": {
+    "query_parts": 2,
+    "context_parts": 1,
+    "query_tile": 64,
+    "kv_tile": 128,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "kv",
+    "context_rotation": 1
+   },
+   "proxy": 92274.9,
+   "rank": 4,
+   "cycles": 95052
+  },
+  {
+   "plan": {
+    "query_parts": 8,
+    "context_parts": 1,
+    "query_tile": 32,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 1
+   },
+   "proxy": 100159.29999999999,
+   "rank": 5,
+   "cycles": 103856
+  },
+  {
+   "plan": {
+    "query_parts": 2,
+    "context_parts": 2,
+    "query_tile": 64,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 2
+   },
+   "proxy": 128531.29999999999,
+   "rank": 14,
+   "cycles": 143926
+  },
+  {
+   "plan": {
+    "query_parts": 4,
+    "context_parts": 2,
+    "query_tile": 64,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 2
+   },
+   "proxy": 129500.4,
+   "rank": 15,
+   "cycles": 145825
+  },
+  {
+   "plan": {
+    "query_parts": 2,
+    "context_parts": 2,
+    "query_tile": 64,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "kv",
+    "context_rotation": 2
+   },
+   "proxy": 135208.69999999998,
+   "rank": 21,
+   "cycles": 144212
+  },
+  {
+   "plan": {
+    "query_parts": 2,
+    "context_parts": 2,
+    "query_tile": 32,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "kv",
+    "context_rotation": 2
+   },
+   "proxy": 154986.39999999988,
+   "rank": 33,
+   "cycles": 170125
+  },
+  {
+   "plan": {
+    "query_parts": 4,
+    "context_parts": 2,
+    "query_tile": 32,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "q",
+    "context_rotation": 2
+   },
+   "proxy": 166629.49999999997,
+   "rank": 37,
+   "cycles": 202490
+  },
+  {
+   "plan": {
+    "query_parts": 2,
+    "context_parts": 2,
+    "query_tile": 16,
+    "kv_tile": 0,
+    "query_shift": 0,
+    "kv_shift": 1,
+    "output": "sharded",
+    "dataflow": "ring",
+    "batch": false,
+    "requests": 1,
+    "loop": "kv",
+    "context_rotation": 2
+   },
+   "proxy": 190234.79999999978,
+   "rank": 46,
+   "cycles": 229462
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+  "experiment": "attention",
+  "problem": {
+    "batch": 2,
+    "queries": 32,
+    "context": 32,
+    "query_heads": 4,
+    "kv_heads": 2,
+    "head_dim": 16,
+    "causal": true
+  },
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/commit_check_20261114/pytest/test_attention_comparison_nest0/hardware/chip.yaml",
+  "method": "ours",
+  "best": {
+    "plan": {
+      "query_parts": 2,
+      "context_parts": 1,
+      "query_tile": 16,
+      "kv_tile": 0,
+      "query_shift": 0,
+      "kv_shift": 1,
+      "output": "sharded",
+      "dataflow": "ring"
+    },
+    "result": {
+      "e2e_cycles": 427,
+      "matrix_cycles": 64,
+      "vector_cycles": 50,
+      "buffer_cycles": 115,
+      "dram_cycles": 212,
+      "noc_cycles": 115,
+      "flop_count": 471040.0,
+      "memory_access_bytes": 40960.0,
+      "operators": {
+        "attention_query_layout": {
+          "e2e_cycles": 96,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 1,
+          "dram_cycles": 68,
+          "noc_cycles": 27,
+          "flop_count": 0.0,
+          "memory_access_bytes": 12288.0,
+          "span": 96,
+          "critical": {
+            "e2e_cycles": 96,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 68,
+            "noc_cycles": 27,
+            "matrix_bubble_dram_cycles": 66,
+            "matrix_bubble_noc_cycles": 27,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "attention": {
+          "e2e_cycles": 331,
+          "matrix_cycles": 64,
+          "vector_cycles": 50,
+          "buffer_cycles": 114,
+          "dram_cycles": 144,
+          "noc_cycles": 88,
+          "flop_count": 471040.0,
+          "memory_access_bytes": 28672.0,
+          "span": 331,
+          "critical": {
+            "e2e_cycles": 331,
+            "matrix_cycles": 64,
+            "vector_cycles": 50,
+            "dram_cycles": 144,
+            "noc_cycles": 28,
+            "matrix_bubble_dram_cycles": 134,
+            "matrix_bubble_noc_cycles": 20,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        }
+      },
+      "critical": {
+        "e2e_cycles": 427,
+        "matrix_cycles": 64,
+        "vector_cycles": 50,
+        "dram_cycles": 212,
+        "noc_cycles": 55,
+        "matrix_bubble_dram_cycles": 200,
+        "matrix_bubble_noc_cycles": 47,
+        "matrix_bubble_dram_noc_cycles": 0
+      }
+    },
+    "resources": {
+      "macs": 196608,
+      "vector_ops": 77824,
+      "sram_read_bytes": 348160,
+      "sram_write_bytes": 118784,
+      "dram_read_bytes": 20480,
+      "dram_write_bytes": 12288,
+      "noc_bytes": 12288,
+      "noc_byte_hops": 12288
+    }
+  },
+  "cycles": 427,
+  "plans": 18,
+  "measured": 18,
+  "proxy_budget": 32,
+  "seconds": 3.7159285191446543,
+  "resources": {
+    "macs": 196608,
+    "vector_ops": 77824,
+    "sram_read_bytes": 348160,
+    "sram_write_bytes": 118784,
+    "dram_read_bytes": 20480,
+    "dram_write_bytes": 12288,
+    "noc_bytes": 12288,
+    "noc_byte_hops": 12288
+  },
+  "utilization": {
+    "compute": 0.11241217798594848,
+    "dram": 0.2997658079625293,
+    "noc": 0.05620608899297424
+  },
+  "energy_j": {
+    "compute": 2.0254719999999998e-07,
+    "sram": 7.0975488e-08,
+    "dram": 1.7301504e-07,
+    "noc": 5.996544e-08,
+    "static": 1.281e-06,
+    "total": 1.787503168e-06
+  },
+  "breakdown": {
+    "cycles": 427,
+    "on_chip": 180,
+    "exposed_dram": 200,
+    "exposed_noc": 47,
+    "exposed_dram_noc": 0,
+    "busy": {
+      "matrix": 64,
+      "vector": 50,
+      "dram": 212,
+      "noc": 55
+    }
+  }
+}

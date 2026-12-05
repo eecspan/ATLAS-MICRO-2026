@@ -1,0 +1,3594 @@
+{
+ "n": 14336,
+ "k": 4096,
+ "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/configs/architecture/chip/near_mem/main/chip.yaml",
+ "budget": 32,
+ "cells": [
+  {
+   "method": "flash",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 52552,
+   "roofline": 14408.0,
+   "seconds": 92.72954076901078,
+   "breakdown": {
+    "cycles": 52552,
+    "on_chip": 7719,
+    "exposed_dram": 43402,
+    "exposed_noc": 1426,
+    "exposed_dram_noc": 5,
+    "busy": {
+     "matrix": 7680,
+     "vector": 3870,
+     "dram": 45210,
+     "noc": 2981
+    }
+   },
+   "plan": {
+    "dataflow": "ws",
+    "m_tile": 16,
+    "k_tile": 32,
+    "b_resident": false,
+    "cores": 16,
+    "kind": "flash",
+    "n_tile": null,
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "local",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 19470,
+   "roofline": 14408.0,
+   "seconds": 58.30331725999713,
+   "breakdown": {
+    "cycles": 19470,
+    "on_chip": 7819,
+    "exposed_dram": 9834,
+    "exposed_noc": 1571,
+    "exposed_dram_noc": 246,
+    "busy": {
+     "matrix": 7648,
+     "vector": 280,
+     "dram": 17380,
+     "noc": 1883
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     16,
+     224,
+     1024
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 112.2511352673173,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_kmn",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 47.809579929336905,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "kmn",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_knm",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 49.153519846498966,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "knm",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mkn",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 48.85794059000909,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mnk",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 47.936554700136185,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nkm",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 49.48246093094349,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "nkm",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nmk",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 16217,
+   "roofline": 14408.0,
+   "seconds": 47.71185825765133,
+   "breakdown": {
+    "cycles": 16217,
+    "on_chip": 7680,
+    "exposed_dram": 8307,
+    "exposed_noc": 186,
+    "exposed_dram_noc": 44,
+    "busy": {
+     "matrix": 7648,
+     "vector": 930,
+     "dram": 15762,
+     "noc": 3608
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     16,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 16,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 20578,
+   "roofline": 14408.0,
+   "seconds": 50.50784176774323,
+   "breakdown": {
+    "cycles": 20578,
+    "on_chip": 7684,
+    "exposed_dram": 11030,
+    "exposed_noc": 1588,
+    "exposed_dram_noc": 276,
+    "busy": {
+     "matrix": 7672,
+     "vector": 56,
+     "dram": 18720,
+     "noc": 1864
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     16,
+     32,
+     4096
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "flash",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 60319,
+   "roofline": 15291.733333333334,
+   "seconds": 91.43211993202567,
+   "breakdown": {
+    "cycles": 60319,
+    "on_chip": 15432,
+    "exposed_dram": 41670,
+    "exposed_noc": 3216,
+    "exposed_dram_noc": 1,
+    "busy": {
+     "matrix": 15360,
+     "vector": 7740,
+     "dram": 45274,
+     "noc": 5522
+    }
+   },
+   "plan": {
+    "dataflow": "ws",
+    "m_tile": 32,
+    "k_tile": 32,
+    "b_resident": false,
+    "cores": 16,
+    "kind": "flash",
+    "n_tile": null,
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "local",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 22271,
+   "roofline": 15291.733333333334,
+   "seconds": 53.11353619210422,
+   "breakdown": {
+    "cycles": 22271,
+    "on_chip": 15438,
+    "exposed_dram": 4421,
+    "exposed_noc": 2078,
+    "exposed_dram_noc": 334,
+    "busy": {
+     "matrix": 15316,
+     "vector": 210,
+     "dram": 19584,
+     "noc": 2412
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     8,
+     2
+    ],
+    "tile": [
+     32,
+     64,
+     2048
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 135.13587768934667,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_kmn",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 46.28700814768672,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "kmn",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_knm",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 44.967292761430144,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "knm",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mkn",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 45.89262314513326,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mnk",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 43.73934757709503,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nkm",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 41.06769295781851,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "nkm",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nmk",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 17128,
+   "roofline": 15291.733333333334,
+   "seconds": 41.77639317139983,
+   "breakdown": {
+    "cycles": 17128,
+    "on_chip": 15358,
+    "exposed_dram": 1350,
+    "exposed_noc": 420,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 15296,
+     "vector": 1860,
+     "dram": 15806,
+     "noc": 7480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     1,
+     16
+    ],
+    "tile": [
+     32,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     16
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     2,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 32,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 23897,
+   "roofline": 15291.733333333334,
+   "seconds": 50.31188817881048,
+   "breakdown": {
+    "cycles": 23897,
+    "on_chip": 15311,
+    "exposed_dram": 4742,
+    "exposed_noc": 3338,
+    "exposed_dram_noc": 506,
+    "busy": {
+     "matrix": 15296,
+     "vector": 64,
+     "dram": 20088,
+     "noc": 3847
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     32,
+     28,
+     4096
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "flash",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 119512,
+   "roofline": 30583.466666666667,
+   "seconds": 166.39947802200913,
+   "breakdown": {
+    "cycles": 119512,
+    "on_chip": 30792,
+    "exposed_dram": 83124,
+    "exposed_noc": 5595,
+    "exposed_dram_noc": 1,
+    "busy": {
+     "matrix": 30720,
+     "vector": 15480,
+     "dram": 90688,
+     "noc": 9678
+    }
+   },
+   "plan": {
+    "dataflow": "ws",
+    "m_tile": 32,
+    "k_tile": 32,
+    "b_resident": false,
+    "cores": 16,
+    "kind": "flash",
+    "n_tile": null,
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "local",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 37218,
+   "roofline": 30583.466666666667,
+   "seconds": 63.5622824896127,
+   "breakdown": {
+    "cycles": 37218,
+    "on_chip": 30733,
+    "exposed_dram": 1970,
+    "exposed_noc": 3791,
+    "exposed_dram_noc": 724,
+    "busy": {
+     "matrix": 30592,
+     "vector": 2040,
+     "dram": 25090,
+     "noc": 4520
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     8,
+     2
+    ],
+    "tile": [
+     64,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 136.30790733918548,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_kmn",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 45.382439479231834,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "kmn",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_knm",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 45.32688014395535,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "knm",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mkn",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 45.748733285814524,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mnk",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 46.37887817621231,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nkm",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 44.591135147958994,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "nkm",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nmk",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 31745,
+   "roofline": 30583.466666666667,
+   "seconds": 47.071699095889926,
+   "breakdown": {
+    "cycles": 31745,
+    "on_chip": 30720,
+    "exposed_dram": 749,
+    "exposed_noc": 276,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 30592,
+     "vector": 3360,
+     "dram": 19084,
+     "noc": 15249
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     4,
+     4
+    ],
+    "tile": [
+     64,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     4
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [
+     1,
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 64,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 40146,
+   "roofline": 30583.466666666667,
+   "seconds": 57.22832718677819,
+   "breakdown": {
+    "cycles": 40146,
+    "on_chip": 30613,
+    "exposed_dram": 1852,
+    "exposed_noc": 6779,
+    "exposed_dram_noc": 902,
+    "busy": {
+     "matrix": 30592,
+     "vector": 1920,
+     "dram": 28622,
+     "noc": 7690
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     64,
+     448,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "flash",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 237832,
+   "roofline": 61166.933333333334,
+   "seconds": 308.49511777609587,
+   "breakdown": {
+    "cycles": 237832,
+    "on_chip": 61512,
+    "exposed_dram": 165746,
+    "exposed_noc": 10573,
+    "exposed_dram_noc": 1,
+    "busy": {
+     "matrix": 61440,
+     "vector": 30960,
+     "dram": 181230,
+     "noc": 23532
+    }
+   },
+   "plan": {
+    "dataflow": "ws",
+    "m_tile": 32,
+    "k_tile": 32,
+    "b_resident": false,
+    "cores": 16,
+    "kind": "flash",
+    "n_tile": null,
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "local",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 73578,
+   "roofline": 61166.933333333334,
+   "seconds": 82.42325470410287,
+   "breakdown": {
+    "cycles": 73578,
+    "on_chip": 61460,
+    "exposed_dram": 3082,
+    "exposed_noc": 7756,
+    "exposed_dram_noc": 1280,
+    "busy": {
+     "matrix": 61184,
+     "vector": 4080,
+     "dram": 39262,
+     "noc": 9050
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     8,
+     2
+    ],
+    "tile": [
+     128,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 62468,
+   "roofline": 61166.933333333334,
+   "seconds": 145.0927751418203,
+   "breakdown": {
+    "cycles": 62468,
+    "on_chip": 61186,
+    "exposed_dram": 1282,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61184,
+     "vector": 3840,
+     "dram": 52068,
+     "noc": 9604
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_kmn",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 61690,
+   "roofline": 61166.933333333334,
+   "seconds": 59.94241797737777,
+   "breakdown": {
+    "cycles": 61690,
+    "on_chip": 61266,
+    "exposed_dram": 424,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61264,
+     "vector": 3920,
+     "dram": 44164,
+     "noc": 9952
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     128,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "kmn",
+    "group": [
+     1,
+     7,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_knm",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 61690,
+   "roofline": 61166.933333333334,
+   "seconds": 62.122416550293565,
+   "breakdown": {
+    "cycles": 61690,
+    "on_chip": 61266,
+    "exposed_dram": 424,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61264,
+     "vector": 3920,
+     "dram": 44164,
+     "noc": 9952
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     128,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "knm",
+    "group": [
+     1,
+     7,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mkn",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 61690,
+   "roofline": 61166.933333333334,
+   "seconds": 62.07385159097612,
+   "breakdown": {
+    "cycles": 61690,
+    "on_chip": 61266,
+    "exposed_dram": 424,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61264,
+     "vector": 3920,
+     "dram": 44164,
+     "noc": 9952
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     128,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     7,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mnk",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 62468,
+   "roofline": 61166.933333333334,
+   "seconds": 65.00276779197156,
+   "breakdown": {
+    "cycles": 62468,
+    "on_chip": 61186,
+    "exposed_dram": 1282,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61184,
+     "vector": 3840,
+     "dram": 52068,
+     "noc": 9604
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nkm",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 61690,
+   "roofline": 61166.933333333334,
+   "seconds": 56.02729510515928,
+   "breakdown": {
+    "cycles": 61690,
+    "on_chip": 61266,
+    "exposed_dram": 424,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61264,
+     "vector": 3920,
+     "dram": 44164,
+     "noc": 9952
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     128,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nkm",
+    "group": [
+     1,
+     7,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nmk",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 62468,
+   "roofline": 61166.933333333334,
+   "seconds": 61.41287621669471,
+   "breakdown": {
+    "cycles": 62468,
+    "on_chip": 61186,
+    "exposed_dram": 1282,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 61184,
+     "vector": 3840,
+     "dram": 52068,
+     "noc": 9604
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 128,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 78407,
+   "roofline": 61166.933333333334,
+   "seconds": 85.54783270508051,
+   "breakdown": {
+    "cycles": 78407,
+    "on_chip": 61220,
+    "exposed_dram": 1816,
+    "exposed_noc": 12839,
+    "exposed_dram_noc": 2532,
+    "busy": {
+     "matrix": 61184,
+     "vector": 1920,
+     "dram": 49258,
+     "noc": 15392
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     112,
+     512
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "flash",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 472816,
+   "roofline": 122333.86666666667,
+   "seconds": 601.6814614664763,
+   "breakdown": {
+    "cycles": 472816,
+    "on_chip": 122952,
+    "exposed_dram": 329218,
+    "exposed_noc": 20621,
+    "exposed_dram_noc": 25,
+    "busy": {
+     "matrix": 122880,
+     "vector": 61920,
+     "dram": 360566,
+     "noc": 39157
+    }
+   },
+   "plan": {
+    "dataflow": "ws",
+    "m_tile": 32,
+    "k_tile": 32,
+    "b_resident": false,
+    "cores": 16,
+    "kind": "flash",
+    "n_tile": null,
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "local",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 146076,
+   "roofline": 122333.86666666667,
+   "seconds": 126.37007646076381,
+   "breakdown": {
+    "cycles": 146076,
+    "on_chip": 122914,
+    "exposed_dram": 5146,
+    "exposed_noc": 14660,
+    "exposed_dram_noc": 3356,
+    "busy": {
+     "matrix": 122368,
+     "vector": 8160,
+     "dram": 79202,
+     "noc": 18045
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     8,
+     2
+    ],
+    "tile": [
+     128,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 203.689392125234,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_kmn",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 108.93131318315864,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "kmn",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_knm",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 104.32140846177936,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "knm",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mkn",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 114.81139061786234,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mnk",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 102.53001458011568,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nkm",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 97.7344068121165,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nkm",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nmk",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 123006,
+   "roofline": 122333.86666666667,
+   "seconds": 99.82972390018404,
+   "breakdown": {
+    "cycles": 123006,
+    "on_chip": 122370,
+    "exposed_dram": 636,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 84750,
+     "noc": 13320
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 256,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 155440,
+   "roofline": 122333.86666666667,
+   "seconds": 138.55457634665072,
+   "breakdown": {
+    "cycles": 155440,
+    "on_chip": 122434,
+    "exposed_dram": 2342,
+    "exposed_noc": 24798,
+    "exposed_dram_noc": 5866,
+    "busy": {
+     "matrix": 122368,
+     "vector": 7680,
+     "dram": 90754,
+     "noc": 30709
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "flash",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 946176,
+   "roofline": 244667.73333333334,
+   "seconds": 1459.3787046354264,
+   "breakdown": {
+    "cycles": 946176,
+    "on_chip": 245832,
+    "exposed_dram": 658854,
+    "exposed_noc": 41443,
+    "exposed_dram_noc": 47,
+    "busy": {
+     "matrix": 245760,
+     "vector": 123840,
+     "dram": 721904,
+     "noc": 106803
+    }
+   },
+   "plan": {
+    "dataflow": "ws",
+    "m_tile": 32,
+    "k_tile": 32,
+    "b_resident": false,
+    "cores": 16,
+    "kind": "flash",
+    "n_tile": null,
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "local",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 288801,
+   "roofline": 244667.73333333334,
+   "seconds": 236.7683853339404,
+   "breakdown": {
+    "cycles": 288801,
+    "on_chip": 245806,
+    "exposed_dram": 7106,
+    "exposed_noc": 28607,
+    "exposed_dram_noc": 7282,
+    "busy": {
+     "matrix": 244736,
+     "vector": 31680,
+     "dram": 151974,
+     "noc": 35953
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     8,
+     2
+    ],
+    "tile": [
+     128,
+     448,
+     128
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245585,
+   "roofline": 244667.73333333334,
+   "seconds": 339.2517705075443,
+   "breakdown": {
+    "cycles": 245585,
+    "on_chip": 244740,
+    "exposed_dram": 845,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 15360,
+     "dram": 170766,
+     "noc": 30000
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_kmn",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245585,
+   "roofline": 244667.73333333334,
+   "seconds": 212.79218332841992,
+   "breakdown": {
+    "cycles": 245585,
+    "on_chip": 244740,
+    "exposed_dram": 845,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 15360,
+     "dram": 170766,
+     "noc": 30000
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "kmn",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_knm",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245692,
+   "roofline": 244667.73333333334,
+   "seconds": 191.8302114419639,
+   "breakdown": {
+    "cycles": 245692,
+    "on_chip": 244740,
+    "exposed_dram": 952,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 7680,
+     "dram": 147730,
+     "noc": 34656
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     112,
+     512
+    ],
+    "a": [
+     4,
+     4
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "knm",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0,
+     1
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mkn",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245585,
+   "roofline": 244667.73333333334,
+   "seconds": 211.3582664746791,
+   "breakdown": {
+    "cycles": 245585,
+    "on_chip": 244740,
+    "exposed_dram": 845,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 15360,
+     "dram": 170766,
+     "noc": 30000
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mkn",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_mnk",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245585,
+   "roofline": 244667.73333333334,
+   "seconds": 211.02839041687548,
+   "breakdown": {
+    "cycles": 245585,
+    "on_chip": 244740,
+    "exposed_dram": 845,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 15360,
+     "dram": 170766,
+     "noc": 30000
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     112,
+     256
+    ],
+    "a": [
+     1,
+     16
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     8,
+     1
+    ],
+    "layer_order": [
+     0
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nkm",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245698,
+   "roofline": 244667.73333333334,
+   "seconds": 181.88638943620026,
+   "breakdown": {
+    "cycles": 245698,
+    "on_chip": 244738,
+    "exposed_dram": 960,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 7680,
+     "dram": 136706,
+     "noc": 62480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     56,
+     512
+    ],
+    "a": [
+     2,
+     8
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nkm",
+    "group": [
+     1,
+     16,
+     1
+    ],
+    "layer_order": [
+     0,
+     1
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "ours_nmk",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 245698,
+   "roofline": 244667.73333333334,
+   "seconds": 190.92074440792203,
+   "breakdown": {
+    "cycles": 245698,
+    "on_chip": 244738,
+    "exposed_dram": 960,
+    "exposed_noc": 0,
+    "exposed_dram_noc": 0,
+    "busy": {
+     "matrix": 244736,
+     "vector": 7680,
+     "dram": 136706,
+     "noc": 62480
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     256,
+     56,
+     512
+    ],
+    "a": [
+     2,
+     8
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "nmk",
+    "group": [
+     1,
+     16,
+     1
+    ],
+    "layer_order": [
+     0,
+     1
+    ],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  },
+  {
+   "method": "tp",
+   "m": 512,
+   "n": 14336,
+   "k": 4096,
+   "cycles": 308546,
+   "roofline": 244667.73333333334,
+   "seconds": 243.13696864433587,
+   "breakdown": {
+    "cycles": 308546,
+    "on_chip": 244862,
+    "exposed_dram": 2804,
+    "exposed_noc": 48228,
+    "exposed_dram_noc": 12652,
+    "busy": {
+     "matrix": 244736,
+     "vector": 15360,
+     "dram": 175888,
+     "noc": 60968
+    }
+   },
+   "plan": {
+    "ps": [
+     1,
+     16,
+     1
+    ],
+    "tile": [
+     128,
+     224,
+     256
+    ],
+    "a": [
+     1,
+     1
+    ],
+    "b": [
+     1,
+     1
+    ],
+    "c": [
+     1,
+     1
+    ],
+    "loop": "mnk",
+    "group": [
+     1,
+     1,
+     1
+    ],
+    "layer_order": [],
+    "panel": null,
+    "receive": "sram_consume",
+    "layout": "local",
+    "transpose": false,
+    "output": "sharded",
+    "c_accumulate": "auto",
+    "logical_shape": null,
+    "execution_shape": null
+   }
+  }
+ ]
+}

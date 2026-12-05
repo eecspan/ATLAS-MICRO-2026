@@ -1,0 +1,1110 @@
+{
+  "experiment": "transformer",
+  "workload": {
+    "batch": 64,
+    "queries": 1,
+    "context": 512,
+    "query_heads": 24,
+    "kv_heads": 8,
+    "head_dim": 128,
+    "ffn": 8192,
+    "rope": true
+  },
+  "chip": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/hw_search/configs/h3_l32/chip.yaml",
+  "method": "ours",
+  "best": {
+    "label": "ours_joint",
+    "key": "66b8c80344657b4cf203",
+    "configuration": {
+      "kernels": {
+        "qkv": {
+          "plan": {
+            "ps": [
+              1,
+              8,
+              8
+            ],
+            "tile": [
+              8,
+              640,
+              384
+            ],
+            "a": [
+              8,
+              1
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "c": [
+              8,
+              1
+            ],
+            "loop": "mnk",
+            "group": [
+              1,
+              1,
+              1
+            ],
+            "layer_order": [
+              0
+            ],
+            "panel": null,
+            "receive": "sram_consume",
+            "layout": "local",
+            "transpose": true,
+            "output": "sharded",
+            "c_accumulate": "auto",
+            "logical_shape": null,
+            "execution_shape": null
+          },
+          "native": false,
+          "direction": 1,
+          "gated": false
+        },
+        "output": {
+          "plan": {
+            "ps": [
+              1,
+              8,
+              8
+            ],
+            "tile": [
+              8,
+              384,
+              384
+            ],
+            "a": [
+              8,
+              1
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "c": [
+              8,
+              1
+            ],
+            "loop": "mnk",
+            "group": [
+              1,
+              1,
+              1
+            ],
+            "layer_order": [
+              0
+            ],
+            "panel": null,
+            "receive": "sram_consume",
+            "layout": "local",
+            "transpose": false,
+            "output": "sharded",
+            "c_accumulate": "auto",
+            "logical_shape": null,
+            "execution_shape": null
+          },
+          "native": false,
+          "direction": 0,
+          "gated": false
+        },
+        "expand": {
+          "plan": {
+            "ps": [
+              1,
+              64,
+              1
+            ],
+            "tile": [
+              64,
+              64,
+              384
+            ],
+            "a": [
+              1,
+              8
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "c": [
+              1,
+              1
+            ],
+            "loop": "mnk",
+            "group": [
+              1,
+              4,
+              1
+            ],
+            "layer_order": [
+              0
+            ],
+            "panel": null,
+            "receive": "sram_consume",
+            "layout": "local",
+            "transpose": true,
+            "output": "sharded",
+            "c_accumulate": "auto",
+            "logical_shape": null,
+            "execution_shape": null
+          },
+          "native": false,
+          "direction": 1,
+          "gated": true
+        },
+        "contract": {
+          "plan": {
+            "ps": [
+              1,
+              8,
+              8
+            ],
+            "tile": [
+              8,
+              384,
+              512
+            ],
+            "a": [
+              8,
+              1
+            ],
+            "b": [
+              1,
+              1
+            ],
+            "c": [
+              8,
+              1
+            ],
+            "loop": "mnk",
+            "group": [
+              1,
+              1,
+              1
+            ],
+            "layer_order": [
+              0
+            ],
+            "panel": null,
+            "receive": "sram_consume",
+            "layout": "local",
+            "transpose": false,
+            "output": "sharded",
+            "c_accumulate": "auto",
+            "logical_shape": null,
+            "execution_shape": null
+          },
+          "native": false,
+          "direction": 0,
+          "gated": false
+        }
+      },
+      "attention": {
+        "query_parts": 1,
+        "context_parts": 8,
+        "query_tile": 1,
+        "kv_tile": 0,
+        "query_shift": 0,
+        "kv_shift": 1,
+        "output": "first",
+        "dataflow": "ring"
+      }
+    },
+    "result": {
+      "e2e_cycles": 82056,
+      "matrix_cycles": 27136,
+      "vector_cycles": 3519,
+      "buffer_cycles": 3139,
+      "dram_cycles": 44300,
+      "noc_cycles": 50129,
+      "flop_count": 13336150784.0,
+      "memory_access_bytes": 402690048.0,
+      "operators": {
+        "norm_attention": {
+          "e2e_cycles": 583,
+          "matrix_cycles": 0,
+          "vector_cycles": 56,
+          "buffer_cycles": 12,
+          "dram_cycles": 232,
+          "noc_cycles": 184,
+          "flop_count": 787072.0,
+          "memory_access_bytes": 1228800.0,
+          "span": 583,
+          "critical": {
+            "e2e_cycles": 583,
+            "matrix_cycles": 0,
+            "vector_cycles": 52,
+            "dram_cycles": 232,
+            "noc_cycles": 184,
+            "matrix_bubble_dram_cycles": 229,
+            "matrix_bubble_noc_cycles": 184,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "qkv": {
+          "e2e_cycles": 8256,
+          "matrix_cycles": 4096,
+          "vector_cycles": 452,
+          "buffer_cycles": 533,
+          "dram_cycles": 2356,
+          "noc_cycles": 5614,
+          "flop_count": 2019360768.0,
+          "memory_access_bytes": 32505856.0,
+          "span": 8233,
+          "critical": {
+            "e2e_cycles": 8256,
+            "matrix_cycles": 4096,
+            "vector_cycles": 324,
+            "dram_cycles": 2356,
+            "noc_cycles": 5614,
+            "matrix_bubble_dram_cycles": 2354,
+            "matrix_bubble_noc_cycles": 1782,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "qkv_kv_append": {
+          "e2e_cycles": 6883,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 154,
+          "dram_cycles": 4960,
+          "noc_cycles": 2875,
+          "flop_count": 0.0,
+          "memory_access_bytes": 524288.0,
+          "span": 6608,
+          "critical": {
+            "e2e_cycles": 6883,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 4552,
+            "noc_cycles": 2458,
+            "matrix_bubble_dram_cycles": 4160,
+            "matrix_bubble_noc_cycles": 2210,
+            "matrix_bubble_dram_noc_cycles": 248
+          }
+        },
+        "rope_k": {
+          "e2e_cycles": 2018,
+          "matrix_cycles": 0,
+          "vector_cycles": 256,
+          "buffer_cycles": 64,
+          "dram_cycles": 1762,
+          "noc_cycles": 0,
+          "flop_count": 393216.0,
+          "memory_access_bytes": 262144.0,
+          "span": 2018,
+          "critical": {
+            "e2e_cycles": 2018,
+            "matrix_cycles": 0,
+            "vector_cycles": 256,
+            "dram_cycles": 1762,
+            "noc_cycles": 0,
+            "matrix_bubble_dram_cycles": 1634,
+            "matrix_bubble_noc_cycles": 0,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "attention_query_layout": {
+          "e2e_cycles": 11197,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 170,
+          "dram_cycles": 1872,
+          "noc_cycles": 10328,
+          "flop_count": 0.0,
+          "memory_access_bytes": 7802880.0,
+          "span": 2550,
+          "critical": {
+            "e2e_cycles": 11197,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 1630,
+            "noc_cycles": 10328,
+            "matrix_bubble_dram_cycles": 608,
+            "matrix_bubble_noc_cycles": 9438,
+            "matrix_bubble_dram_noc_cycles": 890
+          }
+        },
+        "attention": {
+          "e2e_cycles": 21539,
+          "matrix_cycles": 896,
+          "vector_cycles": 1600,
+          "buffer_cycles": 704,
+          "dram_cycles": 16238,
+          "noc_cycles": 1565,
+          "flop_count": 422936064.0,
+          "memory_access_bytes": 137756672.0,
+          "span": 21472,
+          "critical": {
+            "e2e_cycles": 21539,
+            "matrix_cycles": 896,
+            "vector_cycles": 1600,
+            "dram_cycles": 16238,
+            "noc_cycles": 701,
+            "matrix_bubble_dram_cycles": 15918,
+            "matrix_bubble_noc_cycles": 701,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "output_A_layout": {
+          "e2e_cycles": 6140,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 64,
+          "dram_cycles": 1390,
+          "noc_cycles": 5942,
+          "flop_count": 0.0,
+          "memory_access_bytes": 786432.0,
+          "span": 1708,
+          "critical": {
+            "e2e_cycles": 6140,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 256,
+            "noc_cycles": 5942,
+            "matrix_bubble_dram_cycles": 132,
+            "matrix_bubble_noc_cycles": 5826,
+            "matrix_bubble_dram_noc_cycles": 116
+          }
+        },
+        "output": {
+          "e2e_cycles": 10441,
+          "matrix_cycles": 2464,
+          "vector_cycles": 195,
+          "buffer_cycles": 326,
+          "dram_cycles": 1604,
+          "noc_cycles": 8844,
+          "flop_count": 1210908672.0,
+          "memory_access_bytes": 19660800.0,
+          "span": 5937,
+          "critical": {
+            "e2e_cycles": 10441,
+            "matrix_cycles": 2464,
+            "vector_cycles": 195,
+            "dram_cycles": 1588,
+            "noc_cycles": 8844,
+            "matrix_bubble_dram_cycles": 1586,
+            "matrix_bubble_noc_cycles": 6376,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "attention_residual_layout": {
+          "e2e_cycles": 149,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 0,
+          "dram_cycles": 148,
+          "noc_cycles": 0,
+          "flop_count": 0.0,
+          "memory_access_bytes": 786432.0,
+          "span": 133,
+          "critical": {
+            "e2e_cycles": 149,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 148,
+            "noc_cycles": 0,
+            "matrix_bubble_dram_cycles": 146,
+            "matrix_bubble_noc_cycles": 0,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "attention_residual": {
+          "e2e_cycles": 339,
+          "matrix_cycles": 0,
+          "vector_cycles": 13,
+          "buffer_cycles": 2,
+          "dram_cycles": 326,
+          "noc_cycles": 0,
+          "flop_count": 196608.0,
+          "memory_access_bytes": 1179648.0,
+          "span": 153,
+          "critical": {
+            "e2e_cycles": 339,
+            "matrix_cycles": 0,
+            "vector_cycles": 13,
+            "dram_cycles": 326,
+            "noc_cycles": 0,
+            "matrix_bubble_dram_cycles": 324,
+            "matrix_bubble_noc_cycles": 0,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "norm_ffn": {
+          "e2e_cycles": 1511,
+          "matrix_cycles": 0,
+          "vector_cycles": 56,
+          "buffer_cycles": 12,
+          "dram_cycles": 394,
+          "noc_cycles": 1136,
+          "flop_count": 787072.0,
+          "memory_access_bytes": 1228800.0,
+          "span": 577,
+          "critical": {
+            "e2e_cycles": 1511,
+            "matrix_cycles": 0,
+            "vector_cycles": 52,
+            "dram_cycles": 208,
+            "noc_cycles": 1136,
+            "matrix_bubble_dram_cycles": 205,
+            "matrix_bubble_noc_cycles": 1136,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "expand_A_layout": {
+          "e2e_cycles": 3852,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 20,
+          "dram_cycles": 922,
+          "noc_cycles": 3419,
+          "flop_count": 0.0,
+          "memory_access_bytes": 7864320.0,
+          "span": 3556,
+          "critical": {
+            "e2e_cycles": 3852,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 854,
+            "noc_cycles": 3419,
+            "matrix_bubble_dram_cycles": 404,
+            "matrix_bubble_noc_cycles": 2990,
+            "matrix_bubble_dram_noc_cycles": 429
+          }
+        },
+        "expand": {
+          "e2e_cycles": 14727,
+          "matrix_cycles": 13120,
+          "vector_cycles": 744,
+          "buffer_cycles": 476,
+          "dram_cycles": 12560,
+          "noc_cycles": 12169,
+          "flop_count": 6453460992.0,
+          "memory_access_bytes": 135266304.0,
+          "span": 14421,
+          "critical": {
+            "e2e_cycles": 14727,
+            "matrix_cycles": 13120,
+            "vector_cycles": 744,
+            "dram_cycles": 12510,
+            "noc_cycles": 11791,
+            "matrix_bubble_dram_cycles": 1190,
+            "matrix_bubble_noc_cycles": 415,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "contract_A_layout": {
+          "e2e_cycles": 2074,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 11,
+          "dram_cycles": 570,
+          "noc_cycles": 1843,
+          "flop_count": 0.0,
+          "memory_access_bytes": 2097152.0,
+          "span": 1801,
+          "critical": {
+            "e2e_cycles": 2074,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 384,
+            "noc_cycles": 1735,
+            "matrix_bubble_dram_cycles": 319,
+            "matrix_bubble_noc_cycles": 1682,
+            "matrix_bubble_dram_noc_cycles": 53
+          }
+        },
+        "contract": {
+          "e2e_cycles": 13096,
+          "matrix_cycles": 6560,
+          "vector_cycles": 390,
+          "buffer_cycles": 846,
+          "dram_cycles": 3818,
+          "noc_cycles": 11000,
+          "flop_count": 3227123712.0,
+          "memory_access_bytes": 51773440.0,
+          "span": 12020,
+          "critical": {
+            "e2e_cycles": 13096,
+            "matrix_cycles": 6560,
+            "vector_cycles": 390,
+            "dram_cycles": 3786,
+            "noc_cycles": 11000,
+            "matrix_bubble_dram_cycles": 1922,
+            "matrix_bubble_noc_cycles": 4586,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "ffn_residual_layout": {
+          "e2e_cycles": 165,
+          "matrix_cycles": 0,
+          "vector_cycles": 0,
+          "buffer_cycles": 0,
+          "dram_cycles": 164,
+          "noc_cycles": 0,
+          "flop_count": 0.0,
+          "memory_access_bytes": 786432.0,
+          "span": 133,
+          "critical": {
+            "e2e_cycles": 165,
+            "matrix_cycles": 0,
+            "vector_cycles": 0,
+            "dram_cycles": 164,
+            "noc_cycles": 0,
+            "matrix_bubble_dram_cycles": 162,
+            "matrix_bubble_noc_cycles": 0,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        },
+        "ffn_residual": {
+          "e2e_cycles": 339,
+          "matrix_cycles": 0,
+          "vector_cycles": 13,
+          "buffer_cycles": 2,
+          "dram_cycles": 326,
+          "noc_cycles": 0,
+          "flop_count": 196608.0,
+          "memory_access_bytes": 1179648.0,
+          "span": 153,
+          "critical": {
+            "e2e_cycles": 339,
+            "matrix_cycles": 0,
+            "vector_cycles": 13,
+            "dram_cycles": 326,
+            "noc_cycles": 0,
+            "matrix_bubble_dram_cycles": 324,
+            "matrix_bubble_noc_cycles": 0,
+            "matrix_bubble_dram_noc_cycles": 0
+          }
+        }
+      },
+      "critical": {
+        "e2e_cycles": 82056,
+        "matrix_cycles": 27136,
+        "vector_cycles": 3519,
+        "dram_cycles": 40892,
+        "noc_cycles": 46989,
+        "matrix_bubble_dram_cycles": 26098,
+        "matrix_bubble_noc_cycles": 22184,
+        "matrix_bubble_dram_noc_cycles": 1208
+      }
+    },
+    "peak_dram_bytes": 5359616,
+    "path": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/hw_search_20261118/sim/h3_l32/llama3b_q1_b64_c512/ours/run/runs/66b8c80344657b4cf203",
+    "layout_noc_bytes": 7801344,
+    "layout_write_bytes": 8751104,
+    "resources": {
+      "total": {
+        "macs": 6643777536,
+        "vector_ops": 48595712,
+        "sram_read_bytes": 1340618752,
+        "sram_write_bytes": 166681088,
+        "dram_read_bytes": 365789184,
+        "dram_write_bytes": 28018688,
+        "noc_bytes": 62973440,
+        "noc_byte_hops": 107083648
+      },
+      "operators": {
+        "norm_attention": {
+          "macs": 0,
+          "vector_ops": 787072,
+          "sram_read_bytes": 845056,
+          "sram_write_bytes": 400896,
+          "dram_read_bytes": 835584,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 3584,
+          "noc_byte_hops": 18880
+        },
+        "qkv": {
+          "macs": 1006632960,
+          "vector_ops": 6094848,
+          "sram_read_bytes": 277610496,
+          "sram_write_bytes": 23461888,
+          "dram_read_bytes": 31850496,
+          "dram_write_bytes": 655360,
+          "noc_bytes": 7995392,
+          "noc_byte_hops": 13991936
+        },
+        "qkv_kv_append": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 251904,
+          "sram_write_bytes": 251904,
+          "dram_read_bytes": 262144,
+          "dram_write_bytes": 262144,
+          "noc_bytes": 251904,
+          "noc_byte_hops": 983040
+        },
+        "rope_k": {
+          "macs": 0,
+          "vector_ops": 393216,
+          "sram_read_bytes": 131072,
+          "sram_write_bytes": 131072,
+          "dram_read_bytes": 131072,
+          "dram_write_bytes": 131072,
+          "noc_bytes": 0,
+          "noc_byte_hops": 0
+        },
+        "attention_query_layout": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 3112448,
+          "sram_write_bytes": 3112448,
+          "dram_read_bytes": 786432,
+          "dram_write_bytes": 3115008,
+          "noc_bytes": 3148288,
+          "noc_byte_hops": 4793344
+        },
+        "attention": {
+          "macs": 201326592,
+          "vector_ops": 20282880,
+          "sram_read_bytes": 198963200,
+          "sram_write_bytes": 30449664,
+          "dram_read_bytes": 137363456,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 5619712,
+          "noc_byte_hops": 5619712
+        },
+        "output_A_layout": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 387072,
+          "sram_write_bytes": 387072,
+          "dram_read_bytes": 393216,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 387072,
+          "noc_byte_hops": 2408448
+        },
+        "output": {
+          "macs": 603979776,
+          "vector_ops": 2949120,
+          "sram_read_bytes": 168689664,
+          "sram_write_bytes": 14942208,
+          "dram_read_bytes": 19267584,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 5898240,
+          "noc_byte_hops": 10321920
+        },
+        "attention_residual_layout": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 0,
+          "sram_write_bytes": 0,
+          "dram_read_bytes": 393216,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 0,
+          "noc_byte_hops": 0
+        },
+        "attention_residual": {
+          "macs": 0,
+          "vector_ops": 196608,
+          "sram_read_bytes": 786432,
+          "sram_write_bytes": 393216,
+          "dram_read_bytes": 786432,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 0,
+          "noc_byte_hops": 0
+        },
+        "norm_ffn": {
+          "macs": 0,
+          "vector_ops": 787072,
+          "sram_read_bytes": 845056,
+          "sram_write_bytes": 400896,
+          "dram_read_bytes": 835584,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 3584,
+          "noc_byte_hops": 18880
+        },
+        "expand_A_layout": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 3096576,
+          "sram_write_bytes": 3096576,
+          "dram_read_bytes": 786432,
+          "dram_write_bytes": 3145728,
+          "noc_bytes": 3096576,
+          "noc_byte_hops": 3784704
+        },
+        "expand": {
+          "macs": 3221225472,
+          "vector_ops": 11010048,
+          "sram_read_bytes": 242221056,
+          "sram_write_bytes": 56623104,
+          "dram_read_bytes": 118489088,
+          "dram_write_bytes": 15728640,
+          "noc_bytes": 22020096,
+          "noc_byte_hops": 38535168
+        },
+        "contract_A_layout": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 917504,
+          "sram_write_bytes": 917504,
+          "dram_read_bytes": 1048576,
+          "dram_write_bytes": 1048576,
+          "noc_bytes": 917504,
+          "noc_byte_hops": 2752512
+        },
+        "contract": {
+          "macs": 1610612736,
+          "vector_ops": 5898240,
+          "sram_read_bytes": 441974784,
+          "sram_write_bytes": 31719424,
+          "dram_read_bytes": 51380224,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 13631488,
+          "noc_byte_hops": 23855104
+        },
+        "ffn_residual_layout": {
+          "macs": 0,
+          "vector_ops": 0,
+          "sram_read_bytes": 0,
+          "sram_write_bytes": 0,
+          "dram_read_bytes": 393216,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 0,
+          "noc_byte_hops": 0
+        },
+        "ffn_residual": {
+          "macs": 0,
+          "vector_ops": 196608,
+          "sram_read_bytes": 786432,
+          "sram_write_bytes": 393216,
+          "dram_read_bytes": 786432,
+          "dram_write_bytes": 393216,
+          "noc_bytes": 0,
+          "noc_byte_hops": 0
+        }
+      }
+    }
+  },
+  "cycles": 82056,
+  "seconds": 688.4820279181004,
+  "deadline": null,
+  "hit_deadline": false,
+  "sha256": {
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/hw_search/configs/h3_l32/chip.yaml": "d307f2c86bec0bf729387d80933c5b71f0dfdae2c505a07ae3f0e53243df21e1",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/hw_search/configs/h3_l32/dram.yaml": "565d09017846065758de3ee76e2c35a5086fc58c4cf58fd4e49431c429b6385e",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/experiments/hw_search/configs/h3_l32/mesh": "fd42ed9821f3c7e22be437407750c9094750fa7fd00f6860e64f65719ec63a21",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/__init__.py": "5664aec23c2a1cda7bce3887fccf6b04d9d5034e3464179e65f438643565cd24",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/attention.py": "e54587f96c080398601ab52059bb63e348961459138a33a324b026980dabeb2f",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/attention_space.py": "d0226f6fd33cda6a16b00901b9c44d082fc11eae11a4240a29ff4a4fbe6a3f23",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/compare.py": "589ea50d4095672a92e3384d66c54ed5ab4e8e9f522182b33d0491db0aef9ab5",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/dram_calibration.py": "ec6835da7c893b62010b43c83276822a6b50e60bce04d2bb5922190bc54a9e66",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/gemm.py": "6db96eec4390457b0a206db69f4c343d4eea76a34d2847b09f2357303cb25375",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/inference.py": "c0959e04d0716df0d47f948cce68442be0404075cc7a9b396d4e0bfd03309405",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/motivation.py": "e20dab87a31d4998cd9d7b588713ba463c1f8e350a44c001f3f1a43e4149ce8c",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/experiments/transformer.py": "bc757660f4584bc64e0a21f7c6076174a9ded6d9cd6124d55769474edbdf1c37",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/compiler.py": "ddd53d9214ced09eef87b30e39974cc9810b5b00b002143882f12454285dd6f5",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/distribution.py": "819d69cb1b075750a131f5deb54a2e6ddb0465d7e422e8138a44a33912948378",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/flash.py": "238a3c6731bae3752db212f1e8bdb77086060095a49cf328c17d6293a7b65771",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/layout.py": "9a9a301787ee1b54758672722c63c8865236ed7181bd5684c0f3957e211ef139",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/lower.py": "ec3923818614d2bb8ea40b2312d560b035ac0193a24c4ba508ddb0b773312393",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/native.py": "f7f63f0c8764962821257317a0cdffee0d51de9a580776bd17c0754e98cc210a",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/noc.py": "fa9159d456d2d79e72c518e7160b61eb5688f2872c7ac3cce224e10c8c376618",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/ownership.py": "5c1e4eb911cd9c3322ac09875ec35435a0d5bdede87ef27bac9e53ef67d98738",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/plan.py": "e269eae6888bb9656fae67cbe7a85ceabfe27fb335a4c527ba96430b619c0403",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/program.py": "2eb6e940187c82a6e451acf9379bac674968f4cc9a2f9e6e255fe9f222c099d1",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/gemm/space.py": "ef17e5fef9d778fb75c6305641afa09669e99881e17abc74d978db003e4f14ca",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/methods.py": "80caf388606cb196360bc0e576f9c0809846ae643598aa51c24a96397fb0d1c1",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention.py": "e4a52ac11d5452d84d008f8791cae9d385a8af537ed556ef6f6b5f82af11feb3",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention_flows.py": "1c7813417d02ec83b33b07ec052e5b9fb2fd4a7544b21797a31c5c86e612d02d",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention_proxy.py": "cefd39d96e59154dece337ce3a5e34b4d7cffaec122825b9334230183adfa9d3",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/attention_schedule.py": "67fa136a9a7027b1ab8ef0697e47bd7b2a66808a159130debf2eb93082579ae7",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/kernels.py": "ebe93b28bbf75f5cafb8a67030ec9d0ae838a09407f027cdab5eb94608032c2a",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/schedule_proxy.py": "4be7313518743be1704d591c02fa89beb4d374ed0ac64ac53888ffa62f85f1a5",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/model/transformer.py": "7b75346e5e59821b9ce5325e4a84f2ce72e84af1a96cc579a55caee5881c37d3",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/output.py": "dad5890be0da6edee70a166e7b8cbc4d550392ebe9469ca12caa466dfea58b1b",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/resources.py": "515d0bf2df43928a5f6928bee7a23a90ba193a91308cec63cfbae997833d950c",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/search.py": "4b8aa404b716052ed953f59eb9af3b994b930f5816222feb559b4e9bfd566089",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/sim.py": "1e974e23ef80c7550c571d07d5b52f8bc4c7cae6164126d0b694ce8760583a35",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/near_mem/tasks.py": "6eeda1b5df690c9b27e23eacad06eb764ecde60aa018b84629219860c31be734",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/tiling_explorer_cloud.py": "fe632e1e2ea2e33477db88dc829544f8e774671c0f68adb33d943e459b9b170b",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/generalize.py": "32b322fd847dd437fefa4ce724a68c543546490ca9e26d57e908da95c9597883",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/gemm_schedule.py": "39146df7b1bb91d0b90455caf66b0c94f0cdb1dd2746b8001c06f27a921b7002",
+    "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/frontend/auto/collectives.py": "48083b4621e3bedaef6380d4981286085bf8d1817be73fa2c470ee3f9bf6bf65",
+    "atlas": "d0fd0ff330bcf29e4f5ce3113f77e8461572ca0f",
+    "dram/ramulator2": "b38da114e78decd38f7626d7c1165d5f03798822",
+    "noc/booksim2": "756d00231ef23e45573dd344b1a19bd2dcca9d55",
+    "binary:atlasim.cpython-310-x86_64-linux-gnu.so": "169651bb873fbc42c4299c3f310025813b1e71190ba38de201866edbcb8530c4",
+    "binary:libatlasim-lib.so": "5c9294383626c22c5fe07e92f284dccc96f5f66bfa274dd2f5f5b3f02ac87119",
+    "binary:libramulator.so": "18ca108e01c15418d50a4d57459630258bad2c206e89d4020509ba7aaaf88f3d"
+  },
+  "clock": {
+    "attention": 92.985232623294,
+    "scan": 19.422648306936026,
+    "nominate": 121.77340054884553,
+    "propose": {
+      "additive": 119.84485867992043,
+      "whole": 183.68449607864022
+    },
+    "simulate": 150.61694556847215
+  },
+  "resources": {
+    "macs": 6643777536,
+    "vector_ops": 48595712,
+    "sram_read_bytes": 1340618752,
+    "sram_write_bytes": 166681088,
+    "dram_read_bytes": 365789184,
+    "dram_write_bytes": 28018688,
+    "noc_bytes": 62973440,
+    "noc_byte_hops": 107083648
+  },
+  "utilization": {
+    "compute": 0.32945305644925416,
+    "dram": 0.2929234303402554,
+    "noc": 0.18206011748074485
+  },
+  "energy_j": {
+    "compute": 0.0057345448371199995,
+    "sram": 0.00022910957568,
+    "dram": 0.00207930556416,
+    "noc": 0.00052256820224,
+    "static": 0.00241488838656,
+    "total": 0.01098041656576
+  },
+  "breakdown": {
+    "total": {
+      "cycles": 82056,
+      "on_chip": 32566,
+      "exposed_dram": 26098,
+      "exposed_noc": 22184,
+      "exposed_dram_noc": 1208,
+      "busy": {
+        "matrix": 27136,
+        "vector": 3519,
+        "dram": 40892,
+        "noc": 46989
+      }
+    },
+    "operators": {
+      "norm_attention": {
+        "cycles": 583,
+        "on_chip": 170,
+        "exposed_dram": 229,
+        "exposed_noc": 184,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 52,
+          "dram": 232,
+          "noc": 184
+        }
+      },
+      "qkv": {
+        "cycles": 8256,
+        "on_chip": 4120,
+        "exposed_dram": 2354,
+        "exposed_noc": 1782,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 4096,
+          "vector": 324,
+          "dram": 2356,
+          "noc": 5614
+        }
+      },
+      "qkv_kv_append": {
+        "cycles": 6883,
+        "on_chip": 265,
+        "exposed_dram": 4160,
+        "exposed_noc": 2210,
+        "exposed_dram_noc": 248,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 4552,
+          "noc": 2458
+        }
+      },
+      "rope_k": {
+        "cycles": 2018,
+        "on_chip": 384,
+        "exposed_dram": 1634,
+        "exposed_noc": 0,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 256,
+          "dram": 1762,
+          "noc": 0
+        }
+      },
+      "attention_query_layout": {
+        "cycles": 11197,
+        "on_chip": 261,
+        "exposed_dram": 608,
+        "exposed_noc": 9438,
+        "exposed_dram_noc": 890,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 1630,
+          "noc": 10328
+        }
+      },
+      "attention": {
+        "cycles": 21539,
+        "on_chip": 4920,
+        "exposed_dram": 15918,
+        "exposed_noc": 701,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 896,
+          "vector": 1600,
+          "dram": 16238,
+          "noc": 701
+        }
+      },
+      "output_A_layout": {
+        "cycles": 6140,
+        "on_chip": 66,
+        "exposed_dram": 132,
+        "exposed_noc": 5826,
+        "exposed_dram_noc": 116,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 256,
+          "noc": 5942
+        }
+      },
+      "output": {
+        "cycles": 10441,
+        "on_chip": 2479,
+        "exposed_dram": 1586,
+        "exposed_noc": 6376,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 2464,
+          "vector": 195,
+          "dram": 1588,
+          "noc": 8844
+        }
+      },
+      "attention_residual_layout": {
+        "cycles": 149,
+        "on_chip": 3,
+        "exposed_dram": 146,
+        "exposed_noc": 0,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 148,
+          "noc": 0
+        }
+      },
+      "attention_residual": {
+        "cycles": 339,
+        "on_chip": 15,
+        "exposed_dram": 324,
+        "exposed_noc": 0,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 13,
+          "dram": 326,
+          "noc": 0
+        }
+      },
+      "norm_ffn": {
+        "cycles": 1511,
+        "on_chip": 170,
+        "exposed_dram": 205,
+        "exposed_noc": 1136,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 52,
+          "dram": 208,
+          "noc": 1136
+        }
+      },
+      "expand_A_layout": {
+        "cycles": 3852,
+        "on_chip": 29,
+        "exposed_dram": 404,
+        "exposed_noc": 2990,
+        "exposed_dram_noc": 429,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 854,
+          "noc": 3419
+        }
+      },
+      "expand": {
+        "cycles": 14727,
+        "on_chip": 13122,
+        "exposed_dram": 1190,
+        "exposed_noc": 415,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 13120,
+          "vector": 744,
+          "dram": 12510,
+          "noc": 11791
+        }
+      },
+      "contract_A_layout": {
+        "cycles": 2074,
+        "on_chip": 20,
+        "exposed_dram": 319,
+        "exposed_noc": 1682,
+        "exposed_dram_noc": 53,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 384,
+          "noc": 1735
+        }
+      },
+      "contract": {
+        "cycles": 13096,
+        "on_chip": 6588,
+        "exposed_dram": 1922,
+        "exposed_noc": 4586,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 6560,
+          "vector": 390,
+          "dram": 3786,
+          "noc": 11000
+        }
+      },
+      "ffn_residual_layout": {
+        "cycles": 165,
+        "on_chip": 3,
+        "exposed_dram": 162,
+        "exposed_noc": 0,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 0,
+          "dram": 164,
+          "noc": 0
+        }
+      },
+      "ffn_residual": {
+        "cycles": 339,
+        "on_chip": 15,
+        "exposed_dram": 324,
+        "exposed_noc": 0,
+        "exposed_dram_noc": 0,
+        "busy": {
+          "matrix": 0,
+          "vector": 13,
+          "dram": 326,
+          "noc": 0
+        }
+      }
+    }
+  }
+}

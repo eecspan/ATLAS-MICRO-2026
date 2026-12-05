@@ -1,0 +1,38 @@
+{
+  "root": "/data/minimax-dialogue/users/yudong/work/ATLAS-MICRO-2026/results/near_mem/overlap_check_20261030",
+  "before": {
+    "files": 32443,
+    "bytes": 1258701614,
+    "allocated_bytes": 1267046912,
+    "deleted_files": 26280,
+    "deleted_bytes": 1149506480,
+    "deleted_allocated_bytes": 1156191232,
+    "remaining_candidates": 0,
+    "protected_files": 6163,
+    "core_0": 1752,
+    "result_json": 876,
+    "graph_json": 876,
+    "placement_yaml": 876,
+    "summary_json": 13,
+    "errors": [],
+    "protected_metadata_sha256": "343c9bc27d0719fd8b57f3c466aa02c5990c29fd65ce3f3077e3a6c085d8958a"
+  },
+  "after": {
+    "files": 6163,
+    "bytes": 109195134,
+    "allocated_bytes": 110855680,
+    "deleted_files": 0,
+    "deleted_bytes": 0,
+    "deleted_allocated_bytes": 0,
+    "remaining_candidates": 0,
+    "protected_files": 6163,
+    "core_0": 1752,
+    "result_json": 876,
+    "graph_json": 876,
+    "placement_yaml": 876,
+    "summary_json": 13,
+    "errors": [],
+    "protected_metadata_sha256": "343c9bc27d0719fd8b57f3c466aa02c5990c29fd65ce3f3077e3a6c085d8958a"
+  },
+  "verified": true
+}
